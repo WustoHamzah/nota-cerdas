@@ -1,0 +1,51 @@
+import 'dart:typed_data';
+
+import 'package:file_picker/file_picker.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:nota_cerdas/receipt_file_source.dart';
+
+void main() {
+  group('ReceiptFileSource', () {
+    test('Web memakai bytes dan tidak mengakses file path', () {
+      final file = PlatformFile(
+        name: 'receipt.png',
+        size: 4,
+        bytes: Uint8List.fromList([137, 80, 78, 71]),
+      );
+      final path = ReceiptFileSource.usablePath(
+        path: file.path,
+        isWeb: true,
+      );
+
+      expect(file.bytes, isNotNull);
+      expect(file.bytes, isNotEmpty);
+      expect(file.path, isNull);
+      expect(path, isNull);
+    });
+
+    test('Web tidak menggunakan file path meskipun provider mengirim path', () {
+      final path = ReceiptFileSource.usablePath(
+        path: r'C:\fake\receipt.png',
+        isWeb: true,
+      );
+      expect(path, isNull);
+    });
+
+    test('Desktop dan mobile menggunakan path lokal yang valid', () {
+      expect(
+        ReceiptFileSource.usablePath(
+          path: r'C:\receipts\nota.png',
+          isWeb: false,
+        ),
+        r'C:\receipts\nota.png',
+      );
+    });
+
+    test('Path kosong diperlakukan sebagai sumber bytes', () {
+      expect(
+        ReceiptFileSource.usablePath(path: '   ', isWeb: false),
+        isNull,
+      );
+    });
+  });
+}

@@ -1,0 +1,226 @@
+text,category,merchant_group,merchant_name,description,source
+Gerai Evaluasi Makanan 1 pembelian nasi goreng ayam dan telur,Makanan & Minuman,gerai evaluasi makanan 1,Gerai Evaluasi Makanan 1,pembelian nasi goreng ayam dan telur,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 1 makan malam soto daging dengan nasi,Makanan & Minuman,gerai evaluasi makanan 1,Gerai Evaluasi Makanan 1,makan malam soto daging dengan nasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 1 pesanan bakso kuah dan mie,Makanan & Minuman,gerai evaluasi makanan 1,Gerai Evaluasi Makanan 1,pesanan bakso kuah dan mie,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 1 kopi susu dingin serta roti panggang,Makanan & Minuman,gerai evaluasi makanan 1,Gerai Evaluasi Makanan 1,kopi susu dingin serta roti panggang,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 1 pembelian sate kambing dan es teh,Makanan & Minuman,gerai evaluasi makanan 1,Gerai Evaluasi Makanan 1,pembelian sate kambing dan es teh,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 2 ayam bakar sambal dan lalapan,Makanan & Minuman,gerai evaluasi makanan 2,Gerai Evaluasi Makanan 2,ayam bakar sambal dan lalapan,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 2 mie goreng seafood dan minuman,Makanan & Minuman,gerai evaluasi makanan 2,Gerai Evaluasi Makanan 2,mie goreng seafood dan minuman,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 2 roti pastry dan cokelat panas,Makanan & Minuman,gerai evaluasi makanan 2,Gerai Evaluasi Makanan 2,roti pastry dan cokelat panas,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 2 burger daging kentang dan soda,Makanan & Minuman,gerai evaluasi makanan 2,Gerai Evaluasi Makanan 2,burger daging kentang dan soda,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 2 es krim vanila dan minuman buah,Makanan & Minuman,gerai evaluasi makanan 2,Gerai Evaluasi Makanan 2,es krim vanila dan minuman buah,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 3 pesanan makanan siap saji,Makanan & Minuman,gerai evaluasi makanan 3,Gerai Evaluasi Makanan 3,pesanan makanan siap saji,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 3 menu sarapan bubur ayam,Makanan & Minuman,gerai evaluasi makanan 3,Gerai Evaluasi Makanan 3,menu sarapan bubur ayam,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 3 nasi uduk lauk tempe dan telur,Makanan & Minuman,gerai evaluasi makanan 3,Gerai Evaluasi Makanan 3,nasi uduk lauk tempe dan telur,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 3 jus buah segar dan camilan,Makanan & Minuman,gerai evaluasi makanan 3,Gerai Evaluasi Makanan 3,jus buah segar dan camilan,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 3 pembelian kue basah dan kopi,Makanan & Minuman,gerai evaluasi makanan 3,Gerai Evaluasi Makanan 3,pembelian kue basah dan kopi,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 4 makan siang pecel lele,Makanan & Minuman,gerai evaluasi makanan 4,Gerai Evaluasi Makanan 4,makan siang pecel lele,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 4 pizza keju dan pasta,Makanan & Minuman,gerai evaluasi makanan 4,Gerai Evaluasi Makanan 4,pizza keju dan pasta,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 4 teh tarik dan martabak manis,Makanan & Minuman,gerai evaluasi makanan 4,Gerai Evaluasi Makanan 4,teh tarik dan martabak manis,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 4 nasi padang rendang dan gulai,Makanan & Minuman,gerai evaluasi makanan 4,Gerai Evaluasi Makanan 4,nasi padang rendang dan gulai,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 4 ayam geprek dengan sambal,Makanan & Minuman,gerai evaluasi makanan 4,Gerai Evaluasi Makanan 4,ayam geprek dengan sambal,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 5 cappuccino dan croissant,Makanan & Minuman,gerai evaluasi makanan 5,Gerai Evaluasi Makanan 5,cappuccino dan croissant,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 5 pempek kapal selam dan cuko,Makanan & Minuman,gerai evaluasi makanan 5,Gerai Evaluasi Makanan 5,pempek kapal selam dan cuko,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 5 siomay ikan dan batagor,Makanan & Minuman,gerai evaluasi makanan 5,Gerai Evaluasi Makanan 5,siomay ikan dan batagor,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 5 minuman boba dan roti,Makanan & Minuman,gerai evaluasi makanan 5,Gerai Evaluasi Makanan 5,minuman boba dan roti,synthetic_independent_holdout_v1
+Gerai Evaluasi Makanan 5 pesanan katering makanan,Makanan & Minuman,gerai evaluasi makanan 5,Gerai Evaluasi Makanan 5,pesanan katering makanan,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 1 pembelian bahan bakar solar kendaraan,Transportasi,gerai evaluasi transportasi 1,Gerai Evaluasi Transportasi 1,pembelian bahan bakar solar kendaraan,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 1 biaya parkir mobil selama dua jam,Transportasi,gerai evaluasi transportasi 1,Gerai Evaluasi Transportasi 1,biaya parkir mobil selama dua jam,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 1 perjalanan ojek menuju stasiun,Transportasi,gerai evaluasi transportasi 1,Gerai Evaluasi Transportasi 1,perjalanan ojek menuju stasiun,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 1 tiket perjalanan bus antarkota,Transportasi,gerai evaluasi transportasi 1,Gerai Evaluasi Transportasi 1,tiket perjalanan bus antarkota,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 1 pembayaran tarif jalan tol,Transportasi,gerai evaluasi transportasi 1,Gerai Evaluasi Transportasi 1,pembayaran tarif jalan tol,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 2 isi ulang bahan bakar pertalite,Transportasi,gerai evaluasi transportasi 2,Gerai Evaluasi Transportasi 2,isi ulang bahan bakar pertalite,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 2 servis kendaraan dan ganti oli,Transportasi,gerai evaluasi transportasi 2,Gerai Evaluasi Transportasi 2,servis kendaraan dan ganti oli,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 2 tiket kereta komuter harian,Transportasi,gerai evaluasi transportasi 2,Gerai Evaluasi Transportasi 2,tiket kereta komuter harian,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 2 biaya taksi dari bandara,Transportasi,gerai evaluasi transportasi 2,Gerai Evaluasi Transportasi 2,biaya taksi dari bandara,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 2 ongkos angkutan umum,Transportasi,gerai evaluasi transportasi 2,Gerai Evaluasi Transportasi 2,ongkos angkutan umum,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 3 perjalanan mobil sewa,Transportasi,gerai evaluasi transportasi 3,Gerai Evaluasi Transportasi 3,perjalanan mobil sewa,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 3 tiket travel menuju kota lain,Transportasi,gerai evaluasi transportasi 3,Gerai Evaluasi Transportasi 3,tiket travel menuju kota lain,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 3 biaya penyeberangan kapal,Transportasi,gerai evaluasi transportasi 3,Gerai Evaluasi Transportasi 3,biaya penyeberangan kapal,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 3 parkir sepeda motor,Transportasi,gerai evaluasi transportasi 3,Gerai Evaluasi Transportasi 3,parkir sepeda motor,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 3 pengisian bahan bakar kendaraan,Transportasi,gerai evaluasi transportasi 3,Gerai Evaluasi Transportasi 3,pengisian bahan bakar kendaraan,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 4 biaya derek kendaraan,Transportasi,gerai evaluasi transportasi 4,Gerai Evaluasi Transportasi 4,biaya derek kendaraan,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 4 tiket pesawat domestik,Transportasi,gerai evaluasi transportasi 4,Gerai Evaluasi Transportasi 4,tiket pesawat domestik,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 4 ongkos becak dan angkot,Transportasi,gerai evaluasi transportasi 4,Gerai Evaluasi Transportasi 4,ongkos becak dan angkot,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 4 perawatan rem kendaraan,Transportasi,gerai evaluasi transportasi 4,Gerai Evaluasi Transportasi 4,perawatan rem kendaraan,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 4 biaya transportasi harian,Transportasi,gerai evaluasi transportasi 4,Gerai Evaluasi Transportasi 4,biaya transportasi harian,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 5 tarif ojek daring,Transportasi,gerai evaluasi transportasi 5,Gerai Evaluasi Transportasi 5,tarif ojek daring,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 5 pembayaran e toll,Transportasi,gerai evaluasi transportasi 5,Gerai Evaluasi Transportasi 5,pembayaran e toll,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 5 tiket shuttle bandara,Transportasi,gerai evaluasi transportasi 5,Gerai Evaluasi Transportasi 5,tiket shuttle bandara,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 5 biaya cuci kendaraan,Transportasi,gerai evaluasi transportasi 5,Gerai Evaluasi Transportasi 5,biaya cuci kendaraan,synthetic_independent_holdout_v1
+Gerai Evaluasi Transportasi 5 perjalanan kereta antarkota,Transportasi,gerai evaluasi transportasi 5,Gerai Evaluasi Transportasi 5,perjalanan kereta antarkota,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 1 pembelian sepatu olahraga,Belanja,gerai evaluasi belanja 1,Gerai Evaluasi Belanja 1,pembelian sepatu olahraga,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 1 belanja pakaian dan celana,Belanja,gerai evaluasi belanja 1,Gerai Evaluasi Belanja 1,belanja pakaian dan celana,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 1 pembelian telepon genggam,Belanja,gerai evaluasi belanja 1,Gerai Evaluasi Belanja 1,pembelian telepon genggam,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 1 paket barang dari marketplace,Belanja,gerai evaluasi belanja 1,Gerai Evaluasi Belanja 1,paket barang dari marketplace,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 1 pembelian tas sekolah,Belanja,gerai evaluasi belanja 1,Gerai Evaluasi Belanja 1,pembelian tas sekolah,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 2 belanja kebutuhan minimarket,Belanja,gerai evaluasi belanja 2,Gerai Evaluasi Belanja 2,belanja kebutuhan minimarket,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 2 pembelian kabel charger,Belanja,gerai evaluasi belanja 2,Gerai Evaluasi Belanja 2,pembelian kabel charger,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 2 perlengkapan komputer dan mouse,Belanja,gerai evaluasi belanja 2,Gerai Evaluasi Belanja 2,perlengkapan komputer dan mouse,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 2 pembelian kosmetik dan skincare,Belanja,gerai evaluasi belanja 2,Gerai Evaluasi Belanja 2,pembelian kosmetik dan skincare,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 2 belanja bahan makanan supermarket,Belanja,gerai evaluasi belanja 2,Gerai Evaluasi Belanja 2,belanja bahan makanan supermarket,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 3 pembelian sandal dan kaos,Belanja,gerai evaluasi belanja 3,Gerai Evaluasi Belanja 3,pembelian sandal dan kaos,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 3 barang elektronik rumah tangga,Belanja,gerai evaluasi belanja 3,Gerai Evaluasi Belanja 3,barang elektronik rumah tangga,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 3 pembelian jam tangan,Belanja,gerai evaluasi belanja 3,Gerai Evaluasi Belanja 3,pembelian jam tangan,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 3 belanja kebutuhan bulanan,Belanja,gerai evaluasi belanja 3,Gerai Evaluasi Belanja 3,belanja kebutuhan bulanan,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 3 pembelian alat tulis kantor,Belanja,gerai evaluasi belanja 3,Gerai Evaluasi Belanja 3,pembelian alat tulis kantor,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 4 paket belanja daring,Belanja,gerai evaluasi belanja 4,Gerai Evaluasi Belanja 4,paket belanja daring,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 4 pembelian jaket dan topi,Belanja,gerai evaluasi belanja 4,Gerai Evaluasi Belanja 4,pembelian jaket dan topi,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 4 belanja perlengkapan bayi,Belanja,gerai evaluasi belanja 4,Gerai Evaluasi Belanja 4,belanja perlengkapan bayi,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 4 pembelian aksesori ponsel,Belanja,gerai evaluasi belanja 4,Gerai Evaluasi Belanja 4,pembelian aksesori ponsel,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 4 peralatan olahraga dan bola,Belanja,gerai evaluasi belanja 4,Gerai Evaluasi Belanja 4,peralatan olahraga dan bola,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 5 pembelian buku agenda,Belanja,gerai evaluasi belanja 5,Gerai Evaluasi Belanja 5,pembelian buku agenda,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 5 pembelian koper perjalanan,Belanja,gerai evaluasi belanja 5,Gerai Evaluasi Belanja 5,pembelian koper perjalanan,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 5 belanja produk perawatan diri,Belanja,gerai evaluasi belanja 5,Gerai Evaluasi Belanja 5,belanja produk perawatan diri,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 5 pembelian kacamata,Belanja,gerai evaluasi belanja 5,Gerai Evaluasi Belanja 5,pembelian kacamata,synthetic_independent_holdout_v1
+Gerai Evaluasi Belanja 5 perlengkapan sekolah dan tas,Belanja,gerai evaluasi belanja 5,Gerai Evaluasi Belanja 5,perlengkapan sekolah dan tas,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 1 pembelian obat demam dan batuk,Kesehatan,gerai evaluasi kesehatan 1,Gerai Evaluasi Kesehatan 1,pembelian obat demam dan batuk,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 1 vitamin untuk daya tahan tubuh,Kesehatan,gerai evaluasi kesehatan 1,Gerai Evaluasi Kesehatan 1,vitamin untuk daya tahan tubuh,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 1 konsultasi dokter umum,Kesehatan,gerai evaluasi kesehatan 1,Gerai Evaluasi Kesehatan 1,konsultasi dokter umum,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 1 pemeriksaan laboratorium darah,Kesehatan,gerai evaluasi kesehatan 1,Gerai Evaluasi Kesehatan 1,pemeriksaan laboratorium darah,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 1 biaya rawat jalan pasien,Kesehatan,gerai evaluasi kesehatan 1,Gerai Evaluasi Kesehatan 1,biaya rawat jalan pasien,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 2 pembelian obat resep dokter,Kesehatan,gerai evaluasi kesehatan 2,Gerai Evaluasi Kesehatan 2,pembelian obat resep dokter,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 2 pemeriksaan gigi dan scaling,Kesehatan,gerai evaluasi kesehatan 2,Gerai Evaluasi Kesehatan 2,pemeriksaan gigi dan scaling,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 2 biaya pemeriksaan mata,Kesehatan,gerai evaluasi kesehatan 2,Gerai Evaluasi Kesehatan 2,biaya pemeriksaan mata,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 2 pembelian masker medis,Kesehatan,gerai evaluasi kesehatan 2,Gerai Evaluasi Kesehatan 2,pembelian masker medis,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 2 pemeriksaan tekanan darah,Kesehatan,gerai evaluasi kesehatan 2,Gerai Evaluasi Kesehatan 2,pemeriksaan tekanan darah,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 3 obat alergi dan salep kulit,Kesehatan,gerai evaluasi kesehatan 3,Gerai Evaluasi Kesehatan 3,obat alergi dan salep kulit,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 3 biaya konsultasi spesialis,Kesehatan,gerai evaluasi kesehatan 3,Gerai Evaluasi Kesehatan 3,biaya konsultasi spesialis,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 3 pembelian suplemen kesehatan,Kesehatan,gerai evaluasi kesehatan 3,Gerai Evaluasi Kesehatan 3,pembelian suplemen kesehatan,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 3 pemeriksaan kehamilan,Kesehatan,gerai evaluasi kesehatan 3,Gerai Evaluasi Kesehatan 3,pemeriksaan kehamilan,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 3 layanan vaksinasi,Kesehatan,gerai evaluasi kesehatan 3,Gerai Evaluasi Kesehatan 3,layanan vaksinasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 4 pembelian alat pengukur suhu,Kesehatan,gerai evaluasi kesehatan 4,Gerai Evaluasi Kesehatan 4,pembelian alat pengukur suhu,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 4 biaya fisioterapi,Kesehatan,gerai evaluasi kesehatan 4,Gerai Evaluasi Kesehatan 4,biaya fisioterapi,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 4 perawatan luka medis,Kesehatan,gerai evaluasi kesehatan 4,Gerai Evaluasi Kesehatan 4,perawatan luka medis,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 4 pemeriksaan kesehatan rutin,Kesehatan,gerai evaluasi kesehatan 4,Gerai Evaluasi Kesehatan 4,pemeriksaan kesehatan rutin,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 4 pembelian obat lambung,Kesehatan,gerai evaluasi kesehatan 4,Gerai Evaluasi Kesehatan 4,pembelian obat lambung,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 5 biaya konsultasi apoteker,Kesehatan,gerai evaluasi kesehatan 5,Gerai Evaluasi Kesehatan 5,biaya konsultasi apoteker,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 5 pemeriksaan radiologi,Kesehatan,gerai evaluasi kesehatan 5,Gerai Evaluasi Kesehatan 5,pemeriksaan radiologi,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 5 pembelian antiseptik,Kesehatan,gerai evaluasi kesehatan 5,Gerai Evaluasi Kesehatan 5,pembelian antiseptik,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 5 biaya tindakan klinis,Kesehatan,gerai evaluasi kesehatan 5,Gerai Evaluasi Kesehatan 5,biaya tindakan klinis,synthetic_independent_holdout_v1
+Gerai Evaluasi Kesehatan 5 pembelian alat kesehatan,Kesehatan,gerai evaluasi kesehatan 5,Gerai Evaluasi Kesehatan 5,pembelian alat kesehatan,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 1 pembayaran listrik bulanan rumah,Tagihan & Utilitas,gerai evaluasi tagihan 1,Gerai Evaluasi Tagihan 1,pembayaran listrik bulanan rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 1 tagihan air bersih bulanan,Tagihan & Utilitas,gerai evaluasi tagihan 1,Gerai Evaluasi Tagihan 1,tagihan air bersih bulanan,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 1 langganan jaringan internet fiber,Tagihan & Utilitas,gerai evaluasi tagihan 1,Gerai Evaluasi Tagihan 1,langganan jaringan internet fiber,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 1 isi ulang pulsa telepon seluler,Tagihan & Utilitas,gerai evaluasi tagihan 1,Gerai Evaluasi Tagihan 1,isi ulang pulsa telepon seluler,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 1 pembelian paket data internet,Tagihan & Utilitas,gerai evaluasi tagihan 1,Gerai Evaluasi Tagihan 1,pembelian paket data internet,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 2 pembayaran wifi rumah,Tagihan & Utilitas,gerai evaluasi tagihan 2,Gerai Evaluasi Tagihan 2,pembayaran wifi rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 2 tagihan telepon pascabayar,Tagihan & Utilitas,gerai evaluasi tagihan 2,Gerai Evaluasi Tagihan 2,tagihan telepon pascabayar,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 2 pembayaran token listrik,Tagihan & Utilitas,gerai evaluasi tagihan 2,Gerai Evaluasi Tagihan 2,pembayaran token listrik,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 2 biaya langganan televisi kabel,Tagihan & Utilitas,gerai evaluasi tagihan 2,Gerai Evaluasi Tagihan 2,biaya langganan televisi kabel,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 2 iuran layanan air,Tagihan & Utilitas,gerai evaluasi tagihan 2,Gerai Evaluasi Tagihan 2,iuran layanan air,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 3 tagihan internet kantor,Tagihan & Utilitas,gerai evaluasi tagihan 3,Gerai Evaluasi Tagihan 3,tagihan internet kantor,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 3 pembayaran listrik prabayar,Tagihan & Utilitas,gerai evaluasi tagihan 3,Gerai Evaluasi Tagihan 3,pembayaran listrik prabayar,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 3 isi ulang kuota seluler,Tagihan & Utilitas,gerai evaluasi tagihan 3,Gerai Evaluasi Tagihan 3,isi ulang kuota seluler,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 3 biaya layanan komunikasi,Tagihan & Utilitas,gerai evaluasi tagihan 3,Gerai Evaluasi Tagihan 3,biaya layanan komunikasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 3 pembayaran jaringan broadband,Tagihan & Utilitas,gerai evaluasi tagihan 3,Gerai Evaluasi Tagihan 3,pembayaran jaringan broadband,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 4 tagihan utilitas bulanan,Tagihan & Utilitas,gerai evaluasi tagihan 4,Gerai Evaluasi Tagihan 4,tagihan utilitas bulanan,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 4 pembayaran gas jaringan rumah,Tagihan & Utilitas,gerai evaluasi tagihan 4,Gerai Evaluasi Tagihan 4,pembayaran gas jaringan rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 4 langganan layanan telepon,Tagihan & Utilitas,gerai evaluasi tagihan 4,Gerai Evaluasi Tagihan 4,langganan layanan telepon,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 4 pembayaran paket internet,Tagihan & Utilitas,gerai evaluasi tagihan 4,Gerai Evaluasi Tagihan 4,pembayaran paket internet,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 4 biaya listrik kantor,Tagihan & Utilitas,gerai evaluasi tagihan 4,Gerai Evaluasi Tagihan 4,biaya listrik kantor,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 5 pembayaran air PDAM,Tagihan & Utilitas,gerai evaluasi tagihan 5,Gerai Evaluasi Tagihan 5,pembayaran air PDAM,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 5 tagihan provider seluler,Tagihan & Utilitas,gerai evaluasi tagihan 5,Gerai Evaluasi Tagihan 5,tagihan provider seluler,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 5 biaya pemasangan internet,Tagihan & Utilitas,gerai evaluasi tagihan 5,Gerai Evaluasi Tagihan 5,biaya pemasangan internet,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 5 isi ulang voucher telepon,Tagihan & Utilitas,gerai evaluasi tagihan 5,Gerai Evaluasi Tagihan 5,isi ulang voucher telepon,synthetic_independent_holdout_v1
+Gerai Evaluasi Tagihan 5 pembayaran layanan wifi,Tagihan & Utilitas,gerai evaluasi tagihan 5,Gerai Evaluasi Tagihan 5,pembayaran layanan wifi,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 1 tiket menonton film di bioskop,Hiburan,gerai evaluasi hiburan 1,Gerai Evaluasi Hiburan 1,tiket menonton film di bioskop,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 1 langganan layanan streaming film,Hiburan,gerai evaluasi hiburan 1,Gerai Evaluasi Hiburan 1,langganan layanan streaming film,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 1 pembelian musik digital premium,Hiburan,gerai evaluasi hiburan 1,Gerai Evaluasi Hiburan 1,pembelian musik digital premium,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 1 pembelian permainan video,Hiburan,gerai evaluasi hiburan 1,Gerai Evaluasi Hiburan 1,pembelian permainan video,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 1 tiket pertunjukan musik,Hiburan,gerai evaluasi hiburan 1,Gerai Evaluasi Hiburan 1,tiket pertunjukan musik,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 2 sewa tempat karaoke,Hiburan,gerai evaluasi hiburan 2,Gerai Evaluasi Hiburan 2,sewa tempat karaoke,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 2 tiket masuk taman hiburan,Hiburan,gerai evaluasi hiburan 2,Gerai Evaluasi Hiburan 2,tiket masuk taman hiburan,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 2 langganan serial televisi,Hiburan,gerai evaluasi hiburan 2,Gerai Evaluasi Hiburan 2,langganan serial televisi,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 2 pembelian konten game online,Hiburan,gerai evaluasi hiburan 2,Gerai Evaluasi Hiburan 2,pembelian konten game online,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 2 tiket acara festival,Hiburan,gerai evaluasi hiburan 2,Gerai Evaluasi Hiburan 2,tiket acara festival,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 3 menonton pertunjukan teater,Hiburan,gerai evaluasi hiburan 3,Gerai Evaluasi Hiburan 3,menonton pertunjukan teater,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 3 tiket wahana permainan,Hiburan,gerai evaluasi hiburan 3,Gerai Evaluasi Hiburan 3,tiket wahana permainan,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 3 langganan film dan serial,Hiburan,gerai evaluasi hiburan 3,Gerai Evaluasi Hiburan 3,langganan film dan serial,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 3 pembelian akses permainan digital,Hiburan,gerai evaluasi hiburan 3,Gerai Evaluasi Hiburan 3,pembelian akses permainan digital,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 3 biaya hiburan keluarga,Hiburan,gerai evaluasi hiburan 3,Gerai Evaluasi Hiburan 3,biaya hiburan keluarga,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 4 tiket konser band,Hiburan,gerai evaluasi hiburan 4,Gerai Evaluasi Hiburan 4,tiket konser band,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 4 permainan bowling bersama teman,Hiburan,gerai evaluasi hiburan 4,Gerai Evaluasi Hiburan 4,permainan bowling bersama teman,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 4 sewa meja biliar,Hiburan,gerai evaluasi hiburan 4,Gerai Evaluasi Hiburan 4,sewa meja biliar,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 4 langganan musik daring,Hiburan,gerai evaluasi hiburan 4,Gerai Evaluasi Hiburan 4,langganan musik daring,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 4 tiket museum interaktif,Hiburan,gerai evaluasi hiburan 4,Gerai Evaluasi Hiburan 4,tiket museum interaktif,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 5 tiket pertandingan olahraga,Hiburan,gerai evaluasi hiburan 5,Gerai Evaluasi Hiburan 5,tiket pertandingan olahraga,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 5 paket wisata rekreasi,Hiburan,gerai evaluasi hiburan 5,Gerai Evaluasi Hiburan 5,paket wisata rekreasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 5 biaya bermain arena permainan,Hiburan,gerai evaluasi hiburan 5,Gerai Evaluasi Hiburan 5,biaya bermain arena permainan,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 5 tiket pertunjukan komedi,Hiburan,gerai evaluasi hiburan 5,Gerai Evaluasi Hiburan 5,tiket pertunjukan komedi,synthetic_independent_holdout_v1
+Gerai Evaluasi Hiburan 5 layanan streaming hiburan,Hiburan,gerai evaluasi hiburan 5,Gerai Evaluasi Hiburan 5,layanan streaming hiburan,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 1 pembayaran uang sekolah semester,Pendidikan,gerai evaluasi pendidikan 1,Gerai Evaluasi Pendidikan 1,pembayaran uang sekolah semester,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 1 biaya kuliah mahasiswa,Pendidikan,gerai evaluasi pendidikan 1,Gerai Evaluasi Pendidikan 1,biaya kuliah mahasiswa,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 1 kursus bahasa asing,Pendidikan,gerai evaluasi pendidikan 1,Gerai Evaluasi Pendidikan 1,kursus bahasa asing,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 1 bimbingan belajar matematika,Pendidikan,gerai evaluasi pendidikan 1,Gerai Evaluasi Pendidikan 1,bimbingan belajar matematika,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 1 modul pembelajaran siswa,Pendidikan,gerai evaluasi pendidikan 1,Gerai Evaluasi Pendidikan 1,modul pembelajaran siswa,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 2 biaya ujian kompetensi,Pendidikan,gerai evaluasi pendidikan 2,Gerai Evaluasi Pendidikan 2,biaya ujian kompetensi,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 2 praktikum laboratorium kampus,Pendidikan,gerai evaluasi pendidikan 2,Gerai Evaluasi Pendidikan 2,praktikum laboratorium kampus,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 2 pendaftaran pelatihan profesional,Pendidikan,gerai evaluasi pendidikan 2,Gerai Evaluasi Pendidikan 2,pendaftaran pelatihan profesional,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 2 keanggotaan perpustakaan akademik,Pendidikan,gerai evaluasi pendidikan 2,Gerai Evaluasi Pendidikan 2,keanggotaan perpustakaan akademik,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 2 buku referensi perkuliahan,Pendidikan,gerai evaluasi pendidikan 2,Gerai Evaluasi Pendidikan 2,buku referensi perkuliahan,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 3 kelas daring pemrograman,Pendidikan,gerai evaluasi pendidikan 3,Gerai Evaluasi Pendidikan 3,kelas daring pemrograman,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 3 biaya sertifikasi keahlian,Pendidikan,gerai evaluasi pendidikan 3,Gerai Evaluasi Pendidikan 3,biaya sertifikasi keahlian,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 3 kursus komputer dasar,Pendidikan,gerai evaluasi pendidikan 3,Gerai Evaluasi Pendidikan 3,kursus komputer dasar,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 3 uang pangkal pendidikan,Pendidikan,gerai evaluasi pendidikan 3,Gerai Evaluasi Pendidikan 3,uang pangkal pendidikan,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 3 biaya kegiatan akademik,Pendidikan,gerai evaluasi pendidikan 3,Gerai Evaluasi Pendidikan 3,biaya kegiatan akademik,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 4 pendaftaran seminar ilmiah,Pendidikan,gerai evaluasi pendidikan 4,Gerai Evaluasi Pendidikan 4,pendaftaran seminar ilmiah,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 4 bimbingan tugas akhir,Pendidikan,gerai evaluasi pendidikan 4,Gerai Evaluasi Pendidikan 4,bimbingan tugas akhir,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 4 pelatihan keterampilan kerja,Pendidikan,gerai evaluasi pendidikan 4,Gerai Evaluasi Pendidikan 4,pelatihan keterampilan kerja,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 4 pembelian alat tulis belajar,Pendidikan,gerai evaluasi pendidikan 4,Gerai Evaluasi Pendidikan 4,pembelian alat tulis belajar,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 4 biaya les privat,Pendidikan,gerai evaluasi pendidikan 4,Gerai Evaluasi Pendidikan 4,biaya les privat,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 5 ujian masuk perguruan tinggi,Pendidikan,gerai evaluasi pendidikan 5,Gerai Evaluasi Pendidikan 5,ujian masuk perguruan tinggi,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 5 modul kursus online,Pendidikan,gerai evaluasi pendidikan 5,Gerai Evaluasi Pendidikan 5,modul kursus online,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 5 biaya pendidikan anak,Pendidikan,gerai evaluasi pendidikan 5,Gerai Evaluasi Pendidikan 5,biaya pendidikan anak,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 5 pelatihan bahasa Inggris,Pendidikan,gerai evaluasi pendidikan 5,Gerai Evaluasi Pendidikan 5,pelatihan bahasa Inggris,synthetic_independent_holdout_v1
+Gerai Evaluasi Pendidikan 5 pembayaran administrasi sekolah,Pendidikan,gerai evaluasi pendidikan 5,Gerai Evaluasi Pendidikan 5,pembayaran administrasi sekolah,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 1 pembelian meja ruang tamu,Rumah Tangga,gerai evaluasi rumah 1,Gerai Evaluasi Rumah 1,pembelian meja ruang tamu,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 1 lemari pakaian dan rak kayu,Rumah Tangga,gerai evaluasi rumah 1,Gerai Evaluasi Rumah 1,lemari pakaian dan rak kayu,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 1 semen pasir untuk renovasi,Rumah Tangga,gerai evaluasi rumah 1,Gerai Evaluasi Rumah 1,semen pasir untuk renovasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 1 isi ulang tabung gas LPG,Rumah Tangga,gerai evaluasi rumah 1,Gerai Evaluasi Rumah 1,isi ulang tabung gas LPG,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 1 panci wajan dan alat dapur,Rumah Tangga,gerai evaluasi rumah 1,Gerai Evaluasi Rumah 1,panci wajan dan alat dapur,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 2 detergen dan cairan pembersih,Rumah Tangga,gerai evaluasi rumah 2,Gerai Evaluasi Rumah 2,detergen dan cairan pembersih,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 2 peralatan kebersihan lantai,Rumah Tangga,gerai evaluasi rumah 2,Gerai Evaluasi Rumah 2,peralatan kebersihan lantai,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 2 lampu dan kabel rumah,Rumah Tangga,gerai evaluasi rumah 2,Gerai Evaluasi Rumah 2,lampu dan kabel rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 2 kasur bantal dan sprei,Rumah Tangga,gerai evaluasi rumah 2,Gerai Evaluasi Rumah 2,kasur bantal dan sprei,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 2 perlengkapan renovasi kamar,Rumah Tangga,gerai evaluasi rumah 2,Gerai Evaluasi Rumah 2,perlengkapan renovasi kamar,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 3 pembelian sofa keluarga,Rumah Tangga,gerai evaluasi rumah 3,Gerai Evaluasi Rumah 3,pembelian sofa keluarga,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 3 rak penyimpanan dapur,Rumah Tangga,gerai evaluasi rumah 3,Gerai Evaluasi Rumah 3,rak penyimpanan dapur,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 3 cat tembok dan kuas,Rumah Tangga,gerai evaluasi rumah 3,Gerai Evaluasi Rumah 3,cat tembok dan kuas,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 3 peralatan memasak rumah,Rumah Tangga,gerai evaluasi rumah 3,Gerai Evaluasi Rumah 3,peralatan memasak rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 3 pembelian sapu dan pel,Rumah Tangga,gerai evaluasi rumah 3,Gerai Evaluasi Rumah 3,pembelian sapu dan pel,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 4 perlengkapan kamar mandi,Rumah Tangga,gerai evaluasi rumah 4,Gerai Evaluasi Rumah 4,perlengkapan kamar mandi,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 4 pembelian tirai jendela,Rumah Tangga,gerai evaluasi rumah 4,Gerai Evaluasi Rumah 4,pembelian tirai jendela,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 4 peralatan listrik rumah tangga,Rumah Tangga,gerai evaluasi rumah 4,Gerai Evaluasi Rumah 4,peralatan listrik rumah tangga,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 4 keramik untuk lantai rumah,Rumah Tangga,gerai evaluasi rumah 4,Gerai Evaluasi Rumah 4,keramik untuk lantai rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 4 tabung gas untuk memasak,Rumah Tangga,gerai evaluasi rumah 4,Gerai Evaluasi Rumah 4,tabung gas untuk memasak,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 5 perabot ruang makan,Rumah Tangga,gerai evaluasi rumah 5,Gerai Evaluasi Rumah 5,perabot ruang makan,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 5 pembelian ember dan gayung,Rumah Tangga,gerai evaluasi rumah 5,Gerai Evaluasi Rumah 5,pembelian ember dan gayung,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 5 perlengkapan cuci pakaian,Rumah Tangga,gerai evaluasi rumah 5,Gerai Evaluasi Rumah 5,perlengkapan cuci pakaian,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 5 alat pertukangan rumah,Rumah Tangga,gerai evaluasi rumah 5,Gerai Evaluasi Rumah 5,alat pertukangan rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Rumah 5 pembelian meja belajar rumah,Rumah Tangga,gerai evaluasi rumah 5,Gerai Evaluasi Rumah 5,pembelian meja belajar rumah,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 1 biaya cetak dan fotokopi dokumen,Lainnya,gerai evaluasi lainnya 1,Gerai Evaluasi Lainnya 1,biaya cetak dan fotokopi dokumen,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 1 jasa pengesahan akta notaris,Lainnya,gerai evaluasi lainnya 1,Gerai Evaluasi Lainnya 1,jasa pengesahan akta notaris,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 1 biaya administrasi rekening bank,Lainnya,gerai evaluasi lainnya 1,Gerai Evaluasi Lainnya 1,biaya administrasi rekening bank,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 1 pengiriman surat melalui kantor pos,Lainnya,gerai evaluasi lainnya 1,Gerai Evaluasi Lainnya 1,pengiriman surat melalui kantor pos,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 1 donasi untuk kegiatan sosial,Lainnya,gerai evaluasi lainnya 1,Gerai Evaluasi Lainnya 1,donasi untuk kegiatan sosial,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 2 pembelian materai elektronik,Lainnya,gerai evaluasi lainnya 2,Gerai Evaluasi Lainnya 2,pembelian materai elektronik,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 2 pengurusan surat keterangan,Lainnya,gerai evaluasi lainnya 2,Gerai Evaluasi Lainnya 2,pengurusan surat keterangan,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 2 biaya cetak berkas administrasi,Lainnya,gerai evaluasi lainnya 2,Gerai Evaluasi Lainnya 2,biaya cetak berkas administrasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 2 iuran organisasi masyarakat,Lainnya,gerai evaluasi lainnya 2,Gerai Evaluasi Lainnya 2,iuran organisasi masyarakat,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 2 jasa pengiriman dokumen,Lainnya,gerai evaluasi lainnya 2,Gerai Evaluasi Lainnya 2,jasa pengiriman dokumen,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 3 biaya layanan administrasi umum,Lainnya,gerai evaluasi lainnya 3,Gerai Evaluasi Lainnya 3,biaya layanan administrasi umum,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 3 pembayaran denda administrasi,Lainnya,gerai evaluasi lainnya 3,Gerai Evaluasi Lainnya 3,pembayaran denda administrasi,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 3 jasa legalisasi dokumen,Lainnya,gerai evaluasi lainnya 3,Gerai Evaluasi Lainnya 3,jasa legalisasi dokumen,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 3 biaya pengurusan perizinan,Lainnya,gerai evaluasi lainnya 3,Gerai Evaluasi Lainnya 3,biaya pengurusan perizinan,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 3 donasi bantuan bencana,Lainnya,gerai evaluasi lainnya 3,Gerai Evaluasi Lainnya 3,donasi bantuan bencana,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 4 jasa penjilidan laporan,Lainnya,gerai evaluasi lainnya 4,Gerai Evaluasi Lainnya 4,jasa penjilidan laporan,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 4 biaya administrasi transfer,Lainnya,gerai evaluasi lainnya 4,Gerai Evaluasi Lainnya 4,biaya administrasi transfer,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 4 pengurusan dokumen kependudukan,Lainnya,gerai evaluasi lainnya 4,Gerai Evaluasi Lainnya 4,pengurusan dokumen kependudukan,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 4 jasa penerjemahan dokumen,Lainnya,gerai evaluasi lainnya 4,Gerai Evaluasi Lainnya 4,jasa penerjemahan dokumen,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 4 biaya layanan pos,Lainnya,gerai evaluasi lainnya 4,Gerai Evaluasi Lainnya 4,biaya layanan pos,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 5 pembayaran iuran komunitas,Lainnya,gerai evaluasi lainnya 5,Gerai Evaluasi Lainnya 5,pembayaran iuran komunitas,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 5 jasa cetak kartu identitas,Lainnya,gerai evaluasi lainnya 5,Gerai Evaluasi Lainnya 5,jasa cetak kartu identitas,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 5 biaya pengurusan surat tanah,Lainnya,gerai evaluasi lainnya 5,Gerai Evaluasi Lainnya 5,biaya pengurusan surat tanah,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 5 jasa pemotongan rambut salon,Lainnya,gerai evaluasi lainnya 5,Gerai Evaluasi Lainnya 5,jasa pemotongan rambut salon,synthetic_independent_holdout_v1
+Gerai Evaluasi Lainnya 5 biaya administrasi kantor,Lainnya,gerai evaluasi lainnya 5,Gerai Evaluasi Lainnya 5,biaya administrasi kantor,synthetic_independent_holdout_v1

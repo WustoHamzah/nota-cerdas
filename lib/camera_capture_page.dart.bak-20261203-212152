@@ -1,0 +1,270 @@
+import 'dart:typed_data';
+
+import 'package:camera/camera.dart';
+import 'package:flutter/material.dart';
+
+class CameraCapturePage extends StatefulWidget {
+  const CameraCapturePage({super.key});
+
+  @override
+  State<CameraCapturePage> createState() => _CameraCapturePageState();
+}
+
+class _CameraCapturePageState extends State<CameraCapturePage> {
+  CameraController? _controller;
+
+  bool _initializing = true;
+  bool _capturing = false;
+  String? _errorMessage;
+
+  @override
+  void initState() {
+    super.initState();
+    _initializeCamera();
+  }
+
+  Future<void> _initializeCamera() async {
+    if (mounted) {
+      setState(() {
+        _initializing = true;
+        _errorMessage = null;
+      });
+    }
+
+    CameraController? nextController;
+
+    try {
+      final cameras = await availableCameras();
+
+      if (cameras.isEmpty) {
+        throw StateError(
+          'Tidak ada kamera yang terdeteksi pada perangkat ini.',
+        );
+      }
+
+      final selectedCamera = cameras.firstWhere(
+        (camera) =>
+            camera.lensDirection == CameraLensDirection.back,
+        orElse: () => cameras.first,
+      );
+
+      nextController = CameraController(
+        selectedCamera,
+        ResolutionPreset.high,
+        enableAudio: false,
+      );
+
+      await nextController.initialize();
+
+      if (!mounted) {
+        await nextController.dispose();
+        return;
+      }
+
+      final previous = _controller;
+
+      setState(() {
+        _controller = nextController;
+        _initializing = false;
+        _errorMessage = null;
+      });
+
+      await previous?.dispose();
+    } catch (error) {
+      await nextController?.dispose();
+
+      if (!mounted) return;
+
+      setState(() {
+        _controller = null;
+        _initializing = false;
+        _errorMessage = _friendlyCameraError(error);
+      });
+    }
+  }
+
+  String _friendlyCameraError(Object error) {
+    final message = error.toString().toLowerCase();
+
+    if (message.contains('permission') ||
+        message.contains('notallowed')) {
+      return 'Izin kamera ditolak. Izinkan akses kamera untuk localhost melalui ikon pengaturan situs di Chrome, lalu coba lagi.';
+    }
+
+    if (message.contains('notfound') ||
+        message.contains('no camera')) {
+      return 'Kamera tidak ditemukan. Pastikan webcam terhubung dan tidak sedang dipakai aplikasi lain.';
+    }
+
+    return 'Kamera tidak dapat dibuka. Periksa izin browser dan pastikan kamera tidak sedang digunakan aplikasi lain. Detail: $error';
+  }
+
+  Future<void> _capture() async {
+    final controller = _controller;
+
+    if (controller == null ||
+        !controller.value.isInitialized ||
+        _capturing) {
+      return;
+    }
+
+    setState(() => _capturing = true);
+
+    try {
+      final image = await controller.takePicture();
+      final bytes = await image.readAsBytes();
+
+      if (bytes.isEmpty) {
+        throw StateError('Kamera menghasilkan gambar kosong.');
+      }
+
+      if (!mounted) return;
+
+      Navigator.of(context).pop<Uint8List>(bytes);
+    } catch (error) {
+      if (!mounted) return;
+
+      setState(() {
+        _capturing = false;
+        _errorMessage = 'Foto gagal diambil: $error';
+      });
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller?.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = _controller;
+
+    return Scaffold(
+      backgroundColor: const Color(0xFF10121A),
+      appBar: AppBar(
+        backgroundColor: const Color(0xFF10121A),
+        foregroundColor: Colors.white,
+        title: const Text('Ambil foto nota'),
+        leading: IconButton(
+          tooltip: 'Tutup kamera',
+          onPressed: () => Navigator.of(context).pop(),
+          icon: const Icon(Icons.close_rounded),
+        ),
+      ),
+      body: SafeArea(
+        child: Column(
+          children: [
+            Expanded(
+              child: Center(
+                child: _initializing
+                    ? const CircularProgressIndicator(
+                        color: Colors.white,
+                      )
+                    : controller != null &&
+                            controller.value.isInitialized
+                        ? Padding(
+                            padding: const EdgeInsets.all(12),
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(18),
+                              child: AspectRatio(
+                                aspectRatio:
+                                    controller.value.aspectRatio,
+                                child: CameraPreview(controller),
+                              ),
+                            ),
+                          )
+                        : Padding(
+                            padding: const EdgeInsets.all(24),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                const Icon(
+                                  Icons.no_photography_outlined,
+                                  color: Colors.white70,
+                                  size: 52,
+                                ),
+                                const SizedBox(height: 16),
+                                Text(
+                                  _errorMessage ??
+                                      'Kamera belum tersedia.',
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    height: 1.5,
+                                  ),
+                                ),
+                                const SizedBox(height: 18),
+                                OutlinedButton.icon(
+                                  onPressed: _initializeCamera,
+                                  icon: const Icon(
+                                    Icons.refresh_rounded,
+                                  ),
+                                  label: const Text('Coba lagi'),
+                                ),
+                              ],
+                            ),
+                          ),
+              ),
+            ),
+            if (controller != null &&
+                controller.value.isInitialized)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  24,
+                  12,
+                  24,
+                  24,
+                ),
+                child: Column(
+                  children: [
+                    const Text(
+                      'Posisikan seluruh struk di dalam layar. Pastikan tulisan terlihat jelas dan tidak buram.',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Colors.white70,
+                        height: 1.4,
+                      ),
+                    ),
+                    const SizedBox(height: 18),
+                    SizedBox(
+                      width: double.infinity,
+                      child: FilledButton.icon(
+                        onPressed: _capturing ? null : _capture,
+                        icon: _capturing
+                            ? const SizedBox(
+                                width: 18,
+                                height: 18,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2,
+                                  color: Colors.white,
+                                ),
+                              )
+                            : const Icon(
+                                Icons.camera_alt_rounded,
+                              ),
+                        label: Text(
+                          _capturing
+                              ? 'Mengambil foto...'
+                              : 'Ambil foto nota',
+                        ),
+                        style: FilledButton.styleFrom(
+                          backgroundColor:
+                              const Color(0xFF6558E8),
+                          foregroundColor: Colors.white,
+                          padding: const EdgeInsets.symmetric(
+                            vertical: 16,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}

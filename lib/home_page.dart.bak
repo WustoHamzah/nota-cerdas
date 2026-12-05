@@ -1,0 +1,1797 @@
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:file_picker/file_picker.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'api_service.dart';
+import 'landing_page.dart';
+import 'local_classifier.dart';
+import 'local_ocr_service.dart';
+import 'local_receipt_parser.dart';
+import 'local_store.dart';
+import 'sync_service.dart';
+
+const Color _ink = Color(0xFF172033);
+const Color _muted = Color(0xFF748099);
+const Color _purple = Color(0xFF6558E8);
+const Color _surface = Colors.white;
+
+class HomePage extends StatefulWidget {
+  const HomePage({super.key});
+
+  @override
+  State<HomePage> createState() => _HomePageState();
+}
+
+class _HomePageState extends State<HomePage> {
+  int _tab = 0;
+  int _userId = 0;
+  String _name = 'Pengguna';
+  String _email = '';
+  bool _loading = true;
+  bool _refreshing = false;
+  bool _online = false;
+  int _pendingCount = 0;
+  List<Map<String, dynamic>> _categories = [];
+  List<Map<String, dynamic>> _transactions = [];
+  String _historyFilter = 'Semua';
+  final TextEditingController _historySearchCtrl = TextEditingController();
+  DateTimeRange? _historyRange;
+  bool _authPromptOpen = false;
+  Uint8List? _scanBytes;
+  String _scanMessage =
+      'Ambil foto atau pilih gambar struk untuk mulai membaca nota.';
+  bool _scanBusy = false;
+  Map<String, dynamic>? _scanDraft;
+
+  @override
+  void initState() {
+    super.initState();
+    _initialize();
+  }
+
+  @override
+  void dispose() {
+    _historySearchCtrl.dispose();
+    super.dispose();
+  }
+
+  Future<void> _initialize() async {
+    final prefs = await SharedPreferences.getInstance();
+    _userId = prefs.getInt('user_id') ?? 0;
+    _name = prefs.getString('nama') ?? 'Pengguna';
+    _email = prefs.getString('email') ?? '';
+    _categories = await LocalStore.getCategories();
+    await _reloadLocal();
+    if (mounted) setState(() => _loading = false);
+    await _refresh(sync: true, quiet: true);
+  }
+
+  Future<void> _reloadLocal() async {
+    if (_userId <= 0) return;
+    final categories = await LocalStore.getCategories();
+    final transactions = await LocalStore.getTransactions(_userId);
+    final pending = await LocalStore.getPendingCount(_userId);
+    if (!mounted) return;
+    setState(() {
+      _categories = categories;
+      _transactions = transactions;
+      _pendingCount = pending;
+    });
+  }
+
+  Future<void> _refresh({bool sync = true, bool quiet = false}) async {
+    if (_userId <= 0) return;
+    if (!quiet && mounted) setState(() => _refreshing = true);
+    if (sync) {
+      final result = await SyncService.syncNow(_userId);
+      if (mounted) {
+        setState(() {
+          _online = result.online;
+          _pendingCount = result.pendingCount;
+        });
+        if (!quiet)
+          _message(result.message,
+              error: !result.online && result.pendingCount > 0);
+        if (result.authExpired) _showAuthExpiredPrompt();
+      }
+    } else {
+      final health = await ApiService.health();
+      if (mounted) setState(() => _online = health['success'] == true);
+    }
+    await _reloadLocal();
+    if (mounted) setState(() => _refreshing = false);
+  }
+
+  Future<void> _showAuthExpiredPrompt() async {
+    if (!mounted || _authPromptOpen) return;
+    _authPromptOpen = true;
+    final shouldLogin = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Sesi perlu diperbarui'),
+        content: const Text(
+          'Token akun sudah kedaluwarsa. Transaksi lokal tetap tersimpan, tetapi sinkronisasi memerlukan login ulang.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: const Text('Tetap offline'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: const Text('Login ulang'),
+          ),
+        ],
+      ),
+    );
+    _authPromptOpen = false;
+    if (shouldLogin == true) {
+      await ApiService.clearToken();
+      await LocalStore.clearSession();
+      if (!mounted) return;
+      Navigator.pushAndRemoveUntil(
+        context,
+        MaterialPageRoute(builder: (_) => const LandingPage()),
+        (route) => false,
+      );
+    }
+  }
+
+  String get _currentMonth {
+    final now = DateTime.now();
+    return '${now.year}-${now.month.toString().padLeft(2, '0')}';
+  }
+
+  List<Map<String, dynamic>> get _thisMonthTransactions => _transactions
+      .where(
+          (e) => (e['purchased_at'] ?? '').toString().startsWith(_currentMonth))
+      .toList();
+
+  int get _monthTotal => _thisMonthTransactions.fold<int>(
+        0,
+        (sum, item) =>
+            sum + (int.tryParse(item['total_rupiah']?.toString() ?? '') ?? 0),
+      );
+
+  void _message(String text, {bool error = false}) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(
+        content: Text(text),
+        backgroundColor:
+            error ? const Color(0xFFB93838) : const Color(0xFF26334D),
+        behavior: SnackBarBehavior.floating,
+      ));
+  }
+
+  String _rupiah(dynamic value) {
+    final number = int.tryParse(value?.toString() ?? '') ?? 0;
+    final digits = number.toString();
+    final buffer = StringBuffer();
+    for (var i = 0; i < digits.length; i++) {
+      buffer.write(digits[i]);
+      final remaining = digits.length - i - 1;
+      if (remaining > 0 && remaining % 3 == 0) buffer.write('.');
+    }
+    return 'Rp ${buffer.toString()}';
+  }
+
+  String _dateLabel(dynamic value) {
+    final parsed = DateTime.tryParse(value?.toString() ?? '');
+    if (parsed == null) return '-';
+    return '${parsed.day.toString().padLeft(2, '0')}/${parsed.month.toString().padLeft(2, '0')}/${parsed.year}';
+  }
+
+  IconData _categoryIcon(String name) {
+    final value = name.toLowerCase();
+    if (value.contains('makan')) return Icons.restaurant_rounded;
+    if (value.contains('transport')) return Icons.directions_car_rounded;
+    if (value.contains('belanja')) return Icons.shopping_bag_rounded;
+    if (value.contains('kesehatan')) return Icons.medical_services_rounded;
+    if (value.contains('tagihan')) return Icons.receipt_long_rounded;
+    if (value.contains('hiburan')) return Icons.movie_rounded;
+    if (value.contains('pendidikan')) return Icons.school_rounded;
+    if (value.contains('rumah')) return Icons.home_work_rounded;
+    return Icons.category_rounded;
+  }
+
+  Color _categoryColor(int index) {
+    const colors = [
+      Color(0xFF6D5CE8),
+      Color(0xFF2196A6),
+      Color(0xFFEE9A43),
+      Color(0xFFE16D83),
+      Color(0xFF5887D9),
+      Color(0xFF8B69C6),
+      Color(0xFF4A9A75),
+      Color(0xFFB28A45),
+      Color(0xFF8791A5),
+    ];
+    return colors[index % colors.length];
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_loading) {
+      return const Scaffold(
+          body: Center(child: CircularProgressIndicator(color: _purple)));
+    }
+    final wide = MediaQuery.sizeOf(context).width >= 900;
+    final pages = [
+      _buildDashboard(),
+      _buildScan(),
+      _buildHistory(),
+      _buildReports(),
+      _buildProfile()
+    ];
+    return Scaffold(
+      backgroundColor: const Color(0xFFF5F6FB),
+      appBar: AppBar(
+        backgroundColor: const Color(0xFFF5F6FB),
+        surfaceTintColor: Colors.transparent,
+        titleSpacing: wide ? 28 : 18,
+        title: Row(children: [
+          Container(
+            width: 38,
+            height: 38,
+            decoration: BoxDecoration(
+                color: _purple, borderRadius: BorderRadius.circular(12)),
+            child: const Icon(Icons.receipt_long_rounded,
+                color: Colors.white, size: 22),
+          ),
+          const SizedBox(width: 11),
+          const Text('Nota Cerdas',
+              style: TextStyle(
+                  color: _ink, fontWeight: FontWeight.w800, fontSize: 19)),
+        ]),
+        actions: [
+          _ConnectionPill(online: _online, pending: _pendingCount),
+          const SizedBox(width: 10),
+          IconButton(
+            tooltip: 'Sinkronkan data',
+            onPressed: _refreshing ? null : () => _refresh(),
+            icon: _refreshing
+                ? const SizedBox(
+                    width: 20,
+                    height: 20,
+                    child: CircularProgressIndicator(strokeWidth: 2))
+                : const Icon(Icons.sync_rounded, color: _ink),
+          ),
+          const SizedBox(width: 12),
+        ],
+      ),
+      body: wide
+          ? Row(children: [
+              const SizedBox(width: 16),
+              NavigationRail(
+                selectedIndex: _tab,
+                onDestinationSelected: (value) => setState(() => _tab = value),
+                labelType: NavigationRailLabelType.all,
+                backgroundColor: Colors.transparent,
+                indicatorColor: const Color(0xFFE9E7FF),
+                destinations: const [
+                  NavigationRailDestination(
+                      icon: Icon(Icons.grid_view_rounded),
+                      label: Text('Dashboard')),
+                  NavigationRailDestination(
+                      icon: Icon(Icons.document_scanner_rounded),
+                      label: Text('Scan Nota')),
+                  NavigationRailDestination(
+                      icon: Icon(Icons.history_rounded),
+                      label: Text('Riwayat')),
+                  NavigationRailDestination(
+                      icon: Icon(Icons.bar_chart_rounded),
+                      label: Text('Laporan')),
+                  NavigationRailDestination(
+                      icon: Icon(Icons.person_outline_rounded),
+                      label: Text('Profil')),
+                ],
+              ),
+              const VerticalDivider(width: 1, color: Color(0xFFE9EBF2)),
+              Expanded(child: _pageFrame(pages[_tab])),
+            ])
+          : _pageFrame(pages[_tab]),
+      bottomNavigationBar: wide
+          ? null
+          : NavigationBar(
+              selectedIndex: _tab,
+              onDestinationSelected: (value) => setState(() => _tab = value),
+              backgroundColor: Colors.white,
+              indicatorColor: const Color(0xFFE9E7FF),
+              destinations: const [
+                NavigationDestination(
+                    icon: Icon(Icons.grid_view_rounded), label: 'Beranda'),
+                NavigationDestination(
+                    icon: Icon(Icons.document_scanner_rounded), label: 'Scan'),
+                NavigationDestination(
+                    icon: Icon(Icons.history_rounded), label: 'Riwayat'),
+                NavigationDestination(
+                    icon: Icon(Icons.bar_chart_rounded), label: 'Laporan'),
+                NavigationDestination(
+                    icon: Icon(Icons.person_outline_rounded), label: 'Profil'),
+              ],
+            ),
+      floatingActionButton: _tab == 0 || _tab == 2
+          ? FloatingActionButton.extended(
+              onPressed: () => _openEditor(),
+              backgroundColor: _purple,
+              foregroundColor: Colors.white,
+              icon: const Icon(Icons.add_rounded),
+              label: const Text('Tambah Nota'),
+            )
+          : null,
+    );
+  }
+
+  Widget _pageFrame(Widget child) => Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 1320),
+          child: Padding(
+            padding: EdgeInsets.fromLTRB(
+                MediaQuery.sizeOf(context).width >= 900 ? 30 : 18,
+                14,
+                MediaQuery.sizeOf(context).width >= 900 ? 30 : 18,
+                22),
+            child: child,
+          ),
+        ),
+      );
+
+  Widget _sectionTitle(String title, {String? subtitle, Widget? trailing}) =>
+      Row(
+        crossAxisAlignment: CrossAxisAlignment.end,
+        children: [
+          Expanded(
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                Text(title,
+                    style: const TextStyle(
+                        fontSize: 21,
+                        fontWeight: FontWeight.w800,
+                        color: _ink)),
+                if (subtitle != null) ...[
+                  const SizedBox(height: 4),
+                  Text(subtitle,
+                      style: const TextStyle(color: _muted, fontSize: 12.5)),
+                ],
+              ])),
+          if (trailing != null) trailing,
+        ],
+      );
+
+  Widget _buildDashboard() {
+    final recent = [..._thisMonthTransactions]..sort((a, b) =>
+        (b['purchased_at'] ?? '')
+            .toString()
+            .compareTo((a['purchased_at'] ?? '').toString()));
+    final totals = <String, int>{};
+    for (final item in _thisMonthTransactions) {
+      final name = item['category_name']?.toString() ?? 'Lainnya';
+      totals[name] = (totals[name] ?? 0) +
+          (int.tryParse(item['total_rupiah']?.toString() ?? '') ?? 0);
+    }
+    final sortedCategories = totals.entries.toList()
+      ..sort((a, b) => b.value.compareTo(a.value));
+    return ListView(
+      children: [
+        _sectionTitle('Halo, $_name',
+            subtitle: 'Berikut ringkasan pengeluaranmu bulan ini.'),
+        const SizedBox(height: 20),
+        LayoutBuilder(builder: (context, constraints) {
+          final compact = constraints.maxWidth < 650;
+          if (compact) {
+            return Column(children: [
+              _heroTotalCard(),
+              const SizedBox(height: 12),
+              _statCard(
+                  'Transaksi bulan ini',
+                  '${_thisMonthTransactions.length}',
+                  Icons.receipt_rounded,
+                  const Color(0xFF2196A6)),
+              const SizedBox(height: 12),
+              _statCard('Menunggu sinkron', '$_pendingCount',
+                  Icons.cloud_upload_outlined, const Color(0xFFEE9A43)),
+            ]);
+          }
+          return Row(children: [
+            Expanded(flex: 2, child: _heroTotalCard()),
+            const SizedBox(width: 14),
+            Expanded(
+                child: _statCard(
+                    'Transaksi bulan ini',
+                    '${_thisMonthTransactions.length}',
+                    Icons.receipt_rounded,
+                    const Color(0xFF2196A6))),
+            const SizedBox(width: 14),
+            Expanded(
+                child: _statCard('Menunggu sinkron', '$_pendingCount',
+                    Icons.cloud_upload_outlined, const Color(0xFFEE9A43))),
+          ]);
+        }),
+        const SizedBox(height: 24),
+        LayoutBuilder(builder: (context, constraints) {
+          final wide = constraints.maxWidth > 760;
+          final categoryPanel = _panel(
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              _sectionTitle('Pengeluaran per kategori',
+                  subtitle: 'Distribusi pengeluaran bulan $_currentMonth'),
+              const SizedBox(height: 18),
+              if (sortedCategories.isEmpty)
+                const _EmptyState(
+                    icon: Icons.insert_chart_outlined_rounded,
+                    title: 'Belum ada pengeluaran',
+                    detail: 'Nota yang kamu simpan akan muncul di sini.')
+              else
+                ...sortedCategories
+                    .take(6)
+                    .toList()
+                    .asMap()
+                    .entries
+                    .map((entry) {
+                  final item = entry.value;
+                  final percent =
+                      _monthTotal == 0 ? 0.0 : item.value / _monthTotal;
+                  return Padding(
+                    padding: const EdgeInsets.only(bottom: 15),
+                    child: Column(children: [
+                      Row(children: [
+                        Expanded(
+                            child: Text(item.key,
+                                style: const TextStyle(
+                                    fontWeight: FontWeight.w600, color: _ink))),
+                        Text(_rupiah(item.value),
+                            style: const TextStyle(
+                                fontWeight: FontWeight.w700, color: _ink)),
+                      ]),
+                      const SizedBox(height: 8),
+                      ClipRRect(
+                          borderRadius: BorderRadius.circular(20),
+                          child: LinearProgressIndicator(
+                              value: percent,
+                              minHeight: 9,
+                              backgroundColor: const Color(0xFFF0F1F6),
+                              color: _categoryColor(entry.key))),
+                    ]),
+                  );
+                }),
+            ]),
+          );
+          final recentPanel = _panel(
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              _sectionTitle('Aktivitas terbaru',
+                  subtitle: 'Transaksi terakhir yang tercatat'),
+              const SizedBox(height: 12),
+              if (recent.isEmpty)
+                const _EmptyState(
+                    icon: Icons.receipt_long_outlined,
+                    title: 'Belum ada nota',
+                    detail: 'Mulai dengan menambahkan transaksi pertama.')
+              else
+                ...recent.take(5).map(_transactionTile),
+              if (recent.isNotEmpty)
+                Align(
+                    alignment: Alignment.centerRight,
+                    child: TextButton(
+                        onPressed: () => setState(() => _tab = 2),
+                        child: const Text('Lihat semua riwayat'))),
+            ]),
+          );
+          if (wide) {
+            return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Expanded(flex: 3, child: categoryPanel),
+              const SizedBox(width: 16),
+              Expanded(flex: 2, child: recentPanel),
+            ]);
+          }
+          return Column(children: [
+            categoryPanel,
+            const SizedBox(height: 16),
+            recentPanel
+          ]);
+        }),
+        const SizedBox(height: 18),
+        _panel(
+          child: Row(children: [
+            Container(
+                width: 46,
+                height: 46,
+                decoration: BoxDecoration(
+                    color: const Color(0xFFECEAFF),
+                    borderRadius: BorderRadius.circular(15)),
+                child: const Icon(Icons.lightbulb_outline_rounded,
+                    color: _purple)),
+            const SizedBox(width: 14),
+            Expanded(
+                child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                  const Text('Catat pengeluaran secara konsisten',
+                      style:
+                          TextStyle(color: _ink, fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 4),
+                  Text(
+                      _online
+                          ? 'Data tersimpan di perangkat dan dapat disinkronkan ke akun.'
+                          : 'Kamu sedang offline. Nota tetap dapat dibuat dan akan disinkronkan saat server tersedia.',
+                      style: const TextStyle(color: _muted, fontSize: 12.5)),
+                ])),
+          ]),
+        ),
+      ],
+    );
+  }
+
+  Widget _heroTotalCard() => Container(
+        constraints: const BoxConstraints(minHeight: 142),
+        padding: const EdgeInsets.all(22),
+        decoration: BoxDecoration(
+          gradient: const LinearGradient(
+              colors: [Color(0xFF5145C9), Color(0xFF8173F0)],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight),
+          borderRadius: BorderRadius.circular(24),
+          boxShadow: [
+            BoxShadow(
+                color: _purple.withOpacity(0.18),
+                blurRadius: 24,
+                offset: const Offset(0, 10))
+          ],
+        ),
+        child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Row(children: [
+                const Icon(Icons.account_balance_wallet_outlined,
+                    color: Colors.white70, size: 18),
+                const SizedBox(width: 8),
+                const Text('Total pengeluaran bulan ini',
+                    style: TextStyle(
+                        color: Colors.white70, fontWeight: FontWeight.w600)),
+                const Spacer(),
+                const Icon(Icons.trending_up_rounded, color: Colors.white70)
+              ]),
+              const SizedBox(height: 14),
+              Text(_rupiah(_monthTotal),
+                  style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 27,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: -0.5)),
+              const SizedBox(height: 5),
+              Text(
+                  '$_currentMonth • ${_thisMonthTransactions.length} transaksi',
+                  style: const TextStyle(color: Colors.white70, fontSize: 12)),
+            ]),
+      );
+
+  Widget _statCard(String title, String value, IconData icon, Color color) =>
+      Container(
+        constraints: const BoxConstraints(minHeight: 142),
+        padding: const EdgeInsets.all(20),
+        decoration: BoxDecoration(
+            color: Colors.white,
+            borderRadius: BorderRadius.circular(24),
+            border: Border.all(color: const Color(0xFFEAECF2))),
+        child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Container(
+                  width: 38,
+                  height: 38,
+                  decoration: BoxDecoration(
+                      color: color.withOpacity(0.12),
+                      borderRadius: BorderRadius.circular(12)),
+                  child: Icon(icon, color: color, size: 20)),
+              const SizedBox(height: 13),
+              Text(value,
+                  style: const TextStyle(
+                      fontSize: 24, fontWeight: FontWeight.w900, color: _ink)),
+              const SizedBox(height: 3),
+              Text(title,
+                  style: const TextStyle(fontSize: 11.5, color: _muted)),
+            ]),
+      );
+
+  Widget _panel({required Widget child}) => Container(
+        padding: const EdgeInsets.all(20),
+        decoration: BoxDecoration(
+            color: _surface,
+            borderRadius: BorderRadius.circular(23),
+            border: Border.all(color: const Color(0xFFEAECF2))),
+        child: child,
+      );
+
+  Widget _transactionTile(Map<String, dynamic> item) {
+    final category = item['category_name']?.toString() ?? 'Lainnya';
+    final index = _categories.indexWhere((e) => e['name'] == category);
+    final color = _categoryColor(index < 0 ? 8 : index);
+    final syncStatus = item['sync_status']?.toString() ?? 'synced';
+    final pending = syncStatus != 'synced';
+    final failed = syncStatus == 'failed';
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 7),
+      child: Row(children: [
+        Container(
+            width: 42,
+            height: 42,
+            decoration: BoxDecoration(
+                color: color.withOpacity(0.12),
+                borderRadius: BorderRadius.circular(13)),
+            child: Icon(_categoryIcon(category), color: color, size: 20)),
+        const SizedBox(width: 11),
+        Expanded(
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text((item['merchant_name'] ?? 'Transaksi').toString(),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                  color: _ink, fontWeight: FontWeight.w700, fontSize: 13)),
+          const SizedBox(height: 3),
+          Text('$category • ${_dateLabel(item['purchased_at'])}',
+              style: const TextStyle(color: _muted, fontSize: 10.5)),
+        ])),
+        const SizedBox(width: 8),
+        Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
+          Text(_rupiah(item['total_rupiah']),
+              style: const TextStyle(
+                  color: _ink, fontWeight: FontWeight.w800, fontSize: 12.5)),
+          if (pending)
+            Tooltip(
+              message: failed
+                  ? (item['sync_error']?.toString() ??
+                      'Transaksi ditolak server. Edit transaksi untuk memperbaikinya.')
+                  : 'Perubahan menunggu sinkronisasi.',
+              child: Text(
+                failed ? 'Perlu diperbaiki' : 'Menunggu sync',
+                style: TextStyle(
+                    color: failed
+                        ? const Color(0xFFCB5D67)
+                        : const Color(0xFFCA8128),
+                    fontSize: 9.5),
+              ),
+            ),
+        ]),
+      ]),
+    );
+  }
+
+  Widget _buildHistory() {
+    final search = _historySearchCtrl.text.trim().toLowerCase();
+    final filtered = _transactions.where((item) {
+      final categoryMatches =
+          _historyFilter == 'Semua' || item['category_name'] == _historyFilter;
+      final searchText =
+          '${item['merchant_name'] ?? ''} ${item['description'] ?? ''} ${item['category_name'] ?? ''}'
+              .toLowerCase();
+      final searchMatches = search.isEmpty || searchText.contains(search);
+      final parsedDate =
+          DateTime.tryParse(item['purchased_at']?.toString() ?? '');
+      final rangeMatches = _historyRange == null ||
+          (parsedDate != null &&
+              !parsedDate.isBefore(DateTime(_historyRange!.start.year,
+                  _historyRange!.start.month, _historyRange!.start.day)) &&
+              !parsedDate.isAfter(DateTime(_historyRange!.end.year,
+                  _historyRange!.end.month, _historyRange!.end.day)));
+      return categoryMatches && searchMatches && rangeMatches;
+    }).toList();
+
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      _sectionTitle('Riwayat transaksi',
+          subtitle: 'Cari, saring, dan kelola nota yang tersimpan.'),
+      const SizedBox(height: 14),
+      TextField(
+        controller: _historySearchCtrl,
+        onChanged: (_) => setState(() {}),
+        decoration: InputDecoration(
+          hintText: 'Cari nama toko, keterangan, atau kategori',
+          prefixIcon: const Icon(Icons.search_rounded),
+          suffixIcon: _historySearchCtrl.text.isEmpty
+              ? null
+              : IconButton(
+                  tooltip: 'Hapus pencarian',
+                  onPressed: () {
+                    _historySearchCtrl.clear();
+                    setState(() {});
+                  },
+                  icon: const Icon(Icons.close_rounded),
+                ),
+          filled: true,
+          fillColor: Colors.white,
+          border: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(14),
+              borderSide: const BorderSide(color: Color(0xFFE5E7EF))),
+          enabledBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(14),
+              borderSide: const BorderSide(color: Color(0xFFE5E7EF))),
+          contentPadding: const EdgeInsets.symmetric(vertical: 12),
+        ),
+      ),
+      const SizedBox(height: 10),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        OutlinedButton.icon(
+          onPressed: _chooseHistoryRange,
+          icon: const Icon(Icons.date_range_rounded, size: 17),
+          label: Text(_historyRange == null
+              ? 'Rentang tanggal'
+              : '${_dateLabel(_historyRange!.start.toIso8601String())} – ${_dateLabel(_historyRange!.end.toIso8601String())}'),
+        ),
+        if (_historyRange != null)
+          TextButton.icon(
+            onPressed: () => setState(() => _historyRange = null),
+            icon: const Icon(Icons.close_rounded, size: 16),
+            label: const Text('Hapus tanggal'),
+          ),
+      ]),
+      const SizedBox(height: 10),
+      SizedBox(
+        height: 42,
+        child: ListView(scrollDirection: Axis.horizontal, children: [
+          _filterChip('Semua'),
+          ..._categories.map((item) => _filterChip(item['name'].toString())),
+        ]),
+      ),
+      const SizedBox(height: 12),
+      Expanded(
+          child: _panel(
+        child: filtered.isEmpty
+            ? const _EmptyState(
+                icon: Icons.history_rounded,
+                title: 'Tidak ada transaksi yang cocok',
+                detail:
+                    'Ubah kata pencarian atau filter untuk melihat transaksi lain.')
+            : ListView.separated(
+                itemCount: filtered.length,
+                separatorBuilder: (context, index) =>
+                    const Divider(height: 18, color: Color(0xFFF0F1F5)),
+                itemBuilder: (context, index) {
+                  final item = filtered[index];
+                  return Row(children: [
+                    Expanded(child: _transactionTile(item)),
+                    IconButton(
+                        tooltip: 'Edit',
+                        onPressed: () => _openEditor(existing: item),
+                        icon: const Icon(Icons.edit_outlined,
+                            color: _muted, size: 19)),
+                    IconButton(
+                        tooltip: 'Hapus',
+                        onPressed: () => _deleteTransaction(item),
+                        icon: const Icon(Icons.delete_outline_rounded,
+                            color: Color(0xFFCB5D67), size: 19)),
+                  ]);
+                },
+              ),
+      )),
+    ]);
+  }
+
+  Future<void> _chooseHistoryRange() async {
+    final now = DateTime.now();
+    final picked = await showDateRangePicker(
+      context: context,
+      firstDate: DateTime(2000),
+      lastDate: DateTime(now.year, now.month, now.day),
+      initialDateRange: _historyRange,
+    );
+    if (picked != null && mounted) setState(() => _historyRange = picked);
+  }
+
+  Widget _filterChip(String label) => Padding(
+        padding: const EdgeInsets.only(right: 8),
+        child: ChoiceChip(
+          label: Text(label,
+              style: TextStyle(
+                  fontSize: 11.5,
+                  color: _historyFilter == label ? Colors.white : _ink)),
+          selected: _historyFilter == label,
+          onSelected: (_) => setState(() => _historyFilter = label),
+          selectedColor: _purple,
+          backgroundColor: Colors.white,
+          side: BorderSide(
+              color:
+                  _historyFilter == label ? _purple : const Color(0xFFE5E7EF)),
+          showCheckmark: false,
+        ),
+      );
+
+  Widget _buildReports() {
+    final totals = <String, int>{};
+    for (final item in _thisMonthTransactions) {
+      final name = item['category_name']?.toString() ?? 'Lainnya';
+      totals[name] = (totals[name] ?? 0) +
+          (int.tryParse(item['total_rupiah']?.toString() ?? '') ?? 0);
+    }
+    final entries = totals.entries.toList()
+      ..sort((a, b) => b.value.compareTo(a.value));
+    return ListView(children: [
+      _sectionTitle('Laporan pengeluaran',
+          subtitle: 'Analisis kategori untuk bulan $_currentMonth.'),
+      const SizedBox(height: 18),
+      _heroTotalCard(),
+      const SizedBox(height: 16),
+      _panel(
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const Text('Rincian kategori',
+            style: TextStyle(
+                color: _ink, fontWeight: FontWeight.w800, fontSize: 16)),
+        const SizedBox(height: 16),
+        if (entries.isEmpty)
+          const _EmptyState(
+              icon: Icons.pie_chart_outline_rounded,
+              title: 'Belum ada data laporan',
+              detail: 'Simpan transaksi untuk membentuk laporan.'),
+        ...entries.asMap().entries.map((entry) {
+          final index = entry.key;
+          final item = entry.value;
+          final percent = _monthTotal == 0 ? 0.0 : item.value / _monthTotal;
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 18),
+            child: Column(children: [
+              Row(children: [
+                Container(
+                    width: 34,
+                    height: 34,
+                    decoration: BoxDecoration(
+                        color: _categoryColor(index).withOpacity(0.12),
+                        borderRadius: BorderRadius.circular(10)),
+                    child: Icon(_categoryIcon(item.key),
+                        color: _categoryColor(index), size: 17)),
+                const SizedBox(width: 10),
+                Expanded(
+                    child: Text(item.key,
+                        style: const TextStyle(
+                            color: _ink, fontWeight: FontWeight.w700))),
+                Text('${(percent * 100).toStringAsFixed(1)}%',
+                    style: const TextStyle(
+                        color: _muted, fontWeight: FontWeight.w600)),
+                const SizedBox(width: 10),
+                Text(_rupiah(item.value),
+                    style: const TextStyle(
+                        color: _ink, fontWeight: FontWeight.w800)),
+              ]),
+              const SizedBox(height: 9),
+              ClipRRect(
+                  borderRadius: BorderRadius.circular(20),
+                  child: LinearProgressIndicator(
+                      value: percent,
+                      minHeight: 8,
+                      backgroundColor: const Color(0xFFF0F1F6),
+                      color: _categoryColor(index))),
+            ]),
+          );
+        }),
+      ])),
+      const SizedBox(height: 14),
+      _panel(
+          child: Row(children: [
+        const Icon(Icons.info_outline_rounded, color: _purple),
+        const SizedBox(width: 10),
+        Expanded(
+            child: Text(
+                'Laporan dihitung dari transaksi lokal yang terlihat, termasuk perubahan yang belum tersinkron.',
+                style: TextStyle(color: _muted, fontSize: 12)))
+      ])),
+    ]);
+  }
+
+  Widget _buildScan() => ListView(children: [
+        _sectionTitle('Scan nota',
+            subtitle: 'Baca struk dengan OCR dan bantu isi data transaksi.'),
+        const SizedBox(height: 18),
+        _panel(
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Container(
+            width: double.infinity,
+            height: 220,
+            decoration: BoxDecoration(
+                color: const Color(0xFFF5F4FF),
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: const Color(0xFFE5E2FF))),
+            child: _scanBytes == null
+                ? const Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                        Icon(Icons.document_scanner_outlined,
+                            color: _purple, size: 54),
+                        SizedBox(height: 12),
+                        Text('Belum ada gambar nota',
+                            style: TextStyle(
+                                color: _ink, fontWeight: FontWeight.w700)),
+                        SizedBox(height: 5),
+                        Text('JPG, PNG, atau WEBP',
+                            style: TextStyle(color: _muted, fontSize: 12))
+                      ])
+                : ClipRRect(
+                    borderRadius: BorderRadius.circular(18),
+                    child: Image.memory(_scanBytes!, fit: BoxFit.contain)),
+          ),
+          const SizedBox(height: 14),
+          Wrap(spacing: 10, runSpacing: 10, children: [
+            if (!kIsWeb &&
+                (defaultTargetPlatform == TargetPlatform.android ||
+                    defaultTargetPlatform == TargetPlatform.iOS))
+              FilledButton.icon(
+                  onPressed:
+                      _scanBusy ? null : () => _pickScanImage(camera: true),
+                  icon: const Icon(Icons.camera_alt_outlined),
+                  label: const Text('Ambil Foto')),
+            OutlinedButton.icon(
+                onPressed:
+                    _scanBusy ? null : () => _pickScanImage(camera: false),
+                icon: const Icon(Icons.photo_library_outlined),
+                label: const Text('Pilih Gambar')),
+          ]),
+          const SizedBox(height: 13),
+          Row(children: [
+            if (_scanBusy)
+              const SizedBox(
+                  width: 16,
+                  height: 16,
+                  child: CircularProgressIndicator(strokeWidth: 2)),
+            if (_scanBusy) const SizedBox(width: 9),
+            Expanded(
+                child: Text(_scanMessage,
+                    style: const TextStyle(color: _muted, fontSize: 12))),
+          ]),
+          if (_scanDraft != null) ...[
+            const SizedBox(height: 18),
+            const Divider(color: Color(0xFFEAECF2)),
+            const SizedBox(height: 10),
+            const Text('Hasil pembacaan awal',
+                style: TextStyle(
+                    color: _ink, fontWeight: FontWeight.w800, fontSize: 16)),
+            const SizedBox(height: 8),
+            _draftLine(
+                'Merchant', _scanDraft!['merchant_name']?.toString() ?? '-'),
+            _draftLine('Tanggal', _dateLabel(_scanDraft!['purchased_at'])),
+            _draftLine('Total', _rupiah(_scanDraft!['total_rupiah'])),
+            _draftLine('Kategori',
+                _scanDraft!['suggested_category']?.toString() ?? 'Lainnya'),
+            const SizedBox(height: 12),
+            SizedBox(
+                width: double.infinity,
+                child: FilledButton.icon(
+                    onPressed: () => _saveScanDraft(),
+                    icon: const Icon(Icons.check_circle_outline),
+                    label: const Text('Periksa dan Simpan Nota'))),
+          ],
+        ])),
+        const SizedBox(height: 14),
+        _panel(
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          const Icon(Icons.offline_bolt_outlined, color: _purple, size: 22),
+          const SizedBox(width: 12),
+          Expanded(
+              child: Text(
+                  'Mode offline: OCR lokal tersedia pada Android. Jika server tidak tersedia, kamu tetap dapat memeriksa hasil OCR dan menyimpan transaksi secara lokal. Klasifikasi kategori lokal tetap dapat berjalan tanpa internet.',
+                  style: const TextStyle(
+                      color: _muted, fontSize: 12.5, height: 1.5)))
+        ])),
+      ]);
+
+  Widget _draftLine(String label, String value) => Padding(
+        padding: const EdgeInsets.symmetric(vertical: 4),
+        child: Row(children: [
+          SizedBox(
+              width: 86,
+              child: Text(label,
+                  style: const TextStyle(color: _muted, fontSize: 12))),
+          Expanded(
+              child: Text(value,
+                  style: const TextStyle(
+                      color: _ink,
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w700)))
+        ]),
+      );
+
+  bool get _supportsLocalOcr => !kIsWeb &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS);
+
+  Future<void> _pickScanImage({required bool camera}) async {
+    try {
+      if (camera && _supportsLocalOcr) {
+        final picked = await ImagePicker().pickImage(
+          source: ImageSource.camera,
+          imageQuality: 84,
+          maxWidth: 1800,
+          maxHeight: 2400,
+        );
+        if (picked == null) return;
+        final bytes = await picked.readAsBytes();
+        if (bytes.isEmpty) {
+          _message('Gambar tidak dapat dibaca dari perangkat.', error: true);
+          return;
+        }
+        await _processSelectedImage(bytes, fileName: picked.name, fileType: 'image');
+        return;
+      }
+
+      // Existing "Pilih Gambar" control now accepts receipt images and PDF
+      // documents without adding or rearranging any visible UI element.
+      final picked = await FilePicker.platform.pickFiles(
+        type: FileType.custom,
+        allowedExtensions: const ['jpg', 'jpeg', 'png', 'webp', 'pdf'],
+        withData: true,
+        allowMultiple: false,
+      );
+      if (picked == null || picked.files.isEmpty) return;
+      final file = picked.files.single;
+      final bytes = file.bytes;
+      if (bytes == null || bytes.isEmpty) {
+        _message('File tidak dapat dibaca dari perangkat.', error: true);
+        return;
+      }
+      final extension = (file.extension ?? file.name.split('.').last).toLowerCase();
+      if (extension == 'pdf') {
+        await _processPdfDocument(bytes, fileName: file.name);
+      } else {
+        await _processSelectedImage(
+          bytes,
+          fileName: file.name,
+          fileType: 'image',
+        );
+      }
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _scanBusy = false;
+        _scanMessage = 'Gagal mengambil file: $error';
+      });
+    }
+  }
+
+  Future<void> _processSelectedImage(
+    Uint8List bytes, {
+    required String fileName,
+    required String fileType,
+  }) async {
+    if (bytes.isEmpty) return;
+    setState(() {
+      _scanBytes = bytes;
+      _scanBusy = true;
+      _scanMessage = 'Mendeteksi area nota dan membaca teks...';
+      _scanDraft = null;
+    });
+    try {
+      final draft = await _extractDraftFromImage(
+        bytes,
+        fileName: fileName,
+        fileType: fileType,
+      );
+      if (!mounted) return;
+      setState(() {
+        _scanDraft = draft;
+        _scanBusy = false;
+        _scanMessage = draft['needs_review'] == true
+            ? (draft['raw_ocr_text']?.toString().isNotEmpty == true
+                ? 'Pembacaan belum lengkap. Periksa hasil OCR dan lengkapi data secara manual.'
+                : 'OCR belum menghasilkan teks yang dapat dibaca. Isi data transaksi secara manual.')
+            : 'Pembacaan selesai. Tetap periksa hasil sebelum menyimpan.';
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _scanBusy = false;
+        _scanMessage = 'Gagal membaca gambar: $error';
+      });
+    }
+  }
+
+  Future<Map<String, dynamic>> _extractDraftFromImage(
+    Uint8List originalBytes, {
+    required String fileName,
+    required String fileType,
+  }) async {
+    Uint8List ocrBytes = originalBytes;
+    Map<String, dynamic> detectorData = {};
+    Map<String, dynamic> remote = {'success': false};
+    Map<String, dynamic>? draft;
+    var serverUnavailable = false;
+
+    if (_supportsLocalOcr) {
+      // Hybrid path: Python YOLO returns a compact crop; ML Kit OCR remains
+      // on-device. If the server is offline or weights are absent, use full image.
+      if (_online) {
+        final detection = await ApiService.detectReceipt(
+          bytes: originalBytes,
+          fileName: fileName,
+        );
+        if (detection['auth_expired'] == true && mounted) {
+          _showAuthExpiredPrompt();
+          serverUnavailable = true;
+        }
+        if (detection['status_code'] == 0) serverUnavailable = true;
+        if (detection['success'] == true && detection['data'] is Map) {
+          detectorData = Map<String, dynamic>.from(detection['data'] as Map);
+          final encoded = detectorData['crop_image_base64']?.toString() ?? '';
+          if (encoded.isNotEmpty) {
+            ocrBytes = base64Decode(encoded);
+          }
+        }
+      }
+
+      final localText = await LocalOcrService.recognizeBytes(ocrBytes);
+      if (localText != null && localText.isNotEmpty) {
+        draft = LocalReceiptParser.parse(localText);
+        draft['raw_ocr_text'] = localText;
+        draft['description'] = localText;
+      }
+    }
+
+    final localIncomplete = draft == null ||
+        (draft['merchant_name']?.toString().trim().isEmpty ?? true) ||
+        (int.tryParse(draft['total_rupiah']?.toString() ?? '') ?? 0) <= 0;
+
+    // Server Tesseract is a fallback for desktop/web and difficult local OCR.
+    if (_online && !serverUnavailable && (!_supportsLocalOcr || localIncomplete)) {
+      remote = await ApiService.scanReceipt(bytes: originalBytes, fileName: fileName);
+      if (remote['auth_expired'] == true && mounted) {
+        _showAuthExpiredPrompt();
+      }
+      if (remote['success'] == true && remote['data'] is Map) {
+        final serverData = Map<String, dynamic>.from(remote['data'] as Map);
+        draft = {
+          ...serverData,
+          ...?draft,
+          'merchant_name': (draft?['merchant_name']?.toString().trim().isNotEmpty == true)
+              ? draft!['merchant_name']
+              : serverData['merchant_name'],
+          'purchased_at': draft?['purchased_at'] ?? serverData['purchased_at'],
+          'total_rupiah': (int.tryParse(draft?['total_rupiah']?.toString() ?? '') ?? 0) > 0
+              ? draft!['total_rupiah']
+              : serverData['total_rupiah'],
+          'description': draft?['description'] ?? serverData['raw_ocr_text'] ?? '',
+          'raw_ocr_text': draft?['raw_ocr_text'] ?? serverData['raw_ocr_text'] ?? '',
+        };
+      }
+    }
+
+    draft ??= LocalReceiptParser.parse('');
+    final classification = LocalClassifier.classify(
+      draft['merchant_name']?.toString() ?? '',
+      draft['description']?.toString() ?? draft['raw_ocr_text']?.toString() ?? '',
+    );
+    return {
+      ...draft,
+      ...classification,
+      'detector_mode': detectorData['detector_mode'] ??
+          (remote['success'] == true && remote['data'] is Map
+              ? (remote['data'] as Map)['detector_mode']
+              : 'offline_or_server_unavailable_full_image'),
+      'detection_confidence': detectorData['confidence'] ?? 0.0,
+      'file_type': fileType,
+      'image_extension': fileName.contains('.') ? fileName.split('.').last.toLowerCase() : 'jpg',
+    };
+  }
+
+  Future<void> _processPdfDocument(
+    Uint8List bytes, {
+    required String fileName,
+  }) async {
+    if (bytes.length > 8 * 1024 * 1024) {
+      _message('Ukuran PDF maksimal 8 MB.', error: true);
+      return;
+    }
+    if (!_online) {
+      _message('Pemindaian PDF membutuhkan backend yang aktif. Hubungkan perangkat ke jaringan server lalu coba kembali.', error: true);
+      return;
+    }
+    setState(() {
+      _scanBytes = null;
+      _scanBusy = true;
+      _scanMessage = 'Membuka dokumen dan menyiapkan halaman nota...';
+      _scanDraft = null;
+    });
+    try {
+      final rendered = await ApiService.renderPdf(bytes: bytes, fileName: fileName);
+      if (rendered['auth_expired'] == true && mounted) {
+        _showAuthExpiredPrompt();
+      }
+      if (rendered['success'] != true || rendered['data'] is! Map) {
+        throw StateError(rendered['message']?.toString() ?? 'PDF tidak dapat diproses.');
+      }
+
+      final data = Map<String, dynamic>.from(rendered['data'] as Map);
+      final previewEncoded = data['image_base64']?.toString() ?? '';
+      final previewBytes = previewEncoded.isEmpty ? null : base64Decode(previewEncoded);
+      if (previewBytes != null && mounted) {
+        setState(() => _scanBytes = previewBytes);
+      }
+
+      Map<String, dynamic> draft;
+      final rawText = data['raw_text']?.toString() ?? '';
+      if (data['is_text_pdf'] == true && rawText.trim().isNotEmpty) {
+        draft = LocalReceiptParser.parse(rawText);
+        draft['raw_ocr_text'] = rawText;
+        draft['description'] = rawText;
+        draft['detector_mode'] = 'not_required_text_pdf';
+        draft['detection_confidence'] = 0.0;
+        draft['file_type'] = 'pdf';
+        draft['image_extension'] = 'jpg';
+
+        final incomplete = draft['merchant_name']?.toString().trim().isEmpty == true ||
+            (int.tryParse(draft['total_rupiah']?.toString() ?? '') ?? 0) <= 0;
+        if (incomplete && previewBytes != null) {
+          final imageDraft = await _extractDraftFromImage(
+            previewBytes,
+            fileName: '${fileName}_page.jpg',
+            fileType: 'pdf',
+          );
+          draft = {
+            ...imageDraft,
+            'raw_ocr_text': imageDraft['raw_ocr_text']?.toString().isNotEmpty == true
+                ? imageDraft['raw_ocr_text']
+                : rawText,
+          };
+        }
+      } else if (previewBytes != null) {
+        draft = await _extractDraftFromImage(
+          previewBytes,
+          fileName: '${fileName}_page.jpg',
+          fileType: 'pdf',
+        );
+      } else {
+        throw StateError('PDF tidak menghasilkan teks atau gambar halaman.');
+      }
+
+      if (!mounted) return;
+      setState(() {
+        _scanDraft = draft;
+        _scanBusy = false;
+        _scanMessage = draft['needs_review'] == true
+            ? 'Pembacaan PDF belum lengkap. Periksa hasil sebelum menyimpan.'
+            : 'PDF berhasil diproses. Tetap periksa hasil sebelum menyimpan.';
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _scanBusy = false;
+        _scanMessage = 'Gagal memproses PDF: $error';
+      });
+    }
+  }
+
+  Future<void> _saveScanDraft() async {
+    final draft = _scanDraft;
+    if (draft == null) return;
+    final savedImagePath = await LocalStore.saveScanImage(
+      _scanBytes,
+      extension: draft['image_extension']?.toString() ?? 'jpg',
+    );
+    final saved = await _openEditor(
+      source: 'scan',
+      scanMetadata: {
+        'raw_ocr_text': draft['raw_ocr_text'] ?? draft['description'] ?? '',
+        'detector_mode': draft['detector_mode'] ?? 'unknown',
+        'detection_confidence': draft['detection_confidence'] ?? 0.0,
+        'file_type': draft['file_type'] ?? 'image',
+        'image_path': savedImagePath,
+      },
+      initial: {
+        'merchant_name': draft['merchant_name'] ?? '',
+        'description': ((draft['description'] ?? draft['raw_ocr_text'] ?? '')
+                        .toString())
+                    .length >
+                5000
+            ? (draft['description'] ?? draft['raw_ocr_text'] ?? '')
+                .toString()
+                .substring(0, 5000)
+            : (draft['description'] ?? draft['raw_ocr_text'] ?? '').toString(),
+        'purchased_at': draft['purchased_at'] ??
+            DateTime.now().toIso8601String().substring(0, 10),
+        'total_rupiah': draft['total_rupiah'] ?? 0,
+        'category_name': draft['suggested_category'] ?? 'Lainnya',
+      },
+    );
+    if (!saved) {
+      await LocalStore.deleteScanImage(savedImagePath);
+    }
+    if (saved && mounted) {
+      setState(() {
+        _scanDraft = null;
+        _scanBytes = null;
+        _scanMessage = 'Nota berhasil disimpan.';
+      });
+    }
+  }
+
+  Widget _buildProfile() => ListView(children: [
+        _sectionTitle('Profil akun',
+            subtitle: 'Pengaturan akun dan status penyimpanan NotaCerdas.'),
+        const SizedBox(height: 18),
+        _panel(
+            child: Row(children: [
+          Container(
+              width: 58,
+              height: 58,
+              decoration: BoxDecoration(
+                  color: const Color(0xFFECEAFF),
+                  borderRadius: BorderRadius.circular(18)),
+              child:
+                  const Icon(Icons.person_rounded, color: _purple, size: 30)),
+          const SizedBox(width: 14),
+          Expanded(
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(_name,
+                  style: const TextStyle(
+                      color: _ink, fontWeight: FontWeight.w800, fontSize: 17)),
+              const SizedBox(height: 4),
+              Text(_email, style: const TextStyle(color: _muted, fontSize: 12))
+            ]),
+          ),
+          const Icon(Icons.verified_user_outlined, color: Color(0xFF299C70)),
+        ])),
+        const SizedBox(height: 14),
+        _panel(
+            child: Column(children: [
+          _profileRow(
+              Icons.cloud_outlined,
+              'Status server',
+              _online ? 'Terhubung' : 'Offline',
+              _online ? const Color(0xFF269B70) : const Color(0xFFD08B2C)),
+          const Divider(height: 22, color: Color(0xFFF0F1F5)),
+          _profileRow(Icons.phone_android_rounded, 'Penyimpanan lokal', 'Aktif',
+              const Color(0xFF269B70)),
+          const Divider(height: 22, color: Color(0xFFF0F1F5)),
+          _profileRow(
+              Icons.sync_rounded,
+              'Perubahan tertunda',
+              '$_pendingCount data',
+              _pendingCount == 0
+                  ? const Color(0xFF269B70)
+                  : const Color(0xFFD08B2C)),
+          const Divider(height: 22, color: Color(0xFFF0F1F5)),
+          _profileRow(
+              Icons.error_outline_rounded,
+              'Transaksi perlu diperbaiki',
+              '${_transactions.where((item) => item['sync_status'] == 'failed').length} data',
+              _transactions.any((item) => item['sync_status'] == 'failed')
+                  ? const Color(0xFFCB5D67)
+                  : const Color(0xFF269B70)),
+          const Divider(height: 22, color: Color(0xFFF0F1F5)),
+          _profileRow(Icons.storage_rounded, 'Transaksi tersimpan',
+              '${_transactions.length} nota', _purple),
+        ])),
+        const SizedBox(height: 14),
+        SizedBox(
+            width: double.infinity,
+            child: FilledButton.icon(
+                onPressed: _refreshing ? null : () => _refresh(),
+                icon: const Icon(Icons.sync_rounded),
+                label: const Text('Sinkronkan Sekarang'))),
+        const SizedBox(height: 10),
+        SizedBox(
+            width: double.infinity,
+            child: OutlinedButton.icon(
+                onPressed: _logout,
+                icon:
+                    const Icon(Icons.logout_rounded, color: Color(0xFFCB5D67)),
+                label: const Text('Keluar dari Akun',
+                    style: TextStyle(color: Color(0xFFCB5D67))))),
+        const SizedBox(height: 16),
+        const Center(
+            child: Text('NotaCerdas • Versi 1.2.0',
+                style: TextStyle(color: _muted, fontSize: 11))),
+      ]);
+
+  Widget _profileRow(IconData icon, String title, String value, Color color) =>
+      Row(children: [
+        Icon(icon, color: color, size: 20),
+        const SizedBox(width: 12),
+        Expanded(
+            child: Text(title,
+                style:
+                    const TextStyle(color: _ink, fontWeight: FontWeight.w600))),
+        Text(value,
+            style: TextStyle(
+                color: color, fontWeight: FontWeight.w700, fontSize: 12))
+      ]);
+
+  Future<void> _logout() async {
+    final yes = await showDialog<bool>(
+        context: context,
+        builder: (context) => AlertDialog(
+              title: const Text('Keluar dari akun?'),
+              content: const Text(
+                  'Data transaksi lokal tetap disimpan pada perangkat ini.'),
+              actions: [
+                TextButton(
+                    onPressed: () => Navigator.pop(context, false),
+                    child: const Text('Batal')),
+                FilledButton(
+                    onPressed: () => Navigator.pop(context, true),
+                    child: const Text('Keluar'))
+              ],
+            ));
+    if (yes != true) return;
+    await ApiService.clearToken();
+    await LocalStore.clearSession();
+    if (!mounted) return;
+    Navigator.pushAndRemoveUntil(
+        context,
+        MaterialPageRoute(builder: (_) => const LandingPage()),
+        (route) => false);
+  }
+
+  Future<bool> _openEditor(
+      {Map<String, dynamic>? existing,
+      Map<String, dynamic>? initial,
+      Map<String, dynamic>? scanMetadata,
+      String source = 'manual'}) async {
+    final result = await showModalBottomSheet<Map<String, dynamic>>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (_) => TransactionEditor(
+          categories: _categories,
+          existing: existing,
+          initial: initial,
+          source: existing?['source']?.toString() ?? source),
+    );
+    if (result == null) return false;
+    final categoryId = int.tryParse(result['category_id']?.toString() ?? '');
+    final categoryMatch = _categories
+        .where((e) => e['id'].toString() == result['category_id'].toString())
+        .firstOrNull;
+    final categoryName =
+        categoryMatch == null ? 'Lainnya' : categoryMatch['name'].toString();
+    if (categoryId == null) {
+      _message('Kategori belum dipilih.', error: true);
+      return false;
+    }
+    final payload = {
+      ...result,
+      'category_id': categoryId,
+      'category_name': categoryName,
+      'source': result['source'] == 'scan' ? 'scan' : 'manual',
+      if (result['source'] == 'scan' && scanMetadata != null) ...scanMetadata,
+      for (final key in ['raw_ocr_text', 'image_path', 'detector_mode', 'detection_confidence', 'file_type', 'image_extension'])
+        if (result[key] == null && existing?[key] != null) key: existing![key],
+    };
+    if (existing != null) {
+      await LocalStore.updateTransaction(
+          _userId, existing['local_id'].toString(), payload);
+    } else {
+      await LocalStore.addTransaction(_userId, payload);
+    }
+    await _reloadLocal();
+    final sync = await SyncService.syncNow(_userId);
+    if (mounted) {
+      setState(() => _online = sync.online);
+      _message(sync.message, error: !sync.online && sync.pendingCount > 0);
+      if (sync.authExpired) _showAuthExpiredPrompt();
+    }
+    await _reloadLocal();
+    return true;
+  }
+
+  Future<void> _deleteTransaction(Map<String, dynamic> item) async {
+    final yes = await showDialog<bool>(
+        context: context,
+        builder: (context) => AlertDialog(
+              title: const Text('Hapus transaksi?'),
+              content: Text(
+                  'Transaksi ${item['merchant_name'] ?? 'ini'} akan dihapus dari daftar.'),
+              actions: [
+                TextButton(
+                    onPressed: () => Navigator.pop(context, false),
+                    child: const Text('Batal')),
+                FilledButton(
+                    onPressed: () => Navigator.pop(context, true),
+                    child: const Text('Hapus'))
+              ],
+            ));
+    if (yes != true) return;
+    await LocalStore.deleteTransaction(_userId, item['local_id'].toString());
+    await _reloadLocal();
+    final sync = await SyncService.syncNow(_userId);
+    if (mounted) {
+      _message(sync.message, error: !sync.online && sync.pendingCount > 0);
+      if (sync.authExpired) _showAuthExpiredPrompt();
+    }
+    await _reloadLocal();
+  }
+}
+
+class TransactionEditor extends StatefulWidget {
+  final List<Map<String, dynamic>> categories;
+  final Map<String, dynamic>? existing;
+  final Map<String, dynamic>? initial;
+  final String source;
+
+  const TransactionEditor(
+      {super.key,
+      required this.categories,
+      this.existing,
+      this.initial,
+      required this.source});
+
+  @override
+  State<TransactionEditor> createState() => _TransactionEditorState();
+}
+
+class _TransactionEditorState extends State<TransactionEditor> {
+  final _formKey = GlobalKey<FormState>();
+  late final TextEditingController _merchant;
+  late final TextEditingController _description;
+  late final TextEditingController _amount;
+  late DateTime _date;
+  late int _categoryId;
+  bool _busy = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final value = widget.existing ?? widget.initial ?? {};
+    _merchant =
+        TextEditingController(text: value['merchant_name']?.toString() ?? '');
+    _description =
+        TextEditingController(text: value['description']?.toString() ?? '');
+    _amount = TextEditingController(
+        text: (value['total_rupiah'] ?? '').toString() == '0'
+            ? ''
+            : (value['total_rupiah'] ?? '').toString());
+    final parsedDate =
+        DateTime.tryParse(value['purchased_at']?.toString() ?? '') ??
+            DateTime.now();
+    final today = DateTime.now();
+    _date = parsedDate.isAfter(DateTime(today.year, today.month, today.day))
+        ? today
+        : parsedDate;
+    final categoryName = value['category_name']?.toString() ?? 'Lainnya';
+    final matched =
+        widget.categories.where((e) => e['name'] == categoryName).firstOrNull;
+    final matchedId = matched == null ? '' : matched['id'].toString();
+    final fallbackId = widget.categories.isEmpty
+        ? '1'
+        : widget.categories.first['id'].toString();
+    _categoryId = int.tryParse(value['category_id']?.toString() ?? matchedId) ??
+        int.tryParse(fallbackId) ??
+        1;
+  }
+
+  @override
+  void dispose() {
+    _merchant.dispose();
+    _description.dispose();
+    _amount.dispose();
+    super.dispose();
+  }
+
+  Future<void> _suggestCategory() async {
+    final localName = LocalClassifier.classify(
+            _merchant.text, _description.text)['suggested_category']
+        .toString();
+    final localMatch =
+        widget.categories.where((e) => e['name'] == localName).firstOrNull;
+    if (localMatch != null)
+      setState(() => _categoryId = int.parse(localMatch['id'].toString()));
+
+    final online = await ApiService.classifyText(
+      merchantName: _merchant.text.trim(),
+      description: _description.text.trim(),
+    );
+    if (online['success'] == true && online['data'] is Map && mounted) {
+      final remoteName =
+          (online['data'] as Map)['suggested_category']?.toString();
+      final remoteMatch =
+          widget.categories.where((e) => e['name'] == remoteName).firstOrNull;
+      if (remoteMatch != null)
+        setState(() => _categoryId = int.parse(remoteMatch['id'].toString()));
+    }
+  }
+
+  Future<void> _chooseDate() async {
+    final now = DateTime.now();
+    final picked = await showDatePicker(
+      context: context,
+      initialDate: _date,
+      firstDate: DateTime(2000),
+      lastDate: DateTime(now.year, now.month, now.day),
+    );
+    if (picked != null) setState(() => _date = picked);
+  }
+
+  Future<void> _save() async {
+    if (!_formKey.currentState!.validate()) return;
+    setState(() => _busy = true);
+    final amount = int.parse(_amount.text.replaceAll(RegExp(r'[^0-9]'), ''));
+    final date =
+        '${_date.year}-${_date.month.toString().padLeft(2, '0')}-${_date.day.toString().padLeft(2, '0')}';
+    if (!mounted) return;
+    Navigator.pop(context, {
+      'category_id': _categoryId,
+      'merchant_name':
+          _merchant.text.trim().isEmpty ? 'Transaksi' : _merchant.text.trim(),
+      'description': _description.text.trim(),
+      'purchased_at': date,
+      'total_rupiah': amount,
+      'source': widget.source,
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final bottom = MediaQuery.viewInsetsOf(context).bottom;
+    return Container(
+      padding: EdgeInsets.fromLTRB(20, 18, 20, bottom + 20),
+      decoration: const BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.vertical(top: Radius.circular(28))),
+      child: SafeArea(
+          top: false,
+          child: SingleChildScrollView(
+              child: Form(
+            key: _formKey,
+            child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Center(
+                      child: Container(
+                          width: 42,
+                          height: 4,
+                          decoration: BoxDecoration(
+                              color: const Color(0xFFD9DCE5),
+                              borderRadius: BorderRadius.circular(8)))),
+                  const SizedBox(height: 18),
+                  Text(
+                      widget.existing == null
+                          ? 'Tambah transaksi'
+                          : 'Edit transaksi',
+                      style: const TextStyle(
+                          color: _ink,
+                          fontWeight: FontWeight.w900,
+                          fontSize: 20)),
+                  const SizedBox(height: 16),
+                  TextFormField(
+                      controller: _merchant,
+                      decoration: const InputDecoration(
+                          labelText: 'Nama toko / merchant',
+                          prefixIcon: Icon(Icons.storefront_outlined),
+                          border: OutlineInputBorder()),
+                      validator: (v) => v == null || v.trim().isEmpty
+                          ? 'Nama merchant wajib diisi.'
+                          : null),
+                  const SizedBox(height: 12),
+                  TextFormField(
+                    controller: _description,
+                    maxLines: 2,
+                    maxLength: 5000,
+                    decoration: const InputDecoration(
+                        labelText: 'Keterangan',
+                        prefixIcon: Icon(Icons.notes_rounded),
+                        border: OutlineInputBorder()),
+                    onChanged: (_) => setState(() {}),
+                  ),
+                  Align(
+                      alignment: Alignment.centerRight,
+                      child: TextButton.icon(
+                          onPressed: _suggestCategory,
+                          icon: const Icon(Icons.auto_awesome, size: 17),
+                          label: const Text('Saran kategori otomatis'))),
+                  DropdownButtonFormField<int>(
+                    value: _categoryId,
+                    decoration: const InputDecoration(
+                        labelText: 'Kategori',
+                        prefixIcon: Icon(Icons.category_outlined),
+                        border: OutlineInputBorder()),
+                    items: widget.categories
+                        .map((e) => DropdownMenuItem<int>(
+                            value: int.parse(e['id'].toString()),
+                            child: Text(e['name'].toString())))
+                        .toList(),
+                    onChanged: (value) {
+                      if (value != null) setState(() => _categoryId = value);
+                    },
+                  ),
+                  const SizedBox(height: 12),
+                  TextFormField(
+                      controller: _amount,
+                      keyboardType: TextInputType.number,
+                      decoration: const InputDecoration(
+                          labelText: 'Total (Rupiah)',
+                          prefixText: 'Rp ',
+                          prefixIcon: Icon(Icons.payments_outlined),
+                          border: OutlineInputBorder()),
+                      validator: (v) {
+                        final amount = int.tryParse(
+                            (v ?? '').replaceAll(RegExp(r'[^0-9]'), ''));
+                        return amount == null || amount <= 0
+                            ? 'Masukkan nominal lebih dari nol.'
+                            : null;
+                      }),
+                  const SizedBox(height: 12),
+                  OutlinedButton.icon(
+                      onPressed: _chooseDate,
+                      icon: const Icon(Icons.calendar_month_outlined),
+                      label: Text(
+                          'Tanggal: ${_date.day.toString().padLeft(2, '0')}/${_date.month.toString().padLeft(2, '0')}/${_date.year}')),
+                  const SizedBox(height: 14),
+                  SizedBox(
+                      width: double.infinity,
+                      child: FilledButton.icon(
+                          onPressed: _busy ? null : _save,
+                          icon: const Icon(Icons.save_rounded),
+                          label: const Text('Simpan Transaksi'))),
+                ]),
+          ))),
+    );
+  }
+}
+
+class _ConnectionPill extends StatelessWidget {
+  final bool online;
+  final int pending;
+  const _ConnectionPill({required this.online, required this.pending});
+
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+        decoration: BoxDecoration(
+            color: online ? const Color(0xFFE5F6EF) : const Color(0xFFFFF2DC),
+            borderRadius: BorderRadius.circular(30)),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          Icon(online ? Icons.cloud_done_rounded : Icons.cloud_off_rounded,
+              size: 14,
+              color:
+                  online ? const Color(0xFF21875E) : const Color(0xFFB77821)),
+          const SizedBox(width: 5),
+          Text(
+              online
+                  ? (pending > 0 ? '$pending pending' : 'Online')
+                  : 'Offline',
+              style: TextStyle(
+                  fontSize: 10.5,
+                  fontWeight: FontWeight.w800,
+                  color: online
+                      ? const Color(0xFF21875E)
+                      : const Color(0xFFB77821))),
+        ]),
+      );
+}
+
+class _EmptyState extends StatelessWidget {
+  final IconData icon;
+  final String title;
+  final String detail;
+  const _EmptyState(
+      {required this.icon, required this.title, required this.detail});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.symmetric(vertical: 28),
+        child: Center(
+            child: Column(children: [
+          Icon(icon, color: const Color(0xFFB6B9C7), size: 38),
+          const SizedBox(height: 10),
+          Text(title,
+              style: const TextStyle(color: _ink, fontWeight: FontWeight.w800)),
+          const SizedBox(height: 4),
+          Text(detail,
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: _muted, fontSize: 11.5)),
+        ])),
+      );
+}
+
+extension _HomeFirstOrNull<T> on Iterable<T> {
+  T? get firstOrNull => isEmpty ? null : first;
+}

@@ -1,0 +1,6 @@
+# Salin file ini menjadi key.properties dan isi dengan kredensial keystore milik Anda.
+# Jangan commit key.properties atau file .jks/.keystore ke Git.
+storePassword=GANTI_PASSWORD_KEYSTORE
+keyPassword=GANTI_PASSWORD_KEY
+keyAlias=notacerdas
+storeFile=../app/notacerdas-release.jks

@@ -1,0 +1,38 @@
+name: nota_cerdas
+description: "NotaCerdas - pencatatan pengeluaran online dan offline."
+publish_to: 'none'
+version: 1.5.0+3
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  camera: ^0.11.1
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  flutter_secure_storage: ^11.2.0
+  file_picker: 13.4.1
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.15.0
+
+  pdf: ^3.11.3
+  excel: ^4.0.6
+  file_saver: ^0.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/expense_nb_model.json

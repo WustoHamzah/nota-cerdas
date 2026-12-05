@@ -1,0 +1,901 @@
+text,category,merchant_group,merchant_name,description,source
+Warteg Sederhana nasi ayam sayur dan es teh,Makanan & Minuman,warteg sederhana,Warteg Sederhana,nasi ayam sayur dan es teh,starter_curated_v1
+KFC ayam goreng crispy dan kentang goreng,Makanan & Minuman,kfc ayam,KFC ayam,goreng crispy dan kentang goreng,starter_curated_v1
+Starbucks kopi latte dan roti,Makanan & Minuman,starbucks kopi,Starbucks kopi,latte dan roti,starter_curated_v1
+Kopi Kenangan kopi susu gula aren,Makanan & Minuman,kopi kenangan,Kopi Kenangan,kopi susu gula aren,starter_curated_v1
+McDonalds burger ayam kentang dan minuman,Makanan & Minuman,mcdonalds burger,McDonalds burger,ayam kentang dan minuman,starter_curated_v1
+Mie Gacoan mie pedas pangsit dan es,Makanan & Minuman,mie gacoan,Mie Gacoan,mie pedas pangsit dan es,starter_curated_v1
+Bakso Pak Kumis bakso urat dan mie,Makanan & Minuman,bakso pak,Bakso Pak,Kumis bakso urat dan mie,starter_curated_v1
+Sate Madura sate ayam lontong,Makanan & Minuman,sate madura,Sate Madura,sate ayam lontong,starter_curated_v1
+Rumah Makan Padang nasi rendang dan gulai,Makanan & Minuman,rumah makan,Rumah Makan,Padang nasi rendang dan gulai,starter_curated_v1
+Ayam Geprek sambal bawang nasi putih,Makanan & Minuman,ayam geprek,Ayam Geprek,sambal bawang nasi putih,starter_curated_v1
+Pizza Hut pizza keju dan minuman,Makanan & Minuman,pizza hut,Pizza Hut,pizza keju dan minuman,starter_curated_v1
+Mixue es krim dan minuman boba,Makanan & Minuman,mixue es,Mixue es,krim dan minuman boba,starter_curated_v1
+Roti O roti kopi dan pastry,Makanan & Minuman,roti o,Roti O,roti kopi dan pastry,starter_curated_v1
+GoFood pesanan makanan nasi goreng,Makanan & Minuman,gofood pesanan,GoFood pesanan,makanan nasi goreng,starter_curated_v1
+GrabFood pesanan minuman dan makanan,Makanan & Minuman,grabfood pesanan,GrabFood pesanan,minuman dan makanan,starter_curated_v1
+Soto Ayam Lamongan soto nasi dan kerupuk,Makanan & Minuman,soto ayam,Soto Ayam,Lamongan soto nasi dan kerupuk,starter_curated_v1
+Chatime milk tea dan topping,Makanan & Minuman,chatime milk,Chatime milk,tea dan topping,starter_curated_v1
+JCO donat dan kopi,Makanan & Minuman,jco donat,JCO donat,dan kopi,starter_curated_v1
+Aqua air mineral dan minuman kemasan,Makanan & Minuman,aqua air,Aqua air,mineral dan minuman kemasan,starter_curated_v1
+Kantin kampus makan siang dan snack,Makanan & Minuman,kantin kampus,Kantin kampus,makan siang dan snack,starter_curated_v1
+Pertamina isi bensin Pertamax di SPBU,Transportasi,pertamina isi,Pertamina isi,bensin Pertamax di SPBU,starter_curated_v1
+Shell SPBU bahan bakar kendaraan,Transportasi,shell spbu,Shell SPBU,bahan bakar kendaraan,starter_curated_v1
+Parkir motor gedung perkantoran,Transportasi,parkir motor,Parkir motor,gedung perkantoran,starter_curated_v1
+Gerbang Tol Cikampek pembayaran tol,Transportasi,gerbang tol,Gerbang Tol,Cikampek pembayaran tol,starter_curated_v1
+Gojek GoRide perjalanan ojek online,Transportasi,gojek goride,Gojek GoRide,perjalanan ojek online,starter_curated_v1
+GrabBike biaya perjalanan motor,Transportasi,grabbike biaya,GrabBike biaya,perjalanan motor,starter_curated_v1
+Tiket kereta api perjalanan antarkota,Transportasi,tiket kereta,Tiket kereta,api perjalanan antarkota,starter_curated_v1
+Tiket bus antarkota terminal,Transportasi,tiket bus,Tiket bus,antarkota terminal,starter_curated_v1
+Tiket pesawat penerbangan domestik,Transportasi,tiket pesawat,Tiket pesawat,penerbangan domestik,starter_curated_v1
+Bengkel motor ganti oli dan servis,Transportasi,bengkel motor,Bengkel motor,ganti oli dan servis,starter_curated_v1
+Angkot ongkos perjalanan harian,Transportasi,angkot ongkos,Angkot ongkos,perjalanan harian,starter_curated_v1
+TransJakarta bus perjalanan kota,Transportasi,transjakarta bus,TransJakarta bus,perjalanan kota,starter_curated_v1
+Pembelian BBM solar kendaraan,Transportasi,pembelian bbm,Pembelian BBM,solar kendaraan,starter_curated_v1
+Pertamax Green bahan bakar mobil,Transportasi,pertamax green,Pertamax Green,bahan bakar mobil,starter_curated_v1
+Taksi online perjalanan bandara,Transportasi,taksi online,Taksi online,perjalanan bandara,starter_curated_v1
+Parkir mobil pusat perbelanjaan,Transportasi,parkir mobil,Parkir mobil,pusat perbelanjaan,starter_curated_v1
+KRL Commuter Line tiket perjalanan,Transportasi,krl commuter,KRL Commuter,Line tiket perjalanan,starter_curated_v1
+Kapal ferry tiket penyeberangan,Transportasi,kapal ferry,Kapal ferry,tiket penyeberangan,starter_curated_v1
+Jasa derek kendaraan di jalan,Transportasi,jasa derek,Jasa derek,kendaraan di jalan,starter_curated_v1
+Isi saldo e toll untuk perjalanan,Transportasi,isi saldo,Isi saldo,e toll untuk perjalanan,starter_curated_v1
+Indomaret belanja kebutuhan harian dan snack,Belanja,indomaret belanja,Indomaret belanja,kebutuhan harian dan snack,starter_curated_v1
+Alfamart pembelian barang kebutuhan rumah,Belanja,alfamart pembelian,Alfamart pembelian,barang kebutuhan rumah,starter_curated_v1
+Superindo belanja sayur buah dan bahan makanan,Belanja,superindo belanja,Superindo belanja,sayur buah dan bahan makanan,starter_curated_v1
+Shopee belanja online paket barang,Belanja,shopee belanja,Shopee belanja,online paket barang,starter_curated_v1
+Tokopedia pembelian perlengkapan elektronik,Belanja,tokopedia pembelian,Tokopedia pembelian,perlengkapan elektronik,starter_curated_v1
+Uniqlo pembelian pakaian dan kaos,Belanja,uniqlo pembelian,Uniqlo pembelian,pakaian dan kaos,starter_curated_v1
+Zara toko pakaian dan fashion,Belanja,zara toko,Zara toko,pakaian dan fashion,starter_curated_v1
+H dan M pembelian baju celana,Belanja,h dan,H dan,M pembelian baju celana,starter_curated_v1
+Toko sepatu sneakers dan sandal,Belanja,toko sepatu,Toko sepatu,sneakers dan sandal,starter_curated_v1
+Electronic City pembelian gadget,Belanja,electronic city,Electronic City,pembelian gadget,starter_curated_v1
+Minimarket belanja kebutuhan sehari hari,Belanja,minimarket belanja,Minimarket belanja,kebutuhan sehari hari,starter_curated_v1
+Hypermart belanja kebutuhan supermarket,Belanja,hypermart belanja,Hypermart belanja,kebutuhan supermarket,starter_curated_v1
+Lazada pembelian barang marketplace,Belanja,lazada pembelian,Lazada pembelian,barang marketplace,starter_curated_v1
+Blibli belanja online produk rumah,Belanja,blibli belanja,Blibli belanja,online produk rumah,starter_curated_v1
+Mall shopping pembelian aksesori,Belanja,mall shopping,Mall shopping,pembelian aksesori,starter_curated_v1
+Gramedia pembelian tas dan alat tulis umum,Belanja,gramedia pembelian,Gramedia pembelian,tas dan alat tulis umum,starter_curated_v1
+Guardian pembelian produk perawatan pribadi,Belanja,guardian pembelian,Guardian pembelian,produk perawatan pribadi,starter_curated_v1
+Toko komputer pembelian mouse keyboard,Belanja,toko komputer,Toko komputer,pembelian mouse keyboard,starter_curated_v1
+Pasar tradisional belanja sayur dan buah,Belanja,pasar tradisional,Pasar tradisional,belanja sayur dan buah,starter_curated_v1
+Toko baju pembelian pakaian baru,Belanja,toko baju,Toko baju,pembelian pakaian baru,starter_curated_v1
+Apotek Kimia Farma pembelian obat resep,Kesehatan,apotek kimia,Apotek Kimia,Farma pembelian obat resep,starter_curated_v1
+Apotik pembelian obat batuk dan flu,Kesehatan,apotik pembelian,Apotik pembelian,obat batuk dan flu,starter_curated_v1
+Rumah Sakit biaya konsultasi dokter,Kesehatan,rumah sakit,Rumah Sakit,biaya konsultasi dokter,starter_curated_v1
+Klinik dokter umum pemeriksaan kesehatan,Kesehatan,klinik dokter,Klinik dokter,umum pemeriksaan kesehatan,starter_curated_v1
+Laboratorium cek darah dan hasil tes,Kesehatan,laboratorium cek,Laboratorium cek,darah dan hasil tes,starter_curated_v1
+Guardian pembelian vitamin kesehatan,Kesehatan,guardian pembelian,Guardian pembelian,vitamin kesehatan,starter_curated_v1
+Watsons pembelian obat dan vitamin,Kesehatan,watsons pembelian,Watsons pembelian,obat dan vitamin,starter_curated_v1
+Dokter gigi konsultasi dan perawatan gigi,Kesehatan,dokter gigi,Dokter gigi,konsultasi dan perawatan gigi,starter_curated_v1
+Beli obat demam dan obat sakit kepala,Kesehatan,beli obat,Beli obat,demam dan obat sakit kepala,starter_curated_v1
+Vitamin C suplemen kesehatan,Kesehatan,vitamin c,Vitamin C,suplemen kesehatan,starter_curated_v1
+Medical check up pemeriksaan kesehatan,Kesehatan,medical check,Medical check,up pemeriksaan kesehatan,starter_curated_v1
+Klinik mata pemeriksaan mata,Kesehatan,klinik mata,Klinik mata,pemeriksaan mata,starter_curated_v1
+Apotek resep dokter dan antibiotik,Kesehatan,apotek resep,Apotek resep,dokter dan antibiotik,starter_curated_v1
+Tolak Angin obat herbal masuk angin,Kesehatan,tolak angin,Tolak Angin,obat herbal masuk angin,starter_curated_v1
+Obat maag dan obat lambung,Kesehatan,obat maag,Obat maag,dan obat lambung,starter_curated_v1
+Biaya rawat jalan rumah sakit,Kesehatan,biaya rawat,Biaya rawat,jalan rumah sakit,starter_curated_v1
+Klinik kesehatan imunisasi,Kesehatan,klinik kesehatan,Klinik kesehatan,imunisasi,starter_curated_v1
+Pembelian masker medis dan antiseptik,Kesehatan,pembelian masker,Pembelian masker,medis dan antiseptik,starter_curated_v1
+Periksa dokter spesialis,Kesehatan,periksa dokter,Periksa dokter,spesialis,starter_curated_v1
+Apotek pembelian termometer medis,Kesehatan,apotek pembelian,Apotek pembelian,termometer medis,starter_curated_v1
+PLN token listrik rumah bulanan,Tagihan & Utilitas,pln token,PLN token,listrik rumah bulanan,starter_curated_v1
+PDAM tagihan air bulanan,Tagihan & Utilitas,pdam tagihan,PDAM tagihan,air bulanan,starter_curated_v1
+Indihome pembayaran internet rumah,Tagihan & Utilitas,indihome pembayaran,Indihome pembayaran,internet rumah,starter_curated_v1
+Telkom wifi biaya langganan internet,Tagihan & Utilitas,telkom wifi,Telkom wifi,biaya langganan internet,starter_curated_v1
+Pulsa Telkomsel isi ulang telepon,Tagihan & Utilitas,pulsa telkomsel,Pulsa Telkomsel,isi ulang telepon,starter_curated_v1
+Paket data XL internet bulanan,Tagihan & Utilitas,paket data,Paket data,XL internet bulanan,starter_curated_v1
+BPJS iuran bulanan kesehatan,Tagihan & Utilitas,bpjs iuran,BPJS iuran,bulanan kesehatan,starter_curated_v1
+Pembayaran tagihan listrik PLN,Tagihan & Utilitas,pembayaran tagihan,Pembayaran tagihan,listrik PLN,starter_curated_v1
+Bayar air PDAM rumah,Tagihan & Utilitas,bayar air,Bayar air,PDAM rumah,starter_curated_v1
+Wifi bulanan jaringan internet,Tagihan & Utilitas,wifi bulanan,Wifi bulanan,jaringan internet,starter_curated_v1
+Tagihan telepon pascabayar,Tagihan & Utilitas,tagihan telepon,Tagihan telepon,pascabayar,starter_curated_v1
+Internet fiber biaya langganan,Tagihan & Utilitas,internet fiber,Internet fiber,biaya langganan,starter_curated_v1
+Token PLN prabayar,Tagihan & Utilitas,token pln,Token PLN,prabayar,starter_curated_v1
+Pembayaran iuran BPJS,Tagihan & Utilitas,pembayaran iuran,Pembayaran iuran,BPJS,starter_curated_v1
+Paket internet Indosat,Tagihan & Utilitas,paket internet,Paket internet,Indosat,starter_curated_v1
+Pulsa dan paket data operator seluler,Tagihan & Utilitas,pulsa dan,Pulsa dan,paket data operator seluler,starter_curated_v1
+Pembayaran TV kabel bulanan,Tagihan & Utilitas,pembayaran tv,Pembayaran TV,kabel bulanan,starter_curated_v1
+Langganan layanan internet rumah,Tagihan & Utilitas,langganan layanan,Langganan layanan,internet rumah,starter_curated_v1
+Rekening listrik dan biaya utilitas,Tagihan & Utilitas,rekening listrik,Rekening listrik,dan biaya utilitas,starter_curated_v1
+Pembayaran tagihan telepon rumah,Tagihan & Utilitas,pembayaran tagihan,Pembayaran tagihan,telepon rumah,starter_curated_v1
+XXI tiket bioskop film terbaru,Hiburan,xxi tiket,XXI tiket,bioskop film terbaru,starter_curated_v1
+CGV cinema tiket menonton film,Hiburan,cgv cinema,CGV cinema,tiket menonton film,starter_curated_v1
+Netflix langganan streaming film,Hiburan,netflix langganan,Netflix langganan,streaming film,starter_curated_v1
+Spotify premium langganan musik,Hiburan,spotify premium,Spotify premium,langganan musik,starter_curated_v1
+YouTube premium langganan hiburan,Hiburan,youtube premium,YouTube premium,langganan hiburan,starter_curated_v1
+Steam pembelian game komputer,Hiburan,steam pembelian,Steam pembelian,game komputer,starter_curated_v1
+PlayStation game digital,Hiburan,playstation game,PlayStation game,digital,starter_curated_v1
+Konser musik tiket pertunjukan,Hiburan,konser musik,Konser musik,tiket pertunjukan,starter_curated_v1
+Karaoke sewa ruang hiburan,Hiburan,karaoke sewa,Karaoke sewa,ruang hiburan,starter_curated_v1
+Taman rekreasi tiket masuk wisata,Hiburan,taman rekreasi,Taman rekreasi,tiket masuk wisata,starter_curated_v1
+Tiket wisata wahana permainan,Hiburan,tiket wisata,Tiket wisata,wahana permainan,starter_curated_v1
+Disney Plus streaming film,Hiburan,disney plus,Disney Plus,streaming film,starter_curated_v1
+Game online pembelian item permainan,Hiburan,game online,Game online,pembelian item permainan,starter_curated_v1
+Billiard sewa meja hiburan,Hiburan,billiard sewa,Billiard sewa,meja hiburan,starter_curated_v1
+Bermain bowling arena hiburan,Hiburan,bermain bowling,Bermain bowling,arena hiburan,starter_curated_v1
+Tiket festival musik,Hiburan,tiket festival,Tiket festival,musik,starter_curated_v1
+Langganan aplikasi streaming film,Hiburan,langganan aplikasi,Langganan aplikasi,streaming film,starter_curated_v1
+Bioskop tiket dan popcorn,Hiburan,bioskop tiket,Bioskop tiket,dan popcorn,starter_curated_v1
+Arcade game center permainan,Hiburan,arcade game,Arcade game,center permainan,starter_curated_v1
+Wisata taman bermain keluarga,Hiburan,wisata taman,Wisata taman,bermain keluarga,starter_curated_v1
+Bayar SPP sekolah bulanan,Pendidikan,bayar spp,Bayar SPP,sekolah bulanan,starter_curated_v1
+Uang kuliah universitas semester,Pendidikan,uang kuliah,Uang kuliah,universitas semester,starter_curated_v1
+Kursus bahasa Inggris,Pendidikan,kursus bahasa,Kursus bahasa,Inggris,starter_curated_v1
+Bimbel matematika untuk sekolah,Pendidikan,bimbel matematika,Bimbel matematika,untuk sekolah,starter_curated_v1
+Buku pelajaran sekolah,Pendidikan,buku pelajaran,Buku pelajaran,sekolah,starter_curated_v1
+Alat tulis sekolah dan buku tulis,Pendidikan,alat tulis,Alat tulis,sekolah dan buku tulis,starter_curated_v1
+Perpustakaan biaya keanggotaan,Pendidikan,perpustakaan biaya,Perpustakaan biaya,keanggotaan,starter_curated_v1
+Sertifikasi profesional pelatihan,Pendidikan,sertifikasi profesional,Sertifikasi profesional,pelatihan,starter_curated_v1
+Biaya ujian sekolah,Pendidikan,biaya ujian,Biaya ujian,sekolah,starter_curated_v1
+Pendaftaran kampus universitas,Pendidikan,pendaftaran kampus,Pendaftaran kampus,universitas,starter_curated_v1
+Les musik pendidikan,Pendidikan,les musik,Les musik,pendidikan,starter_curated_v1
+Kelas online pembelajaran,Pendidikan,kelas online,Kelas online,pembelajaran,starter_curated_v1
+Pembayaran pendidikan sekolah,Pendidikan,pembayaran pendidikan,Pembayaran pendidikan,sekolah,starter_curated_v1
+Modul belajar dan buku akademik,Pendidikan,modul belajar,Modul belajar,dan buku akademik,starter_curated_v1
+ATK sekolah pensil dan penggaris,Pendidikan,atk sekolah,ATK sekolah,pensil dan penggaris,starter_curated_v1
+Biaya wisuda perguruan tinggi,Pendidikan,biaya wisuda,Biaya wisuda,perguruan tinggi,starter_curated_v1
+Pelatihan komputer kursus,Pendidikan,pelatihan komputer,Pelatihan komputer,kursus,starter_curated_v1
+Bimbingan belajar persiapan ujian,Pendidikan,bimbingan belajar,Bimbingan belajar,persiapan ujian,starter_curated_v1
+Biaya praktikum kampus,Pendidikan,biaya praktikum,Biaya praktikum,kampus,starter_curated_v1
+Pembelian kamus dan buku referensi,Pendidikan,pembelian kamus,Pembelian kamus,dan buku referensi,starter_curated_v1
+Toko bangunan pembelian semen pasir,Rumah Tangga,toko bangunan,Toko bangunan,pembelian semen pasir,starter_curated_v1
+Material bangunan keramik dan cat,Rumah Tangga,material bangunan,Material bangunan,keramik dan cat,starter_curated_v1
+IKEA furniture kursi dan meja,Rumah Tangga,ikea furniture,IKEA furniture,kursi dan meja,starter_curated_v1
+Mebel pembelian lemari kayu,Rumah Tangga,mebel pembelian,Mebel pembelian,lemari kayu,starter_curated_v1
+Perabot rumah tangga rak dan piring,Rumah Tangga,perabot rumah,Perabot rumah,tangga rak dan piring,starter_curated_v1
+Gas LPG 3kg isi ulang,Rumah Tangga,gas lpg,Gas LPG,3kg isi ulang,starter_curated_v1
+Gas elpiji 12kg rumah,Rumah Tangga,gas elpiji,Gas elpiji,12kg rumah,starter_curated_v1
+Detergen dan sabun cuci pakaian,Rumah Tangga,detergen dan,Detergen dan,sabun cuci pakaian,starter_curated_v1
+Peralatan dapur panci dan wajan,Rumah Tangga,peralatan dapur,Peralatan dapur,panci dan wajan,starter_curated_v1
+Kebersihan rumah cairan pel,Rumah Tangga,kebersihan rumah,Kebersihan rumah,cairan pel,starter_curated_v1
+Sabun cuci piring dan spons,Rumah Tangga,sabun cuci,Sabun cuci,piring dan spons,starter_curated_v1
+Lampu rumah dan kabel listrik,Rumah Tangga,lampu rumah,Lampu rumah,dan kabel listrik,starter_curated_v1
+Perlengkapan rumah tangga,Rumah Tangga,perlengkapan rumah,Perlengkapan rumah,tangga,starter_curated_v1
+Alat kebersihan sapu dan pel,Rumah Tangga,alat kebersihan,Alat kebersihan,sapu dan pel,starter_curated_v1
+Pembelian kasur dan bantal,Rumah Tangga,pembelian kasur,Pembelian kasur,dan bantal,starter_curated_v1
+Perbaikan rumah jasa tukang,Rumah Tangga,perbaikan rumah,Perbaikan rumah,jasa tukang,starter_curated_v1
+Cat tembok dan kuas bangunan,Rumah Tangga,cat tembok,Cat tembok,dan kuas bangunan,starter_curated_v1
+Peralatan kamar mandi rumah,Rumah Tangga,peralatan kamar,Peralatan kamar,mandi rumah,starter_curated_v1
+Ember gayung dan tempat sampah,Rumah Tangga,ember gayung,Ember gayung,dan tempat sampah,starter_curated_v1
+Pembelian tirai dan karpet rumah,Rumah Tangga,pembelian tirai,Pembelian tirai,dan karpet rumah,starter_curated_v1
+Biaya administrasi bank bulanan,Lainnya,biaya administrasi,Biaya administrasi,bank bulanan,starter_curated_v1
+Transfer antarbank biaya layanan,Lainnya,transfer antarbank,Transfer antarbank,biaya layanan,starter_curated_v1
+Donasi sosial bantuan masyarakat,Lainnya,donasi sosial,Donasi sosial,bantuan masyarakat,starter_curated_v1
+Hadiah ulang tahun untuk teman,Lainnya,hadiah ulang,Hadiah ulang,tahun untuk teman,starter_curated_v1
+Fotokopi dokumen dan cetak berkas,Lainnya,fotokopi dokumen,Fotokopi dokumen,dan cetak berkas,starter_curated_v1
+Pembelian materai dan jasa dokumen,Lainnya,pembelian materai,Pembelian materai,dan jasa dokumen,starter_curated_v1
+Jasa notaris pengurusan dokumen,Lainnya,jasa notaris,Jasa notaris,pengurusan dokumen,starter_curated_v1
+Iuran organisasi dan komunitas,Lainnya,iuran organisasi,Iuran organisasi,dan komunitas,starter_curated_v1
+Sedekah dan sumbangan sosial,Lainnya,sedekah dan,Sedekah dan,sumbangan sosial,starter_curated_v1
+Biaya pos pengiriman dokumen,Lainnya,biaya pos,Biaya pos,pengiriman dokumen,starter_curated_v1
+Penarikan tunai ATM biaya admin,Lainnya,penarikan tunai,Penarikan tunai,ATM biaya admin,starter_curated_v1
+Biaya layanan administrasi umum,Lainnya,biaya layanan,Biaya layanan,administrasi umum,starter_curated_v1
+Pembelian barang tidak teridentifikasi,Lainnya,pembelian barang,Pembelian barang,tidak teridentifikasi,starter_curated_v1
+Pembayaran jasa konsultasi umum,Lainnya,pembayaran jasa,Pembayaran jasa,konsultasi umum,starter_curated_v1
+Biaya parkir acara komunitas,Lainnya,biaya parkir,Biaya parkir,acara komunitas,starter_curated_v1
+Jasa percetakan dokumen,Lainnya,jasa percetakan,Jasa percetakan,dokumen,starter_curated_v1
+Biaya pengurusan surat,Lainnya,biaya pengurusan,Biaya pengurusan,surat,starter_curated_v1
+Pembelian perlengkapan kantor umum,Lainnya,pembelian perlengkapan,Pembelian perlengkapan,kantor umum,starter_curated_v1
+Biaya layanan transaksi keuangan,Lainnya,biaya layanan,Biaya layanan,transaksi keuangan,starter_curated_v1
+Pengeluaran lain lain tidak diketahui,Lainnya,pengeluaran lain,Pengeluaran lain,lain tidak diketahui,starter_curated_v1
+Richeese Factory ayam keju dan minuman,Makanan & Minuman,richeese factory,Richeese Factory,ayam keju dan minuman,starter_curated_v1
+Solaria nasi goreng dan es teh,Makanan & Minuman,solaria nasi,Solaria nasi,goreng dan es teh,starter_curated_v1
+HokBen bento ayam dan sushi,Makanan & Minuman,hokben bento,HokBen bento,ayam dan sushi,starter_curated_v1
+Dunkin donat dan kopi susu,Makanan & Minuman,dunkin donat,Dunkin donat,dan kopi susu,starter_curated_v1
+Es teh Indonesia minuman teh manis,Makanan & Minuman,es teh,Es teh,Indonesia minuman teh manis,starter_curated_v1
+Warung makan pecel lele nasi,Makanan & Minuman,warung makan,Warung makan,pecel lele nasi,starter_curated_v1
+Restoran seafood ikan bakar,Makanan & Minuman,restoran seafood,Restoran seafood,ikan bakar,starter_curated_v1
+Kedai kopi espresso cappuccino,Makanan & Minuman,kedai kopi,Kedai kopi,espresso cappuccino,starter_curated_v1
+Bubur ayam sarapan pagi,Makanan & Minuman,bubur ayam,Bubur ayam,sarapan pagi,starter_curated_v1
+Jajanan pasar kue tradisional,Makanan & Minuman,jajanan pasar,Jajanan pasar,kue tradisional,starter_curated_v1
+Isi bensin motor di SPBU Pertamina,Transportasi,isi bensin,Isi bensin,motor di SPBU Pertamina,starter_curated_v1
+Pembayaran e toll jalan tol,Transportasi,pembayaran e,Pembayaran e,toll jalan tol,starter_curated_v1
+Ongkos ojek online Gojek,Transportasi,ongkos ojek,Ongkos ojek,online Gojek,starter_curated_v1
+Tiket MRT perjalanan kota,Transportasi,tiket mrt,Tiket MRT,perjalanan kota,starter_curated_v1
+Tiket LRT transportasi umum,Transportasi,tiket lrt,Tiket LRT,transportasi umum,starter_curated_v1
+Biaya naik taksi bandara,Transportasi,biaya naik,Biaya naik,taksi bandara,starter_curated_v1
+Sewa mobil perjalanan luar kota,Transportasi,sewa mobil,Sewa mobil,perjalanan luar kota,starter_curated_v1
+Biaya cuci kendaraan di bengkel,Transportasi,biaya cuci,Biaya cuci,kendaraan di bengkel,starter_curated_v1
+Servis rem dan ban motor,Transportasi,servis rem,Servis rem,dan ban motor,starter_curated_v1
+Karcis parkir stasiun,Transportasi,karcis parkir,Karcis parkir,stasiun,starter_curated_v1
+Gramedia toko buku dan perlengkapan belanja,Belanja,gramedia toko,Gramedia toko,buku dan perlengkapan belanja,starter_curated_v1
+Uniqlo kaos celana dan jaket,Belanja,uniqlo kaos,Uniqlo kaos,celana dan jaket,starter_curated_v1
+Toko elektronik pembelian laptop,Belanja,toko elektronik,Toko elektronik,pembelian laptop,starter_curated_v1
+Pembelian handphone di toko gadget,Belanja,pembelian handphone,Pembelian handphone,di toko gadget,starter_curated_v1
+Belanja bulanan di supermarket,Belanja,belanja bulanan,Belanja bulanan,di supermarket,starter_curated_v1
+Shopee checkout barang rumah,Belanja,shopee checkout,Shopee checkout,barang rumah,starter_curated_v1
+Tokopedia belanja aksesoris komputer,Belanja,tokopedia belanja,Tokopedia belanja,aksesoris komputer,starter_curated_v1
+Toko tas dan koper perjalanan,Belanja,toko tas,Toko tas,dan koper perjalanan,starter_curated_v1
+Pembelian sepatu olahraga,Belanja,pembelian sepatu,Pembelian sepatu,olahraga,starter_curated_v1
+Toko kosmetik belanja produk kecantikan,Belanja,toko kosmetik,Toko kosmetik,belanja produk kecantikan,starter_curated_v1
+Apotek beli obat resep dan vitamin,Kesehatan,apotek beli,Apotek beli,obat resep dan vitamin,starter_curated_v1
+Klinik gigi biaya perawatan,Kesehatan,klinik gigi,Klinik gigi,biaya perawatan,starter_curated_v1
+Dokter spesialis konsultasi pasien,Kesehatan,dokter spesialis,Dokter spesialis,konsultasi pasien,starter_curated_v1
+Rumah sakit biaya rawat inap,Kesehatan,rumah sakit,Rumah sakit,biaya rawat inap,starter_curated_v1
+Laboratorium pemeriksaan urine,Kesehatan,laboratorium pemeriksaan,Laboratorium pemeriksaan,urine,starter_curated_v1
+Toko alat kesehatan tensimeter,Kesehatan,toko alat,Toko alat,kesehatan tensimeter,starter_curated_v1
+Obat alergi dan obat kulit,Kesehatan,obat alergi,Obat alergi,dan obat kulit,starter_curated_v1
+Vaksinasi dan imunisasi klinik,Kesehatan,vaksinasi dan,Vaksinasi dan,imunisasi klinik,starter_curated_v1
+Biaya fisioterapi kesehatan,Kesehatan,biaya fisioterapi,Biaya fisioterapi,kesehatan,starter_curated_v1
+Pembelian suplemen kesehatan di apotek,Kesehatan,pembelian suplemen,Pembelian suplemen,kesehatan di apotek,starter_curated_v1
+Isi pulsa telepon seluler bulanan,Tagihan & Utilitas,isi pulsa,Isi pulsa,telepon seluler bulanan,starter_curated_v1
+Paket data operator seluler internet,Tagihan & Utilitas,paket data,Paket data,operator seluler internet,starter_curated_v1
+Bayar tagihan wifi rumah,Tagihan & Utilitas,bayar tagihan,Bayar tagihan,wifi rumah,starter_curated_v1
+Tagihan listrik bulanan PLN,Tagihan & Utilitas,tagihan listrik,Tagihan listrik,bulanan PLN,starter_curated_v1
+Pembayaran air bersih PDAM,Tagihan & Utilitas,pembayaran air,Pembayaran air,bersih PDAM,starter_curated_v1
+Langganan internet Indihome fiber,Tagihan & Utilitas,langganan internet,Langganan internet,Indihome fiber,starter_curated_v1
+Iuran BPJS bulanan keluarga,Tagihan & Utilitas,iuran bpjs,Iuran BPJS,bulanan keluarga,starter_curated_v1
+Isi ulang token listrik prabayar,Tagihan & Utilitas,isi ulang,Isi ulang,token listrik prabayar,starter_curated_v1
+Tagihan kartu telepon pascabayar,Tagihan & Utilitas,tagihan kartu,Tagihan kartu,telepon pascabayar,starter_curated_v1
+Pembayaran langganan TV kabel,Tagihan & Utilitas,pembayaran langganan,Pembayaran langganan,TV kabel,starter_curated_v1
+Steam game digital komputer,Hiburan,steam game,Steam game,digital komputer,starter_curated_v1
+Tiket konser musik festival,Hiburan,tiket konser,Tiket konser,musik festival,starter_curated_v1
+Langganan film streaming Netflix,Hiburan,langganan film,Langganan film,streaming Netflix,starter_curated_v1
+Spotify langganan musik premium,Hiburan,spotify langganan,Spotify langganan,musik premium,starter_curated_v1
+Tiket masuk taman hiburan,Hiburan,tiket masuk,Tiket masuk,taman hiburan,starter_curated_v1
+Bermain game arcade,Hiburan,bermain game,Bermain game,arcade,starter_curated_v1
+Tiket pertunjukan teater,Hiburan,tiket pertunjukan,Tiket pertunjukan,teater,starter_curated_v1
+Sewa karaoke keluarga,Hiburan,sewa karaoke,Sewa karaoke,keluarga,starter_curated_v1
+Tiket pertandingan olahraga,Hiburan,tiket pertandingan,Tiket pertandingan,olahraga,starter_curated_v1
+Pembelian game PlayStation,Hiburan,pembelian game,Pembelian game,PlayStation,starter_curated_v1
+Bayar SPP pendidikan sekolah,Pendidikan,bayar spp,Bayar SPP,pendidikan sekolah,starter_curated_v1
+Biaya kuliah semester kampus,Pendidikan,biaya kuliah,Biaya kuliah,semester kampus,starter_curated_v1
+Kursus les bahasa Inggris,Pendidikan,kursus les,Kursus les,bahasa Inggris,starter_curated_v1
+Bimbel persiapan ujian sekolah,Pendidikan,bimbel persiapan,Bimbel persiapan,ujian sekolah,starter_curated_v1
+Wisuda kampus biaya pendidikan,Pendidikan,wisuda kampus,Wisuda kampus,biaya pendidikan,starter_curated_v1
+Buku referensi akademik mahasiswa,Pendidikan,buku referensi,Buku referensi,akademik mahasiswa,starter_curated_v1
+Biaya praktikum laboratorium kampus,Pendidikan,biaya praktikum,Biaya praktikum,laboratorium kampus,starter_curated_v1
+Pendaftaran siswa sekolah baru,Pendidikan,pendaftaran siswa,Pendaftaran siswa,sekolah baru,starter_curated_v1
+Pelatihan sertifikasi pendidikan,Pendidikan,pelatihan sertifikasi,Pelatihan sertifikasi,pendidikan,starter_curated_v1
+Les privat matematika,Pendidikan,les privat,Les privat,matematika,starter_curated_v1
+Gas LPG isi ulang dapur rumah,Rumah Tangga,gas lpg,Gas LPG,isi ulang dapur rumah,starter_curated_v1
+Toko bahan bangunan beli semen,Rumah Tangga,toko bahan,Toko bahan,bangunan beli semen,starter_curated_v1
+Perabot rumah beli meja kursi,Rumah Tangga,perabot rumah,Perabot rumah,beli meja kursi,starter_curated_v1
+Peralatan dapur piring dan gelas,Rumah Tangga,peralatan dapur,Peralatan dapur,piring dan gelas,starter_curated_v1
+Sabun deterjen untuk mencuci,Rumah Tangga,sabun deterjen,Sabun deterjen,untuk mencuci,starter_curated_v1
+Beli sapu pel dan alat kebersihan,Rumah Tangga,beli sapu,Beli sapu,pel dan alat kebersihan,starter_curated_v1
+Lampu LED dan kabel rumah,Rumah Tangga,lampu led,Lampu LED,dan kabel rumah,starter_curated_v1
+Perbaikan atap rumah jasa tukang,Rumah Tangga,perbaikan atap,Perbaikan atap,rumah jasa tukang,starter_curated_v1
+Lemari pakaian dan rak rumah,Rumah Tangga,lemari pakaian,Lemari pakaian,dan rak rumah,starter_curated_v1
+Perlengkapan kamar mandi,Rumah Tangga,perlengkapan kamar,Perlengkapan kamar,mandi,starter_curated_v1
+Biaya administrasi transfer bank,Lainnya,biaya administrasi,Biaya administrasi,transfer bank,starter_curated_v1
+Fotokopi dokumen kantor,Lainnya,fotokopi dokumen,Fotokopi dokumen,kantor,starter_curated_v1
+Pembelian materai sepuluh ribu,Lainnya,pembelian materai,Pembelian materai,sepuluh ribu,starter_curated_v1
+Donasi bantuan bencana alam,Lainnya,donasi bantuan,Donasi bantuan,bencana alam,starter_curated_v1
+Jasa notaris dokumen legal,Lainnya,jasa notaris,Jasa notaris,dokumen legal,starter_curated_v1
+Biaya pengiriman surat pos,Lainnya,biaya pengiriman,Biaya pengiriman,surat pos,starter_curated_v1
+Iuran komunitas warga,Lainnya,iuran komunitas,Iuran komunitas,warga,starter_curated_v1
+Biaya administrasi umum,Lainnya,biaya administrasi,Biaya administrasi,umum,starter_curated_v1
+Sumbangan sosial dan amal,Lainnya,sumbangan sosial,Sumbangan sosial,dan amal,starter_curated_v1
+Pembayaran jasa penerjemah dokumen,Lainnya,pembayaran jasa,Pembayaran jasa,penerjemah dokumen,starter_curated_v1
+Warteg Pojok nasi ayam dan es teh,Makanan & Minuman,warteg pojok,Warteg Pojok,nasi ayam dan es teh,synthetic_augmentation_v1
+Warteg Pojok ayam goreng kentang dan saus,Makanan & Minuman,warteg pojok,Warteg Pojok,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Warteg Pojok kopi susu gula aren,Makanan & Minuman,warteg pojok,Warteg Pojok,kopi susu gula aren,synthetic_augmentation_v1
+Warteg Pojok soto ayam dan nasi putih,Makanan & Minuman,warteg pojok,Warteg Pojok,soto ayam dan nasi putih,synthetic_augmentation_v1
+Warteg Pojok mie pedas pangsit dan minuman,Makanan & Minuman,warteg pojok,Warteg Pojok,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Warteg Pojok roti bakar dan kopi hitam,Makanan & Minuman,warteg pojok,Warteg Pojok,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Warteg Pojok burger keju kentang goreng,Makanan & Minuman,warteg pojok,Warteg Pojok,burger keju kentang goreng,synthetic_augmentation_v1
+Kedai Nusantara nasi ayam dan es teh,Makanan & Minuman,kedai nusantara,Kedai Nusantara,nasi ayam dan es teh,synthetic_augmentation_v1
+Kedai Nusantara ayam goreng kentang dan saus,Makanan & Minuman,kedai nusantara,Kedai Nusantara,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Kedai Nusantara kopi susu gula aren,Makanan & Minuman,kedai nusantara,Kedai Nusantara,kopi susu gula aren,synthetic_augmentation_v1
+Kedai Nusantara soto ayam dan nasi putih,Makanan & Minuman,kedai nusantara,Kedai Nusantara,soto ayam dan nasi putih,synthetic_augmentation_v1
+Kedai Nusantara mie pedas pangsit dan minuman,Makanan & Minuman,kedai nusantara,Kedai Nusantara,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Kedai Nusantara roti bakar dan kopi hitam,Makanan & Minuman,kedai nusantara,Kedai Nusantara,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Kedai Nusantara burger keju kentang goreng,Makanan & Minuman,kedai nusantara,Kedai Nusantara,burger keju kentang goreng,synthetic_augmentation_v1
+KFC nasi ayam dan es teh,Makanan & Minuman,kfc,KFC,nasi ayam dan es teh,synthetic_augmentation_v1
+KFC ayam goreng kentang dan saus,Makanan & Minuman,kfc,KFC,ayam goreng kentang dan saus,synthetic_augmentation_v1
+KFC kopi susu gula aren,Makanan & Minuman,kfc,KFC,kopi susu gula aren,synthetic_augmentation_v1
+KFC soto ayam dan nasi putih,Makanan & Minuman,kfc,KFC,soto ayam dan nasi putih,synthetic_augmentation_v1
+KFC mie pedas pangsit dan minuman,Makanan & Minuman,kfc,KFC,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+KFC roti bakar dan kopi hitam,Makanan & Minuman,kfc,KFC,roti bakar dan kopi hitam,synthetic_augmentation_v1
+KFC burger keju kentang goreng,Makanan & Minuman,kfc,KFC,burger keju kentang goreng,synthetic_augmentation_v1
+Starbucks nasi ayam dan es teh,Makanan & Minuman,starbucks,Starbucks,nasi ayam dan es teh,synthetic_augmentation_v1
+Starbucks ayam goreng kentang dan saus,Makanan & Minuman,starbucks,Starbucks,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Starbucks kopi susu gula aren,Makanan & Minuman,starbucks,Starbucks,kopi susu gula aren,synthetic_augmentation_v1
+Starbucks soto ayam dan nasi putih,Makanan & Minuman,starbucks,Starbucks,soto ayam dan nasi putih,synthetic_augmentation_v1
+Starbucks mie pedas pangsit dan minuman,Makanan & Minuman,starbucks,Starbucks,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Starbucks roti bakar dan kopi hitam,Makanan & Minuman,starbucks,Starbucks,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Starbucks burger keju kentang goreng,Makanan & Minuman,starbucks,Starbucks,burger keju kentang goreng,synthetic_augmentation_v1
+McDonald's nasi ayam dan es teh,Makanan & Minuman,mcdonalds,McDonald's,nasi ayam dan es teh,synthetic_augmentation_v1
+McDonald's ayam goreng kentang dan saus,Makanan & Minuman,mcdonalds,McDonald's,ayam goreng kentang dan saus,synthetic_augmentation_v1
+McDonald's kopi susu gula aren,Makanan & Minuman,mcdonalds,McDonald's,kopi susu gula aren,synthetic_augmentation_v1
+McDonald's soto ayam dan nasi putih,Makanan & Minuman,mcdonalds,McDonald's,soto ayam dan nasi putih,synthetic_augmentation_v1
+McDonald's mie pedas pangsit dan minuman,Makanan & Minuman,mcdonalds,McDonald's,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+McDonald's roti bakar dan kopi hitam,Makanan & Minuman,mcdonalds,McDonald's,roti bakar dan kopi hitam,synthetic_augmentation_v1
+McDonald's burger keju kentang goreng,Makanan & Minuman,mcdonalds,McDonald's,burger keju kentang goreng,synthetic_augmentation_v1
+Mie Gacoan nasi ayam dan es teh,Makanan & Minuman,mie gacoan,Mie Gacoan,nasi ayam dan es teh,synthetic_augmentation_v1
+Mie Gacoan ayam goreng kentang dan saus,Makanan & Minuman,mie gacoan,Mie Gacoan,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Mie Gacoan kopi susu gula aren,Makanan & Minuman,mie gacoan,Mie Gacoan,kopi susu gula aren,synthetic_augmentation_v1
+Mie Gacoan soto ayam dan nasi putih,Makanan & Minuman,mie gacoan,Mie Gacoan,soto ayam dan nasi putih,synthetic_augmentation_v1
+Mie Gacoan mie pedas pangsit dan minuman,Makanan & Minuman,mie gacoan,Mie Gacoan,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Mie Gacoan roti bakar dan kopi hitam,Makanan & Minuman,mie gacoan,Mie Gacoan,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Mie Gacoan burger keju kentang goreng,Makanan & Minuman,mie gacoan,Mie Gacoan,burger keju kentang goreng,synthetic_augmentation_v1
+Solaria nasi ayam dan es teh,Makanan & Minuman,solaria,Solaria,nasi ayam dan es teh,synthetic_augmentation_v1
+Solaria ayam goreng kentang dan saus,Makanan & Minuman,solaria,Solaria,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Solaria kopi susu gula aren,Makanan & Minuman,solaria,Solaria,kopi susu gula aren,synthetic_augmentation_v1
+Solaria soto ayam dan nasi putih,Makanan & Minuman,solaria,Solaria,soto ayam dan nasi putih,synthetic_augmentation_v1
+Solaria mie pedas pangsit dan minuman,Makanan & Minuman,solaria,Solaria,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Solaria roti bakar dan kopi hitam,Makanan & Minuman,solaria,Solaria,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Solaria burger keju kentang goreng,Makanan & Minuman,solaria,Solaria,burger keju kentang goreng,synthetic_augmentation_v1
+HokBen nasi ayam dan es teh,Makanan & Minuman,hokben,HokBen,nasi ayam dan es teh,synthetic_augmentation_v1
+HokBen ayam goreng kentang dan saus,Makanan & Minuman,hokben,HokBen,ayam goreng kentang dan saus,synthetic_augmentation_v1
+HokBen kopi susu gula aren,Makanan & Minuman,hokben,HokBen,kopi susu gula aren,synthetic_augmentation_v1
+HokBen soto ayam dan nasi putih,Makanan & Minuman,hokben,HokBen,soto ayam dan nasi putih,synthetic_augmentation_v1
+HokBen mie pedas pangsit dan minuman,Makanan & Minuman,hokben,HokBen,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+HokBen roti bakar dan kopi hitam,Makanan & Minuman,hokben,HokBen,roti bakar dan kopi hitam,synthetic_augmentation_v1
+HokBen burger keju kentang goreng,Makanan & Minuman,hokben,HokBen,burger keju kentang goreng,synthetic_augmentation_v1
+Mixue nasi ayam dan es teh,Makanan & Minuman,mixue,Mixue,nasi ayam dan es teh,synthetic_augmentation_v1
+Mixue ayam goreng kentang dan saus,Makanan & Minuman,mixue,Mixue,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Mixue kopi susu gula aren,Makanan & Minuman,mixue,Mixue,kopi susu gula aren,synthetic_augmentation_v1
+Mixue soto ayam dan nasi putih,Makanan & Minuman,mixue,Mixue,soto ayam dan nasi putih,synthetic_augmentation_v1
+Mixue mie pedas pangsit dan minuman,Makanan & Minuman,mixue,Mixue,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Mixue roti bakar dan kopi hitam,Makanan & Minuman,mixue,Mixue,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Mixue burger keju kentang goreng,Makanan & Minuman,mixue,Mixue,burger keju kentang goreng,synthetic_augmentation_v1
+Kopi Kenangan nasi ayam dan es teh,Makanan & Minuman,kopi kenangan,Kopi Kenangan,nasi ayam dan es teh,synthetic_augmentation_v1
+Kopi Kenangan ayam goreng kentang dan saus,Makanan & Minuman,kopi kenangan,Kopi Kenangan,ayam goreng kentang dan saus,synthetic_augmentation_v1
+Kopi Kenangan soto ayam dan nasi putih,Makanan & Minuman,kopi kenangan,Kopi Kenangan,soto ayam dan nasi putih,synthetic_augmentation_v1
+Kopi Kenangan mie pedas pangsit dan minuman,Makanan & Minuman,kopi kenangan,Kopi Kenangan,mie pedas pangsit dan minuman,synthetic_augmentation_v1
+Kopi Kenangan roti bakar dan kopi hitam,Makanan & Minuman,kopi kenangan,Kopi Kenangan,roti bakar dan kopi hitam,synthetic_augmentation_v1
+Kopi Kenangan burger keju kentang goreng,Makanan & Minuman,kopi kenangan,Kopi Kenangan,burger keju kentang goreng,synthetic_augmentation_v1
+Pertamina isi bensin Pertamax kendaraan,Transportasi,pertamina,Pertamina,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Pertamina pembayaran bahan bakar SPBU,Transportasi,pertamina,Pertamina,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Pertamina perjalanan ojek online motor,Transportasi,pertamina,Pertamina,perjalanan ojek online motor,synthetic_augmentation_v1
+Pertamina perjalanan taksi menuju kantor,Transportasi,pertamina,Pertamina,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Pertamina tarif jalan tol antarkota,Transportasi,pertamina,Pertamina,tarif jalan tol antarkota,synthetic_augmentation_v1
+Pertamina tiket kereta api ekonomi,Transportasi,pertamina,Pertamina,tiket kereta api ekonomi,synthetic_augmentation_v1
+Pertamina tiket bus antarkota,Transportasi,pertamina,Pertamina,tiket bus antarkota,synthetic_augmentation_v1
+Shell isi bensin Pertamax kendaraan,Transportasi,shell,Shell,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Shell pembayaran bahan bakar SPBU,Transportasi,shell,Shell,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Shell perjalanan ojek online motor,Transportasi,shell,Shell,perjalanan ojek online motor,synthetic_augmentation_v1
+Shell perjalanan taksi menuju kantor,Transportasi,shell,Shell,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Shell tarif jalan tol antarkota,Transportasi,shell,Shell,tarif jalan tol antarkota,synthetic_augmentation_v1
+Shell tiket kereta api ekonomi,Transportasi,shell,Shell,tiket kereta api ekonomi,synthetic_augmentation_v1
+Shell tiket bus antarkota,Transportasi,shell,Shell,tiket bus antarkota,synthetic_augmentation_v1
+Grab isi bensin Pertamax kendaraan,Transportasi,grab,Grab,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Grab pembayaran bahan bakar SPBU,Transportasi,grab,Grab,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Grab perjalanan ojek online motor,Transportasi,grab,Grab,perjalanan ojek online motor,synthetic_augmentation_v1
+Grab perjalanan taksi menuju kantor,Transportasi,grab,Grab,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Grab tarif jalan tol antarkota,Transportasi,grab,Grab,tarif jalan tol antarkota,synthetic_augmentation_v1
+Grab tiket kereta api ekonomi,Transportasi,grab,Grab,tiket kereta api ekonomi,synthetic_augmentation_v1
+Grab tiket bus antarkota,Transportasi,grab,Grab,tiket bus antarkota,synthetic_augmentation_v1
+Gojek isi bensin Pertamax kendaraan,Transportasi,gojek,Gojek,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Gojek pembayaran bahan bakar SPBU,Transportasi,gojek,Gojek,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Gojek perjalanan ojek online motor,Transportasi,gojek,Gojek,perjalanan ojek online motor,synthetic_augmentation_v1
+Gojek perjalanan taksi menuju kantor,Transportasi,gojek,Gojek,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Gojek tarif jalan tol antarkota,Transportasi,gojek,Gojek,tarif jalan tol antarkota,synthetic_augmentation_v1
+Gojek tiket kereta api ekonomi,Transportasi,gojek,Gojek,tiket kereta api ekonomi,synthetic_augmentation_v1
+Gojek tiket bus antarkota,Transportasi,gojek,Gojek,tiket bus antarkota,synthetic_augmentation_v1
+Bluebird isi bensin Pertamax kendaraan,Transportasi,bluebird,Bluebird,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Bluebird pembayaran bahan bakar SPBU,Transportasi,bluebird,Bluebird,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Bluebird perjalanan ojek online motor,Transportasi,bluebird,Bluebird,perjalanan ojek online motor,synthetic_augmentation_v1
+Bluebird perjalanan taksi menuju kantor,Transportasi,bluebird,Bluebird,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Bluebird tarif jalan tol antarkota,Transportasi,bluebird,Bluebird,tarif jalan tol antarkota,synthetic_augmentation_v1
+Bluebird tiket kereta api ekonomi,Transportasi,bluebird,Bluebird,tiket kereta api ekonomi,synthetic_augmentation_v1
+Bluebird tiket bus antarkota,Transportasi,bluebird,Bluebird,tiket bus antarkota,synthetic_augmentation_v1
+Loket Tol isi bensin Pertamax kendaraan,Transportasi,loket tol,Loket Tol,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Loket Tol pembayaran bahan bakar SPBU,Transportasi,loket tol,Loket Tol,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Loket Tol perjalanan ojek online motor,Transportasi,loket tol,Loket Tol,perjalanan ojek online motor,synthetic_augmentation_v1
+Loket Tol perjalanan taksi menuju kantor,Transportasi,loket tol,Loket Tol,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Loket Tol tarif jalan tol antarkota,Transportasi,loket tol,Loket Tol,tarif jalan tol antarkota,synthetic_augmentation_v1
+Loket Tol tiket kereta api ekonomi,Transportasi,loket tol,Loket Tol,tiket kereta api ekonomi,synthetic_augmentation_v1
+Loket Tol tiket bus antarkota,Transportasi,loket tol,Loket Tol,tiket bus antarkota,synthetic_augmentation_v1
+KAI isi bensin Pertamax kendaraan,Transportasi,kai,KAI,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+KAI pembayaran bahan bakar SPBU,Transportasi,kai,KAI,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+KAI perjalanan ojek online motor,Transportasi,kai,KAI,perjalanan ojek online motor,synthetic_augmentation_v1
+KAI perjalanan taksi menuju kantor,Transportasi,kai,KAI,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+KAI tarif jalan tol antarkota,Transportasi,kai,KAI,tarif jalan tol antarkota,synthetic_augmentation_v1
+KAI tiket kereta api ekonomi,Transportasi,kai,KAI,tiket kereta api ekonomi,synthetic_augmentation_v1
+KAI tiket bus antarkota,Transportasi,kai,KAI,tiket bus antarkota,synthetic_augmentation_v1
+DAMRI isi bensin Pertamax kendaraan,Transportasi,damri,DAMRI,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+DAMRI pembayaran bahan bakar SPBU,Transportasi,damri,DAMRI,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+DAMRI perjalanan ojek online motor,Transportasi,damri,DAMRI,perjalanan ojek online motor,synthetic_augmentation_v1
+DAMRI perjalanan taksi menuju kantor,Transportasi,damri,DAMRI,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+DAMRI tarif jalan tol antarkota,Transportasi,damri,DAMRI,tarif jalan tol antarkota,synthetic_augmentation_v1
+DAMRI tiket kereta api ekonomi,Transportasi,damri,DAMRI,tiket kereta api ekonomi,synthetic_augmentation_v1
+DAMRI tiket bus antarkota,Transportasi,damri,DAMRI,tiket bus antarkota,synthetic_augmentation_v1
+Maxim isi bensin Pertamax kendaraan,Transportasi,maxim,Maxim,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Maxim pembayaran bahan bakar SPBU,Transportasi,maxim,Maxim,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Maxim perjalanan ojek online motor,Transportasi,maxim,Maxim,perjalanan ojek online motor,synthetic_augmentation_v1
+Maxim perjalanan taksi menuju kantor,Transportasi,maxim,Maxim,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Maxim tarif jalan tol antarkota,Transportasi,maxim,Maxim,tarif jalan tol antarkota,synthetic_augmentation_v1
+Maxim tiket kereta api ekonomi,Transportasi,maxim,Maxim,tiket kereta api ekonomi,synthetic_augmentation_v1
+Maxim tiket bus antarkota,Transportasi,maxim,Maxim,tiket bus antarkota,synthetic_augmentation_v1
+Bengkel Motor Jaya isi bensin Pertamax kendaraan,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,isi bensin Pertamax kendaraan,synthetic_augmentation_v1
+Bengkel Motor Jaya pembayaran bahan bakar SPBU,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,pembayaran bahan bakar SPBU,synthetic_augmentation_v1
+Bengkel Motor Jaya perjalanan ojek online motor,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,perjalanan ojek online motor,synthetic_augmentation_v1
+Bengkel Motor Jaya perjalanan taksi menuju kantor,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,perjalanan taksi menuju kantor,synthetic_augmentation_v1
+Bengkel Motor Jaya tarif jalan tol antarkota,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,tarif jalan tol antarkota,synthetic_augmentation_v1
+Bengkel Motor Jaya tiket kereta api ekonomi,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,tiket kereta api ekonomi,synthetic_augmentation_v1
+Bengkel Motor Jaya tiket bus antarkota,Transportasi,bengkel motor jaya,Bengkel Motor Jaya,tiket bus antarkota,synthetic_augmentation_v1
+Indomaret pembelian beras telur dan susu,Belanja,indomaret,Indomaret,pembelian beras telur dan susu,synthetic_augmentation_v1
+Indomaret paket belanja online perlengkapan rumah,Belanja,indomaret,Indomaret,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Indomaret pembelian charger dan kabel data,Belanja,indomaret,Indomaret,pembelian charger dan kabel data,synthetic_augmentation_v1
+Indomaret pembelian buku kuliah dan alat tulis,Belanja,indomaret,Indomaret,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Indomaret pembelian kaos dan pakaian,Belanja,indomaret,Indomaret,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Indomaret pembelian sepatu dan sandal,Belanja,indomaret,Indomaret,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Alfamart belanja kebutuhan harian dan snack,Belanja,alfamart,Alfamart,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Alfamart pembelian beras telur dan susu,Belanja,alfamart,Alfamart,pembelian beras telur dan susu,synthetic_augmentation_v1
+Alfamart paket belanja online perlengkapan rumah,Belanja,alfamart,Alfamart,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Alfamart pembelian charger dan kabel data,Belanja,alfamart,Alfamart,pembelian charger dan kabel data,synthetic_augmentation_v1
+Alfamart pembelian buku kuliah dan alat tulis,Belanja,alfamart,Alfamart,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Alfamart pembelian kaos dan pakaian,Belanja,alfamart,Alfamart,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Alfamart pembelian sepatu dan sandal,Belanja,alfamart,Alfamart,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Tokopedia belanja kebutuhan harian dan snack,Belanja,tokopedia,Tokopedia,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Tokopedia pembelian beras telur dan susu,Belanja,tokopedia,Tokopedia,pembelian beras telur dan susu,synthetic_augmentation_v1
+Tokopedia paket belanja online perlengkapan rumah,Belanja,tokopedia,Tokopedia,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Tokopedia pembelian charger dan kabel data,Belanja,tokopedia,Tokopedia,pembelian charger dan kabel data,synthetic_augmentation_v1
+Tokopedia pembelian buku kuliah dan alat tulis,Belanja,tokopedia,Tokopedia,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Tokopedia pembelian kaos dan pakaian,Belanja,tokopedia,Tokopedia,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Tokopedia pembelian sepatu dan sandal,Belanja,tokopedia,Tokopedia,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Shopee belanja kebutuhan harian dan snack,Belanja,shopee,Shopee,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Shopee pembelian beras telur dan susu,Belanja,shopee,Shopee,pembelian beras telur dan susu,synthetic_augmentation_v1
+Shopee paket belanja online perlengkapan rumah,Belanja,shopee,Shopee,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Shopee pembelian charger dan kabel data,Belanja,shopee,Shopee,pembelian charger dan kabel data,synthetic_augmentation_v1
+Shopee pembelian buku kuliah dan alat tulis,Belanja,shopee,Shopee,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Shopee pembelian kaos dan pakaian,Belanja,shopee,Shopee,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Shopee pembelian sepatu dan sandal,Belanja,shopee,Shopee,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Ruparupa belanja kebutuhan harian dan snack,Belanja,ruparupa,Ruparupa,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Ruparupa pembelian beras telur dan susu,Belanja,ruparupa,Ruparupa,pembelian beras telur dan susu,synthetic_augmentation_v1
+Ruparupa paket belanja online perlengkapan rumah,Belanja,ruparupa,Ruparupa,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Ruparupa pembelian charger dan kabel data,Belanja,ruparupa,Ruparupa,pembelian charger dan kabel data,synthetic_augmentation_v1
+Ruparupa pembelian buku kuliah dan alat tulis,Belanja,ruparupa,Ruparupa,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Ruparupa pembelian kaos dan pakaian,Belanja,ruparupa,Ruparupa,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Ruparupa pembelian sepatu dan sandal,Belanja,ruparupa,Ruparupa,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Ace Hardware belanja kebutuhan harian dan snack,Belanja,ace hardware,Ace Hardware,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Ace Hardware pembelian beras telur dan susu,Belanja,ace hardware,Ace Hardware,pembelian beras telur dan susu,synthetic_augmentation_v1
+Ace Hardware paket belanja online perlengkapan rumah,Belanja,ace hardware,Ace Hardware,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Ace Hardware pembelian charger dan kabel data,Belanja,ace hardware,Ace Hardware,pembelian charger dan kabel data,synthetic_augmentation_v1
+Ace Hardware pembelian buku kuliah dan alat tulis,Belanja,ace hardware,Ace Hardware,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Ace Hardware pembelian kaos dan pakaian,Belanja,ace hardware,Ace Hardware,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Ace Hardware pembelian sepatu dan sandal,Belanja,ace hardware,Ace Hardware,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Gramedia belanja kebutuhan harian dan snack,Belanja,gramedia,Gramedia,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Gramedia pembelian beras telur dan susu,Belanja,gramedia,Gramedia,pembelian beras telur dan susu,synthetic_augmentation_v1
+Gramedia paket belanja online perlengkapan rumah,Belanja,gramedia,Gramedia,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Gramedia pembelian charger dan kabel data,Belanja,gramedia,Gramedia,pembelian charger dan kabel data,synthetic_augmentation_v1
+Gramedia pembelian buku kuliah dan alat tulis,Belanja,gramedia,Gramedia,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Gramedia pembelian kaos dan pakaian,Belanja,gramedia,Gramedia,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Gramedia pembelian sepatu dan sandal,Belanja,gramedia,Gramedia,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Superindo belanja kebutuhan harian dan snack,Belanja,superindo,Superindo,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Superindo pembelian beras telur dan susu,Belanja,superindo,Superindo,pembelian beras telur dan susu,synthetic_augmentation_v1
+Superindo paket belanja online perlengkapan rumah,Belanja,superindo,Superindo,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Superindo pembelian charger dan kabel data,Belanja,superindo,Superindo,pembelian charger dan kabel data,synthetic_augmentation_v1
+Superindo pembelian buku kuliah dan alat tulis,Belanja,superindo,Superindo,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Superindo pembelian kaos dan pakaian,Belanja,superindo,Superindo,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Superindo pembelian sepatu dan sandal,Belanja,superindo,Superindo,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Uniqlo belanja kebutuhan harian dan snack,Belanja,uniqlo,Uniqlo,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Uniqlo pembelian beras telur dan susu,Belanja,uniqlo,Uniqlo,pembelian beras telur dan susu,synthetic_augmentation_v1
+Uniqlo paket belanja online perlengkapan rumah,Belanja,uniqlo,Uniqlo,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Uniqlo pembelian charger dan kabel data,Belanja,uniqlo,Uniqlo,pembelian charger dan kabel data,synthetic_augmentation_v1
+Uniqlo pembelian buku kuliah dan alat tulis,Belanja,uniqlo,Uniqlo,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Uniqlo pembelian kaos dan pakaian,Belanja,uniqlo,Uniqlo,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Uniqlo pembelian sepatu dan sandal,Belanja,uniqlo,Uniqlo,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Electronic City belanja kebutuhan harian dan snack,Belanja,electronic city,Electronic City,belanja kebutuhan harian dan snack,synthetic_augmentation_v1
+Electronic City pembelian beras telur dan susu,Belanja,electronic city,Electronic City,pembelian beras telur dan susu,synthetic_augmentation_v1
+Electronic City paket belanja online perlengkapan rumah,Belanja,electronic city,Electronic City,paket belanja online perlengkapan rumah,synthetic_augmentation_v1
+Electronic City pembelian charger dan kabel data,Belanja,electronic city,Electronic City,pembelian charger dan kabel data,synthetic_augmentation_v1
+Electronic City pembelian buku kuliah dan alat tulis,Belanja,electronic city,Electronic City,pembelian buku kuliah dan alat tulis,synthetic_augmentation_v1
+Electronic City pembelian kaos dan pakaian,Belanja,electronic city,Electronic City,pembelian kaos dan pakaian,synthetic_augmentation_v1
+Electronic City pembelian sepatu dan sandal,Belanja,electronic city,Electronic City,pembelian sepatu dan sandal,synthetic_augmentation_v1
+Kimia Farma pembelian obat batuk dan flu,Kesehatan,kimia farma,Kimia Farma,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Kimia Farma vitamin dan suplemen kesehatan,Kesehatan,kimia farma,Kimia Farma,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Kimia Farma konsultasi dokter umum,Kesehatan,kimia farma,Kimia Farma,konsultasi dokter umum,synthetic_augmentation_v1
+Kimia Farma pemeriksaan tekanan darah,Kesehatan,kimia farma,Kimia Farma,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Kimia Farma pemeriksaan laboratorium dan cek darah,Kesehatan,kimia farma,Kimia Farma,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Kimia Farma obat resep dokter,Kesehatan,kimia farma,Kimia Farma,obat resep dokter,synthetic_augmentation_v1
+Kimia Farma perawatan gigi dan konsultasi,Kesehatan,kimia farma,Kimia Farma,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Guardian pembelian obat batuk dan flu,Kesehatan,guardian,Guardian,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Guardian vitamin dan suplemen kesehatan,Kesehatan,guardian,Guardian,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Guardian konsultasi dokter umum,Kesehatan,guardian,Guardian,konsultasi dokter umum,synthetic_augmentation_v1
+Guardian pemeriksaan tekanan darah,Kesehatan,guardian,Guardian,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Guardian pemeriksaan laboratorium dan cek darah,Kesehatan,guardian,Guardian,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Guardian obat resep dokter,Kesehatan,guardian,Guardian,obat resep dokter,synthetic_augmentation_v1
+Guardian perawatan gigi dan konsultasi,Kesehatan,guardian,Guardian,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Watsons pembelian obat batuk dan flu,Kesehatan,watsons,Watsons,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Watsons vitamin dan suplemen kesehatan,Kesehatan,watsons,Watsons,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Watsons konsultasi dokter umum,Kesehatan,watsons,Watsons,konsultasi dokter umum,synthetic_augmentation_v1
+Watsons pemeriksaan tekanan darah,Kesehatan,watsons,Watsons,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Watsons pemeriksaan laboratorium dan cek darah,Kesehatan,watsons,Watsons,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Watsons obat resep dokter,Kesehatan,watsons,Watsons,obat resep dokter,synthetic_augmentation_v1
+Watsons perawatan gigi dan konsultasi,Kesehatan,watsons,Watsons,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Apotek Sehat pembelian obat batuk dan flu,Kesehatan,apotek sehat,Apotek Sehat,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Apotek Sehat vitamin dan suplemen kesehatan,Kesehatan,apotek sehat,Apotek Sehat,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Apotek Sehat konsultasi dokter umum,Kesehatan,apotek sehat,Apotek Sehat,konsultasi dokter umum,synthetic_augmentation_v1
+Apotek Sehat pemeriksaan tekanan darah,Kesehatan,apotek sehat,Apotek Sehat,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Apotek Sehat pemeriksaan laboratorium dan cek darah,Kesehatan,apotek sehat,Apotek Sehat,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Apotek Sehat obat resep dokter,Kesehatan,apotek sehat,Apotek Sehat,obat resep dokter,synthetic_augmentation_v1
+Apotek Sehat perawatan gigi dan konsultasi,Kesehatan,apotek sehat,Apotek Sehat,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Klinik Pratama pembelian obat batuk dan flu,Kesehatan,klinik pratama,Klinik Pratama,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Klinik Pratama vitamin dan suplemen kesehatan,Kesehatan,klinik pratama,Klinik Pratama,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Klinik Pratama konsultasi dokter umum,Kesehatan,klinik pratama,Klinik Pratama,konsultasi dokter umum,synthetic_augmentation_v1
+Klinik Pratama pemeriksaan tekanan darah,Kesehatan,klinik pratama,Klinik Pratama,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Klinik Pratama pemeriksaan laboratorium dan cek darah,Kesehatan,klinik pratama,Klinik Pratama,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Klinik Pratama obat resep dokter,Kesehatan,klinik pratama,Klinik Pratama,obat resep dokter,synthetic_augmentation_v1
+Klinik Pratama perawatan gigi dan konsultasi,Kesehatan,klinik pratama,Klinik Pratama,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Rumah Sakit Umum pembelian obat batuk dan flu,Kesehatan,rumah sakit umum,Rumah Sakit Umum,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Rumah Sakit Umum vitamin dan suplemen kesehatan,Kesehatan,rumah sakit umum,Rumah Sakit Umum,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Rumah Sakit Umum konsultasi dokter umum,Kesehatan,rumah sakit umum,Rumah Sakit Umum,konsultasi dokter umum,synthetic_augmentation_v1
+Rumah Sakit Umum pemeriksaan tekanan darah,Kesehatan,rumah sakit umum,Rumah Sakit Umum,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Rumah Sakit Umum pemeriksaan laboratorium dan cek darah,Kesehatan,rumah sakit umum,Rumah Sakit Umum,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Rumah Sakit Umum obat resep dokter,Kesehatan,rumah sakit umum,Rumah Sakit Umum,obat resep dokter,synthetic_augmentation_v1
+Rumah Sakit Umum perawatan gigi dan konsultasi,Kesehatan,rumah sakit umum,Rumah Sakit Umum,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Halodoc pembelian obat batuk dan flu,Kesehatan,halodoc,Halodoc,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Halodoc vitamin dan suplemen kesehatan,Kesehatan,halodoc,Halodoc,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Halodoc konsultasi dokter umum,Kesehatan,halodoc,Halodoc,konsultasi dokter umum,synthetic_augmentation_v1
+Halodoc pemeriksaan tekanan darah,Kesehatan,halodoc,Halodoc,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Halodoc pemeriksaan laboratorium dan cek darah,Kesehatan,halodoc,Halodoc,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Halodoc obat resep dokter,Kesehatan,halodoc,Halodoc,obat resep dokter,synthetic_augmentation_v1
+Halodoc perawatan gigi dan konsultasi,Kesehatan,halodoc,Halodoc,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Laboratorium Medis pembelian obat batuk dan flu,Kesehatan,laboratorium medis,Laboratorium Medis,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Laboratorium Medis vitamin dan suplemen kesehatan,Kesehatan,laboratorium medis,Laboratorium Medis,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Laboratorium Medis konsultasi dokter umum,Kesehatan,laboratorium medis,Laboratorium Medis,konsultasi dokter umum,synthetic_augmentation_v1
+Laboratorium Medis pemeriksaan tekanan darah,Kesehatan,laboratorium medis,Laboratorium Medis,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Laboratorium Medis pemeriksaan laboratorium dan cek darah,Kesehatan,laboratorium medis,Laboratorium Medis,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Laboratorium Medis obat resep dokter,Kesehatan,laboratorium medis,Laboratorium Medis,obat resep dokter,synthetic_augmentation_v1
+Laboratorium Medis perawatan gigi dan konsultasi,Kesehatan,laboratorium medis,Laboratorium Medis,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Dokter Gigi pembelian obat batuk dan flu,Kesehatan,dokter gigi,Dokter Gigi,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Dokter Gigi vitamin dan suplemen kesehatan,Kesehatan,dokter gigi,Dokter Gigi,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Dokter Gigi konsultasi dokter umum,Kesehatan,dokter gigi,Dokter Gigi,konsultasi dokter umum,synthetic_augmentation_v1
+Dokter Gigi pemeriksaan tekanan darah,Kesehatan,dokter gigi,Dokter Gigi,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Dokter Gigi pemeriksaan laboratorium dan cek darah,Kesehatan,dokter gigi,Dokter Gigi,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Dokter Gigi obat resep dokter,Kesehatan,dokter gigi,Dokter Gigi,obat resep dokter,synthetic_augmentation_v1
+Dokter Gigi perawatan gigi dan konsultasi,Kesehatan,dokter gigi,Dokter Gigi,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+Toko Alat Kesehatan pembelian obat batuk dan flu,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,pembelian obat batuk dan flu,synthetic_augmentation_v1
+Toko Alat Kesehatan vitamin dan suplemen kesehatan,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,vitamin dan suplemen kesehatan,synthetic_augmentation_v1
+Toko Alat Kesehatan konsultasi dokter umum,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,konsultasi dokter umum,synthetic_augmentation_v1
+Toko Alat Kesehatan pemeriksaan tekanan darah,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,pemeriksaan tekanan darah,synthetic_augmentation_v1
+Toko Alat Kesehatan pemeriksaan laboratorium dan cek darah,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,pemeriksaan laboratorium dan cek darah,synthetic_augmentation_v1
+Toko Alat Kesehatan obat resep dokter,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,obat resep dokter,synthetic_augmentation_v1
+Toko Alat Kesehatan perawatan gigi dan konsultasi,Kesehatan,toko alat kesehatan,Toko Alat Kesehatan,perawatan gigi dan konsultasi,synthetic_augmentation_v1
+PLN pembayaran token listrik rumah,Tagihan & Utilitas,pln,PLN,pembayaran token listrik rumah,synthetic_augmentation_v1
+PLN tagihan air bulanan,Tagihan & Utilitas,pln,PLN,tagihan air bulanan,synthetic_augmentation_v1
+PLN langganan internet fiber rumah,Tagihan & Utilitas,pln,PLN,langganan internet fiber rumah,synthetic_augmentation_v1
+PLN isi ulang pulsa telepon,Tagihan & Utilitas,pln,PLN,isi ulang pulsa telepon,synthetic_augmentation_v1
+PLN pembelian paket data internet,Tagihan & Utilitas,pln,PLN,pembelian paket data internet,synthetic_augmentation_v1
+PLN pembayaran wifi bulanan,Tagihan & Utilitas,pln,PLN,pembayaran wifi bulanan,synthetic_augmentation_v1
+PLN tagihan listrik pascabayar,Tagihan & Utilitas,pln,PLN,tagihan listrik pascabayar,synthetic_augmentation_v1
+PDAM pembayaran token listrik rumah,Tagihan & Utilitas,pdam,PDAM,pembayaran token listrik rumah,synthetic_augmentation_v1
+PDAM langganan internet fiber rumah,Tagihan & Utilitas,pdam,PDAM,langganan internet fiber rumah,synthetic_augmentation_v1
+PDAM isi ulang pulsa telepon,Tagihan & Utilitas,pdam,PDAM,isi ulang pulsa telepon,synthetic_augmentation_v1
+PDAM pembelian paket data internet,Tagihan & Utilitas,pdam,PDAM,pembelian paket data internet,synthetic_augmentation_v1
+PDAM pembayaran wifi bulanan,Tagihan & Utilitas,pdam,PDAM,pembayaran wifi bulanan,synthetic_augmentation_v1
+PDAM tagihan listrik pascabayar,Tagihan & Utilitas,pdam,PDAM,tagihan listrik pascabayar,synthetic_augmentation_v1
+IndiHome pembayaran token listrik rumah,Tagihan & Utilitas,indihome,IndiHome,pembayaran token listrik rumah,synthetic_augmentation_v1
+IndiHome tagihan air bulanan,Tagihan & Utilitas,indihome,IndiHome,tagihan air bulanan,synthetic_augmentation_v1
+IndiHome langganan internet fiber rumah,Tagihan & Utilitas,indihome,IndiHome,langganan internet fiber rumah,synthetic_augmentation_v1
+IndiHome isi ulang pulsa telepon,Tagihan & Utilitas,indihome,IndiHome,isi ulang pulsa telepon,synthetic_augmentation_v1
+IndiHome pembelian paket data internet,Tagihan & Utilitas,indihome,IndiHome,pembelian paket data internet,synthetic_augmentation_v1
+IndiHome pembayaran wifi bulanan,Tagihan & Utilitas,indihome,IndiHome,pembayaran wifi bulanan,synthetic_augmentation_v1
+IndiHome tagihan listrik pascabayar,Tagihan & Utilitas,indihome,IndiHome,tagihan listrik pascabayar,synthetic_augmentation_v1
+Telkomsel pembayaran token listrik rumah,Tagihan & Utilitas,telkomsel,Telkomsel,pembayaran token listrik rumah,synthetic_augmentation_v1
+Telkomsel tagihan air bulanan,Tagihan & Utilitas,telkomsel,Telkomsel,tagihan air bulanan,synthetic_augmentation_v1
+Telkomsel langganan internet fiber rumah,Tagihan & Utilitas,telkomsel,Telkomsel,langganan internet fiber rumah,synthetic_augmentation_v1
+Telkomsel isi ulang pulsa telepon,Tagihan & Utilitas,telkomsel,Telkomsel,isi ulang pulsa telepon,synthetic_augmentation_v1
+Telkomsel pembelian paket data internet,Tagihan & Utilitas,telkomsel,Telkomsel,pembelian paket data internet,synthetic_augmentation_v1
+Telkomsel pembayaran wifi bulanan,Tagihan & Utilitas,telkomsel,Telkomsel,pembayaran wifi bulanan,synthetic_augmentation_v1
+Telkomsel tagihan listrik pascabayar,Tagihan & Utilitas,telkomsel,Telkomsel,tagihan listrik pascabayar,synthetic_augmentation_v1
+Biznet pembayaran token listrik rumah,Tagihan & Utilitas,biznet,Biznet,pembayaran token listrik rumah,synthetic_augmentation_v1
+Biznet tagihan air bulanan,Tagihan & Utilitas,biznet,Biznet,tagihan air bulanan,synthetic_augmentation_v1
+Biznet langganan internet fiber rumah,Tagihan & Utilitas,biznet,Biznet,langganan internet fiber rumah,synthetic_augmentation_v1
+Biznet isi ulang pulsa telepon,Tagihan & Utilitas,biznet,Biznet,isi ulang pulsa telepon,synthetic_augmentation_v1
+Biznet pembelian paket data internet,Tagihan & Utilitas,biznet,Biznet,pembelian paket data internet,synthetic_augmentation_v1
+Biznet pembayaran wifi bulanan,Tagihan & Utilitas,biznet,Biznet,pembayaran wifi bulanan,synthetic_augmentation_v1
+Biznet tagihan listrik pascabayar,Tagihan & Utilitas,biznet,Biznet,tagihan listrik pascabayar,synthetic_augmentation_v1
+XL Center pembayaran token listrik rumah,Tagihan & Utilitas,xl center,XL Center,pembayaran token listrik rumah,synthetic_augmentation_v1
+XL Center tagihan air bulanan,Tagihan & Utilitas,xl center,XL Center,tagihan air bulanan,synthetic_augmentation_v1
+XL Center langganan internet fiber rumah,Tagihan & Utilitas,xl center,XL Center,langganan internet fiber rumah,synthetic_augmentation_v1
+XL Center isi ulang pulsa telepon,Tagihan & Utilitas,xl center,XL Center,isi ulang pulsa telepon,synthetic_augmentation_v1
+XL Center pembelian paket data internet,Tagihan & Utilitas,xl center,XL Center,pembelian paket data internet,synthetic_augmentation_v1
+XL Center pembayaran wifi bulanan,Tagihan & Utilitas,xl center,XL Center,pembayaran wifi bulanan,synthetic_augmentation_v1
+XL Center tagihan listrik pascabayar,Tagihan & Utilitas,xl center,XL Center,tagihan listrik pascabayar,synthetic_augmentation_v1
+MyRepublic pembayaran token listrik rumah,Tagihan & Utilitas,myrepublic,MyRepublic,pembayaran token listrik rumah,synthetic_augmentation_v1
+MyRepublic tagihan air bulanan,Tagihan & Utilitas,myrepublic,MyRepublic,tagihan air bulanan,synthetic_augmentation_v1
+MyRepublic langganan internet fiber rumah,Tagihan & Utilitas,myrepublic,MyRepublic,langganan internet fiber rumah,synthetic_augmentation_v1
+MyRepublic isi ulang pulsa telepon,Tagihan & Utilitas,myrepublic,MyRepublic,isi ulang pulsa telepon,synthetic_augmentation_v1
+MyRepublic pembelian paket data internet,Tagihan & Utilitas,myrepublic,MyRepublic,pembelian paket data internet,synthetic_augmentation_v1
+MyRepublic pembayaran wifi bulanan,Tagihan & Utilitas,myrepublic,MyRepublic,pembayaran wifi bulanan,synthetic_augmentation_v1
+MyRepublic tagihan listrik pascabayar,Tagihan & Utilitas,myrepublic,MyRepublic,tagihan listrik pascabayar,synthetic_augmentation_v1
+Loket Listrik pembayaran token listrik rumah,Tagihan & Utilitas,loket listrik,Loket Listrik,pembayaran token listrik rumah,synthetic_augmentation_v1
+Loket Listrik tagihan air bulanan,Tagihan & Utilitas,loket listrik,Loket Listrik,tagihan air bulanan,synthetic_augmentation_v1
+Loket Listrik langganan internet fiber rumah,Tagihan & Utilitas,loket listrik,Loket Listrik,langganan internet fiber rumah,synthetic_augmentation_v1
+Loket Listrik isi ulang pulsa telepon,Tagihan & Utilitas,loket listrik,Loket Listrik,isi ulang pulsa telepon,synthetic_augmentation_v1
+Loket Listrik pembelian paket data internet,Tagihan & Utilitas,loket listrik,Loket Listrik,pembelian paket data internet,synthetic_augmentation_v1
+Loket Listrik pembayaran wifi bulanan,Tagihan & Utilitas,loket listrik,Loket Listrik,pembayaran wifi bulanan,synthetic_augmentation_v1
+Loket Listrik tagihan listrik pascabayar,Tagihan & Utilitas,loket listrik,Loket Listrik,tagihan listrik pascabayar,synthetic_augmentation_v1
+Loket Air pembayaran token listrik rumah,Tagihan & Utilitas,loket air,Loket Air,pembayaran token listrik rumah,synthetic_augmentation_v1
+Loket Air tagihan air bulanan,Tagihan & Utilitas,loket air,Loket Air,tagihan air bulanan,synthetic_augmentation_v1
+Loket Air langganan internet fiber rumah,Tagihan & Utilitas,loket air,Loket Air,langganan internet fiber rumah,synthetic_augmentation_v1
+Loket Air isi ulang pulsa telepon,Tagihan & Utilitas,loket air,Loket Air,isi ulang pulsa telepon,synthetic_augmentation_v1
+Loket Air pembelian paket data internet,Tagihan & Utilitas,loket air,Loket Air,pembelian paket data internet,synthetic_augmentation_v1
+Loket Air pembayaran wifi bulanan,Tagihan & Utilitas,loket air,Loket Air,pembayaran wifi bulanan,synthetic_augmentation_v1
+Loket Air tagihan listrik pascabayar,Tagihan & Utilitas,loket air,Loket Air,tagihan listrik pascabayar,synthetic_augmentation_v1
+Provider Internet pembayaran token listrik rumah,Tagihan & Utilitas,provider internet,Provider Internet,pembayaran token listrik rumah,synthetic_augmentation_v1
+Provider Internet tagihan air bulanan,Tagihan & Utilitas,provider internet,Provider Internet,tagihan air bulanan,synthetic_augmentation_v1
+Provider Internet langganan internet fiber rumah,Tagihan & Utilitas,provider internet,Provider Internet,langganan internet fiber rumah,synthetic_augmentation_v1
+Provider Internet isi ulang pulsa telepon,Tagihan & Utilitas,provider internet,Provider Internet,isi ulang pulsa telepon,synthetic_augmentation_v1
+Provider Internet pembelian paket data internet,Tagihan & Utilitas,provider internet,Provider Internet,pembelian paket data internet,synthetic_augmentation_v1
+Provider Internet pembayaran wifi bulanan,Tagihan & Utilitas,provider internet,Provider Internet,pembayaran wifi bulanan,synthetic_augmentation_v1
+Provider Internet tagihan listrik pascabayar,Tagihan & Utilitas,provider internet,Provider Internet,tagihan listrik pascabayar,synthetic_augmentation_v1
+XXI tiket bioskop menonton film,Hiburan,xxi,XXI,tiket bioskop menonton film,synthetic_augmentation_v1
+XXI langganan streaming film,Hiburan,xxi,XXI,langganan streaming film,synthetic_augmentation_v1
+XXI langganan musik premium,Hiburan,xxi,XXI,langganan musik premium,synthetic_augmentation_v1
+XXI pembelian game komputer digital,Hiburan,xxi,XXI,pembelian game komputer digital,synthetic_augmentation_v1
+XXI tiket konser musik,Hiburan,xxi,XXI,tiket konser musik,synthetic_augmentation_v1
+XXI sewa ruang karaoke,Hiburan,xxi,XXI,sewa ruang karaoke,synthetic_augmentation_v1
+XXI tiket masuk wahana rekreasi,Hiburan,xxi,XXI,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+CGV tiket bioskop menonton film,Hiburan,cgv,CGV,tiket bioskop menonton film,synthetic_augmentation_v1
+CGV langganan streaming film,Hiburan,cgv,CGV,langganan streaming film,synthetic_augmentation_v1
+CGV langganan musik premium,Hiburan,cgv,CGV,langganan musik premium,synthetic_augmentation_v1
+CGV pembelian game komputer digital,Hiburan,cgv,CGV,pembelian game komputer digital,synthetic_augmentation_v1
+CGV tiket konser musik,Hiburan,cgv,CGV,tiket konser musik,synthetic_augmentation_v1
+CGV sewa ruang karaoke,Hiburan,cgv,CGV,sewa ruang karaoke,synthetic_augmentation_v1
+CGV tiket masuk wahana rekreasi,Hiburan,cgv,CGV,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Netflix tiket bioskop menonton film,Hiburan,netflix,Netflix,tiket bioskop menonton film,synthetic_augmentation_v1
+Netflix langganan musik premium,Hiburan,netflix,Netflix,langganan musik premium,synthetic_augmentation_v1
+Netflix pembelian game komputer digital,Hiburan,netflix,Netflix,pembelian game komputer digital,synthetic_augmentation_v1
+Netflix tiket konser musik,Hiburan,netflix,Netflix,tiket konser musik,synthetic_augmentation_v1
+Netflix sewa ruang karaoke,Hiburan,netflix,Netflix,sewa ruang karaoke,synthetic_augmentation_v1
+Netflix tiket masuk wahana rekreasi,Hiburan,netflix,Netflix,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Spotify tiket bioskop menonton film,Hiburan,spotify,Spotify,tiket bioskop menonton film,synthetic_augmentation_v1
+Spotify langganan streaming film,Hiburan,spotify,Spotify,langganan streaming film,synthetic_augmentation_v1
+Spotify pembelian game komputer digital,Hiburan,spotify,Spotify,pembelian game komputer digital,synthetic_augmentation_v1
+Spotify tiket konser musik,Hiburan,spotify,Spotify,tiket konser musik,synthetic_augmentation_v1
+Spotify sewa ruang karaoke,Hiburan,spotify,Spotify,sewa ruang karaoke,synthetic_augmentation_v1
+Spotify tiket masuk wahana rekreasi,Hiburan,spotify,Spotify,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Steam tiket bioskop menonton film,Hiburan,steam,Steam,tiket bioskop menonton film,synthetic_augmentation_v1
+Steam langganan streaming film,Hiburan,steam,Steam,langganan streaming film,synthetic_augmentation_v1
+Steam langganan musik premium,Hiburan,steam,Steam,langganan musik premium,synthetic_augmentation_v1
+Steam pembelian game komputer digital,Hiburan,steam,Steam,pembelian game komputer digital,synthetic_augmentation_v1
+Steam tiket konser musik,Hiburan,steam,Steam,tiket konser musik,synthetic_augmentation_v1
+Steam sewa ruang karaoke,Hiburan,steam,Steam,sewa ruang karaoke,synthetic_augmentation_v1
+Steam tiket masuk wahana rekreasi,Hiburan,steam,Steam,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+PlayStation Store tiket bioskop menonton film,Hiburan,playstation store,PlayStation Store,tiket bioskop menonton film,synthetic_augmentation_v1
+PlayStation Store langganan streaming film,Hiburan,playstation store,PlayStation Store,langganan streaming film,synthetic_augmentation_v1
+PlayStation Store langganan musik premium,Hiburan,playstation store,PlayStation Store,langganan musik premium,synthetic_augmentation_v1
+PlayStation Store pembelian game komputer digital,Hiburan,playstation store,PlayStation Store,pembelian game komputer digital,synthetic_augmentation_v1
+PlayStation Store tiket konser musik,Hiburan,playstation store,PlayStation Store,tiket konser musik,synthetic_augmentation_v1
+PlayStation Store sewa ruang karaoke,Hiburan,playstation store,PlayStation Store,sewa ruang karaoke,synthetic_augmentation_v1
+PlayStation Store tiket masuk wahana rekreasi,Hiburan,playstation store,PlayStation Store,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Disney Plus tiket bioskop menonton film,Hiburan,disney plus,Disney Plus,tiket bioskop menonton film,synthetic_augmentation_v1
+Disney Plus langganan streaming film,Hiburan,disney plus,Disney Plus,langganan streaming film,synthetic_augmentation_v1
+Disney Plus langganan musik premium,Hiburan,disney plus,Disney Plus,langganan musik premium,synthetic_augmentation_v1
+Disney Plus pembelian game komputer digital,Hiburan,disney plus,Disney Plus,pembelian game komputer digital,synthetic_augmentation_v1
+Disney Plus tiket konser musik,Hiburan,disney plus,Disney Plus,tiket konser musik,synthetic_augmentation_v1
+Disney Plus sewa ruang karaoke,Hiburan,disney plus,Disney Plus,sewa ruang karaoke,synthetic_augmentation_v1
+Disney Plus tiket masuk wahana rekreasi,Hiburan,disney plus,Disney Plus,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Vidio tiket bioskop menonton film,Hiburan,vidio,Vidio,tiket bioskop menonton film,synthetic_augmentation_v1
+Vidio langganan streaming film,Hiburan,vidio,Vidio,langganan streaming film,synthetic_augmentation_v1
+Vidio langganan musik premium,Hiburan,vidio,Vidio,langganan musik premium,synthetic_augmentation_v1
+Vidio pembelian game komputer digital,Hiburan,vidio,Vidio,pembelian game komputer digital,synthetic_augmentation_v1
+Vidio tiket konser musik,Hiburan,vidio,Vidio,tiket konser musik,synthetic_augmentation_v1
+Vidio sewa ruang karaoke,Hiburan,vidio,Vidio,sewa ruang karaoke,synthetic_augmentation_v1
+Vidio tiket masuk wahana rekreasi,Hiburan,vidio,Vidio,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Karaoke Ceria tiket bioskop menonton film,Hiburan,karaoke ceria,Karaoke Ceria,tiket bioskop menonton film,synthetic_augmentation_v1
+Karaoke Ceria langganan streaming film,Hiburan,karaoke ceria,Karaoke Ceria,langganan streaming film,synthetic_augmentation_v1
+Karaoke Ceria langganan musik premium,Hiburan,karaoke ceria,Karaoke Ceria,langganan musik premium,synthetic_augmentation_v1
+Karaoke Ceria pembelian game komputer digital,Hiburan,karaoke ceria,Karaoke Ceria,pembelian game komputer digital,synthetic_augmentation_v1
+Karaoke Ceria tiket konser musik,Hiburan,karaoke ceria,Karaoke Ceria,tiket konser musik,synthetic_augmentation_v1
+Karaoke Ceria sewa ruang karaoke,Hiburan,karaoke ceria,Karaoke Ceria,sewa ruang karaoke,synthetic_augmentation_v1
+Karaoke Ceria tiket masuk wahana rekreasi,Hiburan,karaoke ceria,Karaoke Ceria,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Taman Rekreasi tiket bioskop menonton film,Hiburan,taman rekreasi,Taman Rekreasi,tiket bioskop menonton film,synthetic_augmentation_v1
+Taman Rekreasi langganan streaming film,Hiburan,taman rekreasi,Taman Rekreasi,langganan streaming film,synthetic_augmentation_v1
+Taman Rekreasi langganan musik premium,Hiburan,taman rekreasi,Taman Rekreasi,langganan musik premium,synthetic_augmentation_v1
+Taman Rekreasi pembelian game komputer digital,Hiburan,taman rekreasi,Taman Rekreasi,pembelian game komputer digital,synthetic_augmentation_v1
+Taman Rekreasi tiket konser musik,Hiburan,taman rekreasi,Taman Rekreasi,tiket konser musik,synthetic_augmentation_v1
+Taman Rekreasi sewa ruang karaoke,Hiburan,taman rekreasi,Taman Rekreasi,sewa ruang karaoke,synthetic_augmentation_v1
+Taman Rekreasi tiket masuk wahana rekreasi,Hiburan,taman rekreasi,Taman Rekreasi,tiket masuk wahana rekreasi,synthetic_augmentation_v1
+Universitas Negeri pembayaran SPP sekolah bulanan,Pendidikan,universitas negeri,Universitas Negeri,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Universitas Negeri uang kuliah semester,Pendidikan,universitas negeri,Universitas Negeri,uang kuliah semester,synthetic_augmentation_v1
+Universitas Negeri kursus bahasa Inggris,Pendidikan,universitas negeri,Universitas Negeri,kursus bahasa Inggris,synthetic_augmentation_v1
+Universitas Negeri bimbingan belajar matematika,Pendidikan,universitas negeri,Universitas Negeri,bimbingan belajar matematika,synthetic_augmentation_v1
+Universitas Negeri pembelian modul pembelajaran,Pendidikan,universitas negeri,Universitas Negeri,pembelian modul pembelajaran,synthetic_augmentation_v1
+Universitas Negeri biaya ujian sertifikasi,Pendidikan,universitas negeri,Universitas Negeri,biaya ujian sertifikasi,synthetic_augmentation_v1
+Universitas Negeri biaya praktikum kampus,Pendidikan,universitas negeri,Universitas Negeri,biaya praktikum kampus,synthetic_augmentation_v1
+Kursus Bahasa pembayaran SPP sekolah bulanan,Pendidikan,kursus bahasa,Kursus Bahasa,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Kursus Bahasa uang kuliah semester,Pendidikan,kursus bahasa,Kursus Bahasa,uang kuliah semester,synthetic_augmentation_v1
+Kursus Bahasa kursus bahasa Inggris,Pendidikan,kursus bahasa,Kursus Bahasa,kursus bahasa Inggris,synthetic_augmentation_v1
+Kursus Bahasa bimbingan belajar matematika,Pendidikan,kursus bahasa,Kursus Bahasa,bimbingan belajar matematika,synthetic_augmentation_v1
+Kursus Bahasa pembelian modul pembelajaran,Pendidikan,kursus bahasa,Kursus Bahasa,pembelian modul pembelajaran,synthetic_augmentation_v1
+Kursus Bahasa biaya ujian sertifikasi,Pendidikan,kursus bahasa,Kursus Bahasa,biaya ujian sertifikasi,synthetic_augmentation_v1
+Kursus Bahasa biaya praktikum kampus,Pendidikan,kursus bahasa,Kursus Bahasa,biaya praktikum kampus,synthetic_augmentation_v1
+Bimbel Pintar pembayaran SPP sekolah bulanan,Pendidikan,bimbel pintar,Bimbel Pintar,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Bimbel Pintar uang kuliah semester,Pendidikan,bimbel pintar,Bimbel Pintar,uang kuliah semester,synthetic_augmentation_v1
+Bimbel Pintar kursus bahasa Inggris,Pendidikan,bimbel pintar,Bimbel Pintar,kursus bahasa Inggris,synthetic_augmentation_v1
+Bimbel Pintar bimbingan belajar matematika,Pendidikan,bimbel pintar,Bimbel Pintar,bimbingan belajar matematika,synthetic_augmentation_v1
+Bimbel Pintar pembelian modul pembelajaran,Pendidikan,bimbel pintar,Bimbel Pintar,pembelian modul pembelajaran,synthetic_augmentation_v1
+Bimbel Pintar biaya ujian sertifikasi,Pendidikan,bimbel pintar,Bimbel Pintar,biaya ujian sertifikasi,synthetic_augmentation_v1
+Bimbel Pintar biaya praktikum kampus,Pendidikan,bimbel pintar,Bimbel Pintar,biaya praktikum kampus,synthetic_augmentation_v1
+Ruangguru pembayaran SPP sekolah bulanan,Pendidikan,ruangguru,Ruangguru,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Ruangguru uang kuliah semester,Pendidikan,ruangguru,Ruangguru,uang kuliah semester,synthetic_augmentation_v1
+Ruangguru kursus bahasa Inggris,Pendidikan,ruangguru,Ruangguru,kursus bahasa Inggris,synthetic_augmentation_v1
+Ruangguru bimbingan belajar matematika,Pendidikan,ruangguru,Ruangguru,bimbingan belajar matematika,synthetic_augmentation_v1
+Ruangguru pembelian modul pembelajaran,Pendidikan,ruangguru,Ruangguru,pembelian modul pembelajaran,synthetic_augmentation_v1
+Ruangguru biaya ujian sertifikasi,Pendidikan,ruangguru,Ruangguru,biaya ujian sertifikasi,synthetic_augmentation_v1
+Ruangguru biaya praktikum kampus,Pendidikan,ruangguru,Ruangguru,biaya praktikum kampus,synthetic_augmentation_v1
+Zenius pembayaran SPP sekolah bulanan,Pendidikan,zenius,Zenius,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Zenius uang kuliah semester,Pendidikan,zenius,Zenius,uang kuliah semester,synthetic_augmentation_v1
+Zenius kursus bahasa Inggris,Pendidikan,zenius,Zenius,kursus bahasa Inggris,synthetic_augmentation_v1
+Zenius bimbingan belajar matematika,Pendidikan,zenius,Zenius,bimbingan belajar matematika,synthetic_augmentation_v1
+Zenius pembelian modul pembelajaran,Pendidikan,zenius,Zenius,pembelian modul pembelajaran,synthetic_augmentation_v1
+Zenius biaya ujian sertifikasi,Pendidikan,zenius,Zenius,biaya ujian sertifikasi,synthetic_augmentation_v1
+Zenius biaya praktikum kampus,Pendidikan,zenius,Zenius,biaya praktikum kampus,synthetic_augmentation_v1
+Lembaga Sertifikasi pembayaran SPP sekolah bulanan,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Lembaga Sertifikasi uang kuliah semester,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,uang kuliah semester,synthetic_augmentation_v1
+Lembaga Sertifikasi kursus bahasa Inggris,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,kursus bahasa Inggris,synthetic_augmentation_v1
+Lembaga Sertifikasi bimbingan belajar matematika,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,bimbingan belajar matematika,synthetic_augmentation_v1
+Lembaga Sertifikasi pembelian modul pembelajaran,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,pembelian modul pembelajaran,synthetic_augmentation_v1
+Lembaga Sertifikasi biaya ujian sertifikasi,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,biaya ujian sertifikasi,synthetic_augmentation_v1
+Lembaga Sertifikasi biaya praktikum kampus,Pendidikan,lembaga sertifikasi,Lembaga Sertifikasi,biaya praktikum kampus,synthetic_augmentation_v1
+Perpustakaan Kota pembayaran SPP sekolah bulanan,Pendidikan,perpustakaan kota,Perpustakaan Kota,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Perpustakaan Kota uang kuliah semester,Pendidikan,perpustakaan kota,Perpustakaan Kota,uang kuliah semester,synthetic_augmentation_v1
+Perpustakaan Kota kursus bahasa Inggris,Pendidikan,perpustakaan kota,Perpustakaan Kota,kursus bahasa Inggris,synthetic_augmentation_v1
+Perpustakaan Kota bimbingan belajar matematika,Pendidikan,perpustakaan kota,Perpustakaan Kota,bimbingan belajar matematika,synthetic_augmentation_v1
+Perpustakaan Kota pembelian modul pembelajaran,Pendidikan,perpustakaan kota,Perpustakaan Kota,pembelian modul pembelajaran,synthetic_augmentation_v1
+Perpustakaan Kota biaya ujian sertifikasi,Pendidikan,perpustakaan kota,Perpustakaan Kota,biaya ujian sertifikasi,synthetic_augmentation_v1
+Perpustakaan Kota biaya praktikum kampus,Pendidikan,perpustakaan kota,Perpustakaan Kota,biaya praktikum kampus,synthetic_augmentation_v1
+Sekolah Dasar pembayaran SPP sekolah bulanan,Pendidikan,sekolah dasar,Sekolah Dasar,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Sekolah Dasar uang kuliah semester,Pendidikan,sekolah dasar,Sekolah Dasar,uang kuliah semester,synthetic_augmentation_v1
+Sekolah Dasar kursus bahasa Inggris,Pendidikan,sekolah dasar,Sekolah Dasar,kursus bahasa Inggris,synthetic_augmentation_v1
+Sekolah Dasar bimbingan belajar matematika,Pendidikan,sekolah dasar,Sekolah Dasar,bimbingan belajar matematika,synthetic_augmentation_v1
+Sekolah Dasar pembelian modul pembelajaran,Pendidikan,sekolah dasar,Sekolah Dasar,pembelian modul pembelajaran,synthetic_augmentation_v1
+Sekolah Dasar biaya ujian sertifikasi,Pendidikan,sekolah dasar,Sekolah Dasar,biaya ujian sertifikasi,synthetic_augmentation_v1
+Sekolah Dasar biaya praktikum kampus,Pendidikan,sekolah dasar,Sekolah Dasar,biaya praktikum kampus,synthetic_augmentation_v1
+Kelas Online pembayaran SPP sekolah bulanan,Pendidikan,kelas online,Kelas Online,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Kelas Online uang kuliah semester,Pendidikan,kelas online,Kelas Online,uang kuliah semester,synthetic_augmentation_v1
+Kelas Online kursus bahasa Inggris,Pendidikan,kelas online,Kelas Online,kursus bahasa Inggris,synthetic_augmentation_v1
+Kelas Online bimbingan belajar matematika,Pendidikan,kelas online,Kelas Online,bimbingan belajar matematika,synthetic_augmentation_v1
+Kelas Online pembelian modul pembelajaran,Pendidikan,kelas online,Kelas Online,pembelian modul pembelajaran,synthetic_augmentation_v1
+Kelas Online biaya ujian sertifikasi,Pendidikan,kelas online,Kelas Online,biaya ujian sertifikasi,synthetic_augmentation_v1
+Kelas Online biaya praktikum kampus,Pendidikan,kelas online,Kelas Online,biaya praktikum kampus,synthetic_augmentation_v1
+Pusat Pelatihan pembayaran SPP sekolah bulanan,Pendidikan,pusat pelatihan,Pusat Pelatihan,pembayaran SPP sekolah bulanan,synthetic_augmentation_v1
+Pusat Pelatihan uang kuliah semester,Pendidikan,pusat pelatihan,Pusat Pelatihan,uang kuliah semester,synthetic_augmentation_v1
+Pusat Pelatihan kursus bahasa Inggris,Pendidikan,pusat pelatihan,Pusat Pelatihan,kursus bahasa Inggris,synthetic_augmentation_v1
+Pusat Pelatihan bimbingan belajar matematika,Pendidikan,pusat pelatihan,Pusat Pelatihan,bimbingan belajar matematika,synthetic_augmentation_v1
+Pusat Pelatihan pembelian modul pembelajaran,Pendidikan,pusat pelatihan,Pusat Pelatihan,pembelian modul pembelajaran,synthetic_augmentation_v1
+Pusat Pelatihan biaya ujian sertifikasi,Pendidikan,pusat pelatihan,Pusat Pelatihan,biaya ujian sertifikasi,synthetic_augmentation_v1
+Pusat Pelatihan biaya praktikum kampus,Pendidikan,pusat pelatihan,Pusat Pelatihan,biaya praktikum kampus,synthetic_augmentation_v1
+IKEA pembelian kursi dan meja rumah,Rumah Tangga,ikea,IKEA,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+IKEA pembelian lemari dan rak penyimpanan,Rumah Tangga,ikea,IKEA,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+IKEA semen pasir dan cat tembok,Rumah Tangga,ikea,IKEA,semen pasir dan cat tembok,synthetic_augmentation_v1
+IKEA isi ulang gas LPG tiga kilogram,Rumah Tangga,ikea,IKEA,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+IKEA pembelian panci dan wajan dapur,Rumah Tangga,ikea,IKEA,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+IKEA sabun cuci dan detergen pakaian,Rumah Tangga,ikea,IKEA,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+IKEA peralatan kebersihan rumah,Rumah Tangga,ikea,IKEA,peralatan kebersihan rumah,synthetic_augmentation_v1
+Informa pembelian kursi dan meja rumah,Rumah Tangga,informa,Informa,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Informa pembelian lemari dan rak penyimpanan,Rumah Tangga,informa,Informa,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Informa semen pasir dan cat tembok,Rumah Tangga,informa,Informa,semen pasir dan cat tembok,synthetic_augmentation_v1
+Informa isi ulang gas LPG tiga kilogram,Rumah Tangga,informa,Informa,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Informa pembelian panci dan wajan dapur,Rumah Tangga,informa,Informa,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Informa sabun cuci dan detergen pakaian,Rumah Tangga,informa,Informa,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Informa peralatan kebersihan rumah,Rumah Tangga,informa,Informa,peralatan kebersihan rumah,synthetic_augmentation_v1
+Toko Bangunan Jaya pembelian kursi dan meja rumah,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Toko Bangunan Jaya pembelian lemari dan rak penyimpanan,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Toko Bangunan Jaya semen pasir dan cat tembok,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,semen pasir dan cat tembok,synthetic_augmentation_v1
+Toko Bangunan Jaya isi ulang gas LPG tiga kilogram,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Toko Bangunan Jaya pembelian panci dan wajan dapur,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Toko Bangunan Jaya sabun cuci dan detergen pakaian,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Toko Bangunan Jaya peralatan kebersihan rumah,Rumah Tangga,toko bangunan jaya,Toko Bangunan Jaya,peralatan kebersihan rumah,synthetic_augmentation_v1
+Mebel Jati pembelian kursi dan meja rumah,Rumah Tangga,mebel jati,Mebel Jati,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Mebel Jati pembelian lemari dan rak penyimpanan,Rumah Tangga,mebel jati,Mebel Jati,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Mebel Jati semen pasir dan cat tembok,Rumah Tangga,mebel jati,Mebel Jati,semen pasir dan cat tembok,synthetic_augmentation_v1
+Mebel Jati isi ulang gas LPG tiga kilogram,Rumah Tangga,mebel jati,Mebel Jati,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Mebel Jati pembelian panci dan wajan dapur,Rumah Tangga,mebel jati,Mebel Jati,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Mebel Jati sabun cuci dan detergen pakaian,Rumah Tangga,mebel jati,Mebel Jati,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Mebel Jati peralatan kebersihan rumah,Rumah Tangga,mebel jati,Mebel Jati,peralatan kebersihan rumah,synthetic_augmentation_v1
+Mitra10 pembelian kursi dan meja rumah,Rumah Tangga,mitra10,Mitra10,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Mitra10 pembelian lemari dan rak penyimpanan,Rumah Tangga,mitra10,Mitra10,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Mitra10 semen pasir dan cat tembok,Rumah Tangga,mitra10,Mitra10,semen pasir dan cat tembok,synthetic_augmentation_v1
+Mitra10 isi ulang gas LPG tiga kilogram,Rumah Tangga,mitra10,Mitra10,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Mitra10 pembelian panci dan wajan dapur,Rumah Tangga,mitra10,Mitra10,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Mitra10 sabun cuci dan detergen pakaian,Rumah Tangga,mitra10,Mitra10,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Mitra10 peralatan kebersihan rumah,Rumah Tangga,mitra10,Mitra10,peralatan kebersihan rumah,synthetic_augmentation_v1
+Depo Bangunan pembelian kursi dan meja rumah,Rumah Tangga,depo bangunan,Depo Bangunan,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Depo Bangunan pembelian lemari dan rak penyimpanan,Rumah Tangga,depo bangunan,Depo Bangunan,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Depo Bangunan semen pasir dan cat tembok,Rumah Tangga,depo bangunan,Depo Bangunan,semen pasir dan cat tembok,synthetic_augmentation_v1
+Depo Bangunan isi ulang gas LPG tiga kilogram,Rumah Tangga,depo bangunan,Depo Bangunan,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Depo Bangunan pembelian panci dan wajan dapur,Rumah Tangga,depo bangunan,Depo Bangunan,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Depo Bangunan sabun cuci dan detergen pakaian,Rumah Tangga,depo bangunan,Depo Bangunan,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Depo Bangunan peralatan kebersihan rumah,Rumah Tangga,depo bangunan,Depo Bangunan,peralatan kebersihan rumah,synthetic_augmentation_v1
+Toko Perabot pembelian kursi dan meja rumah,Rumah Tangga,toko perabot,Toko Perabot,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Toko Perabot pembelian lemari dan rak penyimpanan,Rumah Tangga,toko perabot,Toko Perabot,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Toko Perabot semen pasir dan cat tembok,Rumah Tangga,toko perabot,Toko Perabot,semen pasir dan cat tembok,synthetic_augmentation_v1
+Toko Perabot isi ulang gas LPG tiga kilogram,Rumah Tangga,toko perabot,Toko Perabot,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Toko Perabot pembelian panci dan wajan dapur,Rumah Tangga,toko perabot,Toko Perabot,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Toko Perabot sabun cuci dan detergen pakaian,Rumah Tangga,toko perabot,Toko Perabot,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Toko Perabot peralatan kebersihan rumah,Rumah Tangga,toko perabot,Toko Perabot,peralatan kebersihan rumah,synthetic_augmentation_v1
+Toko Gas LPG pembelian kursi dan meja rumah,Rumah Tangga,toko gas lpg,Toko Gas LPG,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Toko Gas LPG pembelian lemari dan rak penyimpanan,Rumah Tangga,toko gas lpg,Toko Gas LPG,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Toko Gas LPG semen pasir dan cat tembok,Rumah Tangga,toko gas lpg,Toko Gas LPG,semen pasir dan cat tembok,synthetic_augmentation_v1
+Toko Gas LPG isi ulang gas LPG tiga kilogram,Rumah Tangga,toko gas lpg,Toko Gas LPG,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Toko Gas LPG pembelian panci dan wajan dapur,Rumah Tangga,toko gas lpg,Toko Gas LPG,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Toko Gas LPG sabun cuci dan detergen pakaian,Rumah Tangga,toko gas lpg,Toko Gas LPG,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Toko Gas LPG peralatan kebersihan rumah,Rumah Tangga,toko gas lpg,Toko Gas LPG,peralatan kebersihan rumah,synthetic_augmentation_v1
+Toko Alat Dapur pembelian kursi dan meja rumah,Rumah Tangga,toko alat dapur,Toko Alat Dapur,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Toko Alat Dapur pembelian lemari dan rak penyimpanan,Rumah Tangga,toko alat dapur,Toko Alat Dapur,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Toko Alat Dapur semen pasir dan cat tembok,Rumah Tangga,toko alat dapur,Toko Alat Dapur,semen pasir dan cat tembok,synthetic_augmentation_v1
+Toko Alat Dapur isi ulang gas LPG tiga kilogram,Rumah Tangga,toko alat dapur,Toko Alat Dapur,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Toko Alat Dapur pembelian panci dan wajan dapur,Rumah Tangga,toko alat dapur,Toko Alat Dapur,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Toko Alat Dapur sabun cuci dan detergen pakaian,Rumah Tangga,toko alat dapur,Toko Alat Dapur,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Toko Alat Dapur peralatan kebersihan rumah,Rumah Tangga,toko alat dapur,Toko Alat Dapur,peralatan kebersihan rumah,synthetic_augmentation_v1
+Mr DIY pembelian kursi dan meja rumah,Rumah Tangga,mr diy,Mr DIY,pembelian kursi dan meja rumah,synthetic_augmentation_v1
+Mr DIY pembelian lemari dan rak penyimpanan,Rumah Tangga,mr diy,Mr DIY,pembelian lemari dan rak penyimpanan,synthetic_augmentation_v1
+Mr DIY semen pasir dan cat tembok,Rumah Tangga,mr diy,Mr DIY,semen pasir dan cat tembok,synthetic_augmentation_v1
+Mr DIY isi ulang gas LPG tiga kilogram,Rumah Tangga,mr diy,Mr DIY,isi ulang gas LPG tiga kilogram,synthetic_augmentation_v1
+Mr DIY pembelian panci dan wajan dapur,Rumah Tangga,mr diy,Mr DIY,pembelian panci dan wajan dapur,synthetic_augmentation_v1
+Mr DIY sabun cuci dan detergen pakaian,Rumah Tangga,mr diy,Mr DIY,sabun cuci dan detergen pakaian,synthetic_augmentation_v1
+Mr DIY peralatan kebersihan rumah,Rumah Tangga,mr diy,Mr DIY,peralatan kebersihan rumah,synthetic_augmentation_v1
+Jasa Fotokopi cetak dan fotokopi dokumen,Lainnya,jasa fotokopi,Jasa Fotokopi,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Jasa Fotokopi biaya pengurusan akta notaris,Lainnya,jasa fotokopi,Jasa Fotokopi,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Jasa Fotokopi biaya administrasi rekening bank,Lainnya,jasa fotokopi,Jasa Fotokopi,biaya administrasi rekening bank,synthetic_augmentation_v1
+Jasa Fotokopi pengiriman surat dan dokumen,Lainnya,jasa fotokopi,Jasa Fotokopi,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Jasa Fotokopi donasi sosial bantuan masyarakat,Lainnya,jasa fotokopi,Jasa Fotokopi,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Jasa Fotokopi pembelian materai dokumen,Lainnya,jasa fotokopi,Jasa Fotokopi,pembelian materai dokumen,synthetic_augmentation_v1
+Jasa Fotokopi pengurusan surat keterangan,Lainnya,jasa fotokopi,Jasa Fotokopi,pengurusan surat keterangan,synthetic_augmentation_v1
+Notaris Publik cetak dan fotokopi dokumen,Lainnya,notaris publik,Notaris Publik,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Notaris Publik biaya pengurusan akta notaris,Lainnya,notaris publik,Notaris Publik,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Notaris Publik biaya administrasi rekening bank,Lainnya,notaris publik,Notaris Publik,biaya administrasi rekening bank,synthetic_augmentation_v1
+Notaris Publik pengiriman surat dan dokumen,Lainnya,notaris publik,Notaris Publik,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Notaris Publik donasi sosial bantuan masyarakat,Lainnya,notaris publik,Notaris Publik,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Notaris Publik pembelian materai dokumen,Lainnya,notaris publik,Notaris Publik,pembelian materai dokumen,synthetic_augmentation_v1
+Notaris Publik pengurusan surat keterangan,Lainnya,notaris publik,Notaris Publik,pengurusan surat keterangan,synthetic_augmentation_v1
+Biaya Administrasi Bank cetak dan fotokopi dokumen,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Biaya Administrasi Bank biaya pengurusan akta notaris,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Biaya Administrasi Bank biaya administrasi rekening bank,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,biaya administrasi rekening bank,synthetic_augmentation_v1
+Biaya Administrasi Bank pengiriman surat dan dokumen,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Biaya Administrasi Bank donasi sosial bantuan masyarakat,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Biaya Administrasi Bank pembelian materai dokumen,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,pembelian materai dokumen,synthetic_augmentation_v1
+Biaya Administrasi Bank pengurusan surat keterangan,Lainnya,biaya administrasi bank,Biaya Administrasi Bank,pengurusan surat keterangan,synthetic_augmentation_v1
+Kantor Pos cetak dan fotokopi dokumen,Lainnya,kantor pos,Kantor Pos,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Kantor Pos biaya pengurusan akta notaris,Lainnya,kantor pos,Kantor Pos,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Kantor Pos biaya administrasi rekening bank,Lainnya,kantor pos,Kantor Pos,biaya administrasi rekening bank,synthetic_augmentation_v1
+Kantor Pos pengiriman surat dan dokumen,Lainnya,kantor pos,Kantor Pos,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Kantor Pos donasi sosial bantuan masyarakat,Lainnya,kantor pos,Kantor Pos,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Kantor Pos pembelian materai dokumen,Lainnya,kantor pos,Kantor Pos,pembelian materai dokumen,synthetic_augmentation_v1
+Kantor Pos pengurusan surat keterangan,Lainnya,kantor pos,Kantor Pos,pengurusan surat keterangan,synthetic_augmentation_v1
+Layanan Donasi cetak dan fotokopi dokumen,Lainnya,layanan donasi,Layanan Donasi,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Layanan Donasi biaya pengurusan akta notaris,Lainnya,layanan donasi,Layanan Donasi,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Layanan Donasi biaya administrasi rekening bank,Lainnya,layanan donasi,Layanan Donasi,biaya administrasi rekening bank,synthetic_augmentation_v1
+Layanan Donasi pengiriman surat dan dokumen,Lainnya,layanan donasi,Layanan Donasi,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Layanan Donasi donasi sosial bantuan masyarakat,Lainnya,layanan donasi,Layanan Donasi,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Layanan Donasi pembelian materai dokumen,Lainnya,layanan donasi,Layanan Donasi,pembelian materai dokumen,synthetic_augmentation_v1
+Layanan Donasi pengurusan surat keterangan,Lainnya,layanan donasi,Layanan Donasi,pengurusan surat keterangan,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen cetak dan fotokopi dokumen,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen biaya pengurusan akta notaris,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen biaya administrasi rekening bank,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,biaya administrasi rekening bank,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen pengiriman surat dan dokumen,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen donasi sosial bantuan masyarakat,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen pembelian materai dokumen,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,pembelian materai dokumen,synthetic_augmentation_v1
+Jasa Pengiriman Dokumen pengurusan surat keterangan,Lainnya,jasa pengiriman dokumen,Jasa Pengiriman Dokumen,pengurusan surat keterangan,synthetic_augmentation_v1
+Kantor Kelurahan cetak dan fotokopi dokumen,Lainnya,kantor kelurahan,Kantor Kelurahan,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Kantor Kelurahan biaya pengurusan akta notaris,Lainnya,kantor kelurahan,Kantor Kelurahan,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Kantor Kelurahan biaya administrasi rekening bank,Lainnya,kantor kelurahan,Kantor Kelurahan,biaya administrasi rekening bank,synthetic_augmentation_v1
+Kantor Kelurahan pengiriman surat dan dokumen,Lainnya,kantor kelurahan,Kantor Kelurahan,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Kantor Kelurahan donasi sosial bantuan masyarakat,Lainnya,kantor kelurahan,Kantor Kelurahan,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Kantor Kelurahan pembelian materai dokumen,Lainnya,kantor kelurahan,Kantor Kelurahan,pembelian materai dokumen,synthetic_augmentation_v1
+Kantor Kelurahan pengurusan surat keterangan,Lainnya,kantor kelurahan,Kantor Kelurahan,pengurusan surat keterangan,synthetic_augmentation_v1
+Percetakan Umum cetak dan fotokopi dokumen,Lainnya,percetakan umum,Percetakan Umum,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Percetakan Umum biaya pengurusan akta notaris,Lainnya,percetakan umum,Percetakan Umum,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Percetakan Umum biaya administrasi rekening bank,Lainnya,percetakan umum,Percetakan Umum,biaya administrasi rekening bank,synthetic_augmentation_v1
+Percetakan Umum pengiriman surat dan dokumen,Lainnya,percetakan umum,Percetakan Umum,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Percetakan Umum donasi sosial bantuan masyarakat,Lainnya,percetakan umum,Percetakan Umum,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Percetakan Umum pembelian materai dokumen,Lainnya,percetakan umum,Percetakan Umum,pembelian materai dokumen,synthetic_augmentation_v1
+Percetakan Umum pengurusan surat keterangan,Lainnya,percetakan umum,Percetakan Umum,pengurusan surat keterangan,synthetic_augmentation_v1
+Layanan Materai cetak dan fotokopi dokumen,Lainnya,layanan materai,Layanan Materai,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Layanan Materai biaya pengurusan akta notaris,Lainnya,layanan materai,Layanan Materai,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Layanan Materai biaya administrasi rekening bank,Lainnya,layanan materai,Layanan Materai,biaya administrasi rekening bank,synthetic_augmentation_v1
+Layanan Materai pengiriman surat dan dokumen,Lainnya,layanan materai,Layanan Materai,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Layanan Materai donasi sosial bantuan masyarakat,Lainnya,layanan materai,Layanan Materai,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Layanan Materai pembelian materai dokumen,Lainnya,layanan materai,Layanan Materai,pembelian materai dokumen,synthetic_augmentation_v1
+Layanan Materai pengurusan surat keterangan,Lainnya,layanan materai,Layanan Materai,pengurusan surat keterangan,synthetic_augmentation_v1
+Jasa Administrasi cetak dan fotokopi dokumen,Lainnya,jasa administrasi,Jasa Administrasi,cetak dan fotokopi dokumen,synthetic_augmentation_v1
+Jasa Administrasi biaya pengurusan akta notaris,Lainnya,jasa administrasi,Jasa Administrasi,biaya pengurusan akta notaris,synthetic_augmentation_v1
+Jasa Administrasi biaya administrasi rekening bank,Lainnya,jasa administrasi,Jasa Administrasi,biaya administrasi rekening bank,synthetic_augmentation_v1
+Jasa Administrasi pengiriman surat dan dokumen,Lainnya,jasa administrasi,Jasa Administrasi,pengiriman surat dan dokumen,synthetic_augmentation_v1
+Jasa Administrasi donasi sosial bantuan masyarakat,Lainnya,jasa administrasi,Jasa Administrasi,donasi sosial bantuan masyarakat,synthetic_augmentation_v1
+Jasa Administrasi pembelian materai dokumen,Lainnya,jasa administrasi,Jasa Administrasi,pembelian materai dokumen,synthetic_augmentation_v1
+Jasa Administrasi pengurusan surat keterangan,Lainnya,jasa administrasi,Jasa Administrasi,pengurusan surat keterangan,synthetic_augmentation_v1
+Warteg Pojok bakso urat mie dan teh manis pembayaran transaksi 1,Makanan & Minuman,warteg pojok,Warteg Pojok,bakso urat mie dan teh manis pembayaran transaksi 1,synthetic_augmentation_v1
+Indomaret belanja sayur buah dan bahan dapur pembayaran transaksi 1,Belanja,indomaret,Indomaret,belanja sayur buah dan bahan dapur pembayaran transaksi 1,synthetic_augmentation_v1
+PLN biaya layanan telepon rumah pembayaran transaksi 1,Tagihan & Utilitas,pln,PLN,biaya layanan telepon rumah pembayaran transaksi 1,synthetic_augmentation_v1
+XXI langganan streaming serial pembayaran transaksi 1,Hiburan,xxi,XXI,langganan streaming serial pembayaran transaksi 1,synthetic_augmentation_v1
+CGV langganan streaming serial pembayaran transaksi 2,Hiburan,cgv,CGV,langganan streaming serial pembayaran transaksi 2,synthetic_augmentation_v1

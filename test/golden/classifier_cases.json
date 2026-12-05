@@ -1,0 +1,368 @@
+[
+  {
+    "merchant_name": "McDonald's",
+    "description": "burger ayam kentang dan minuman",
+    "expected_category": "Makanan & Minuman",
+    "case": "apostrof merek"
+  },
+  {
+    "merchant_name": "GrabFood",
+    "description": "nasi ayam dan es teh",
+    "expected_category": "Makanan & Minuman",
+    "case": "GrabFood bukan Grab transport"
+  },
+  {
+    "merchant_name": "Starbucks",
+    "description": "kopi latte dan roti",
+    "expected_category": "Makanan & Minuman",
+    "case": "merek kedai kopi"
+  },
+  {
+    "merchant_name": "Warung Soto",
+    "description": "soto ayam dan nasi putih",
+    "expected_category": "Makanan & Minuman",
+    "case": "deskripsi makanan"
+  },
+  {
+    "merchant_name": "Aqua",
+    "description": "air mineral kemasan",
+    "expected_category": "Makanan & Minuman",
+    "case": "merek air mineral"
+  },
+  {
+    "merchant_name": "Kedai Nusantara",
+    "description": "sate ayam dan es teh manis",
+    "expected_category": "Makanan & Minuman",
+    "case": "menu makanan"
+  },
+  {
+    "merchant_name": "Grab",
+    "description": "perjalanan mobil menuju kantor",
+    "expected_category": "Transportasi",
+    "case": "Grab transport"
+  },
+  {
+    "merchant_name": "Gojek",
+    "description": "perjalanan GoRide",
+    "expected_category": "Transportasi",
+    "case": "merek transportasi"
+  },
+  {
+    "merchant_name": "Pertamina",
+    "description": "isi bensin Pertamax",
+    "expected_category": "Transportasi",
+    "case": "bahan bakar"
+  },
+  {
+    "merchant_name": "Loket Tol",
+    "description": "pembayaran tarif jalan tol",
+    "expected_category": "Transportasi",
+    "case": "tarif tol"
+  },
+  {
+    "merchant_name": "KAI",
+    "description": "tiket kereta api antarkota",
+    "expected_category": "Transportasi",
+    "case": "kereta api"
+  },
+  {
+    "merchant_name": "Bluebird",
+    "description": "biaya perjalanan taksi",
+    "expected_category": "Transportasi",
+    "case": "taksi"
+  },
+  {
+    "merchant_name": "Indomaret",
+    "description": "nasi ayam susu dan roti",
+    "expected_category": "Belanja",
+    "case": "merchant mengalahkan item makanan"
+  },
+  {
+    "merchant_name": "Ruparupa",
+    "description": "pembelian rak dan perlengkapan rumah",
+    "expected_category": "Belanja",
+    "case": "merek retail"
+  },
+  {
+    "merchant_name": "Ace Hardware",
+    "description": "obeng lampu dan perkakas",
+    "expected_category": "Belanja",
+    "case": "merek retail hardware"
+  },
+  {
+    "merchant_name": "Gramedia",
+    "description": "buku kuliah dan alat tulis",
+    "expected_category": "Belanja",
+    "case": "merek toko buku tetap belanja"
+  },
+  {
+    "merchant_name": "Tokopedia",
+    "description": "pembelian charger dan kabel",
+    "expected_category": "Belanja",
+    "case": "marketplace"
+  },
+  {
+    "merchant_name": "Uniqlo",
+    "description": "kaos dan pakaian",
+    "expected_category": "Belanja",
+    "case": "retail pakaian"
+  },
+  {
+    "merchant_name": "Kimia Farma",
+    "description": "obat batuk dan flu",
+    "expected_category": "Kesehatan",
+    "case": "apotek"
+  },
+  {
+    "merchant_name": "Guardian",
+    "description": "vitamin kesehatan",
+    "expected_category": "Kesehatan",
+    "case": "retail kesehatan"
+  },
+  {
+    "merchant_name": "Klinik Pratama",
+    "description": "konsultasi dokter umum",
+    "expected_category": "Kesehatan",
+    "case": "klinik"
+  },
+  {
+    "merchant_name": "Apotek Sehat",
+    "description": "obat resep dokter",
+    "expected_category": "Kesehatan",
+    "case": "obat resep"
+  },
+  {
+    "merchant_name": "Tolak Angin",
+    "description": "obat masuk angin",
+    "expected_category": "Kesehatan",
+    "case": "merek obat"
+  },
+  {
+    "merchant_name": "Rumah Sakit Umum",
+    "description": "pemeriksaan kesehatan pasien",
+    "expected_category": "Kesehatan",
+    "case": "layanan medis"
+  },
+  {
+    "merchant_name": "PLN",
+    "description": "pembayaran token listrik",
+    "expected_category": "Tagihan & Utilitas",
+    "case": "listrik"
+  },
+  {
+    "merchant_name": "PDAM",
+    "description": "tagihan air bulanan",
+    "expected_category": "Tagihan & Utilitas",
+    "case": "air"
+  },
+  {
+    "merchant_name": "IndiHome",
+    "description": "langganan internet rumah",
+    "expected_category": "Tagihan & Utilitas",
+    "case": "internet"
+  },
+  {
+    "merchant_name": "Telkomsel",
+    "description": "isi ulang pulsa telepon",
+    "expected_category": "Tagihan & Utilitas",
+    "case": "pulsa"
+  },
+  {
+    "merchant_name": "Biznet",
+    "description": "pembayaran wifi bulanan",
+    "expected_category": "Tagihan & Utilitas",
+    "case": "provider internet"
+  },
+  {
+    "merchant_name": "Loket Listrik",
+    "description": "tagihan listrik pascabayar",
+    "expected_category": "Tagihan & Utilitas",
+    "case": "tagihan utilitas"
+  },
+  {
+    "merchant_name": "Netflix",
+    "description": "langganan streaming film",
+    "expected_category": "Hiburan",
+    "case": "streaming"
+  },
+  {
+    "merchant_name": "Steam",
+    "description": "pembelian game komputer",
+    "expected_category": "Hiburan",
+    "case": "game"
+  },
+  {
+    "merchant_name": "XXI",
+    "description": "tiket menonton bioskop",
+    "expected_category": "Hiburan",
+    "case": "bioskop"
+  },
+  {
+    "merchant_name": "Spotify",
+    "description": "langganan musik premium",
+    "expected_category": "Hiburan",
+    "case": "musik"
+  },
+  {
+    "merchant_name": "Karaoke Ceria",
+    "description": "sewa ruang karaoke",
+    "expected_category": "Hiburan",
+    "case": "karaoke"
+  },
+  {
+    "merchant_name": "Taman Rekreasi",
+    "description": "tiket wahana permainan",
+    "expected_category": "Hiburan",
+    "case": "rekreasi"
+  },
+  {
+    "merchant_name": "SPP",
+    "description": "pembayaran sekolah bulanan",
+    "expected_category": "Pendidikan",
+    "case": "spp"
+  },
+  {
+    "merchant_name": "Universitas Negeri",
+    "description": "uang kuliah semester",
+    "expected_category": "Pendidikan",
+    "case": "perguruan tinggi"
+  },
+  {
+    "merchant_name": "Kursus Bahasa",
+    "description": "kelas bahasa Inggris",
+    "expected_category": "Pendidikan",
+    "case": "kursus"
+  },
+  {
+    "merchant_name": "Bimbel Matematika",
+    "description": "bimbingan belajar",
+    "expected_category": "Pendidikan",
+    "case": "bimbingan belajar"
+  },
+  {
+    "merchant_name": "Ruangguru",
+    "description": "langganan belajar daring",
+    "expected_category": "Pendidikan",
+    "case": "platform belajar"
+  },
+  {
+    "merchant_name": "Perpustakaan Kota",
+    "description": "keanggotaan perpustakaan",
+    "expected_category": "Pendidikan",
+    "case": "perpustakaan"
+  },
+  {
+    "merchant_name": "IKEA",
+    "description": "pembelian kursi dan meja",
+    "expected_category": "Rumah Tangga",
+    "case": "merek perabot"
+  },
+  {
+    "merchant_name": "Informa",
+    "description": "pembelian sofa ruang tamu",
+    "expected_category": "Rumah Tangga",
+    "case": "merek furnitur"
+  },
+  {
+    "merchant_name": "Toko Bangunan Jaya",
+    "description": "semen pasir dan cat tembok",
+    "expected_category": "Rumah Tangga",
+    "case": "material bangunan"
+  },
+  {
+    "merchant_name": "Toko Gas LPG",
+    "description": "isi ulang tabung gas",
+    "expected_category": "Rumah Tangga",
+    "case": "gas rumah"
+  },
+  {
+    "merchant_name": "Mebel Jati",
+    "description": "lemari dan rak kayu",
+    "expected_category": "Rumah Tangga",
+    "case": "mebel"
+  },
+  {
+    "merchant_name": "Toko Alat Dapur",
+    "description": "panci dan wajan",
+    "expected_category": "Rumah Tangga",
+    "case": "peralatan dapur"
+  },
+  {
+    "merchant_name": "Fotokopi",
+    "description": "cetak dokumen dan penjilidan",
+    "expected_category": "Lainnya",
+    "case": "jasa dokumen"
+  },
+  {
+    "merchant_name": "Notaris Publik",
+    "description": "jasa pengurusan akta",
+    "expected_category": "Lainnya",
+    "case": "jasa notaris"
+  },
+  {
+    "merchant_name": "Biaya Admin Bank",
+    "description": "administrasi rekening bulanan",
+    "expected_category": "Lainnya",
+    "case": "administrasi"
+  },
+  {
+    "merchant_name": "Kantor Pos",
+    "description": "pengiriman surat dan dokumen",
+    "expected_category": "Lainnya",
+    "case": "pos"
+  },
+  {
+    "merchant_name": "Donasi Sosial",
+    "description": "sumbangan bantuan masyarakat",
+    "expected_category": "Lainnya",
+    "case": "donasi"
+  },
+  {
+    "merchant_name": "Hair Salon",
+    "description": "potong rambut dan perawatan",
+    "expected_category": "Lainnya",
+    "case": "salon"
+  },
+  {
+    "merchant_name": "INDOMARET",
+    "description": "air mineral, roti, dan susu",
+    "expected_category": "Belanja",
+    "case": "brand wins against food item description"
+  },
+  {
+    "merchant_name": "McDonald’s",
+    "description": "alat tulis kuliah dan buku",
+    "expected_category": "Makanan & Minuman",
+    "case": "unicode apostrophe normalization"
+  },
+  {
+    "merchant_name": "Grab",
+    "description": "antar penumpang dengan mobil",
+    "expected_category": "Transportasi",
+    "case": "merchant-only transport brand"
+  },
+  {
+    "merchant_name": "GrabFood",
+    "description": "pesanan nasi goreng",
+    "expected_category": "Makanan & Minuman",
+    "case": "GrabFood brand distinction"
+  },
+  {
+    "merchant_name": "Café Città",
+    "description": "espresso dan croissant",
+    "expected_category": "Makanan & Minuman",
+    "case": "accent normalization"
+  },
+  {
+    "merchant_name": "Toko & Perabot",
+    "description": "meja kursi furniture rumah",
+    "expected_category": "Rumah Tangga",
+    "case": "ampersand normalization"
+  },
+  {
+    "merchant_name": "INDOMARFT",
+    "description": "air mineral, roti, susu",
+    "expected_category": "Belanja",
+    "case": "OCR typo merchant Indomaret"
+  }
+]

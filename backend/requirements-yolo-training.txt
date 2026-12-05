@@ -1,0 +1,8 @@
+# Hanya untuk training/export model. Jangan pasang di backend runtime laptop rendah spesifikasi.
+ultralytics>=8.3,<9
+onnx>=1.16,<2
+onnxslim>=0.1.71
+scikit-learn>=1.3,<2
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+PyYAML>=6,<7
