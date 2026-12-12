@@ -1,4 +1,5 @@
 import java.io.FileInputStream
+import java.util.Properties // Tambahan import untuk Properties
 
 plugins {
     id("com.android.application")
@@ -7,7 +8,8 @@ plugins {
 }
 
 val keystorePropertiesFile = rootProject.file("key.properties")
-val keystoreProperties = java.util.Properties()
+// Kita ubah menjadi Properties() karena sudah di-import di atas
+val keystoreProperties = Properties() 
 if (keystorePropertiesFile.exists()) {
     FileInputStream(keystorePropertiesFile).use { keystoreProperties.load(it) }
 }

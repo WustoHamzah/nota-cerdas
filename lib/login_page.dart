@@ -14,24 +14,25 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
-  // ── Palet Warna ──────────────────────────────────────────
-  static const Color _bg = Color(0xFF0D1117); // latar gelap
-  // static const Color _surface = Color(0xFF161B22);   // DIHAPUS: Tidak digunakan
-  static const Color _primary = Color(0xFF6366F1); // indigo
-  static const Color _primaryLight = Color(0xFF818CF8); // indigo muda
-  static const Color _accent = Color(0xFF8B5CF6); // violet
-  static const Color _ink = Color(0xFF1E293B); // teks gelap
-  static const Color _muted = Color(0xFF64748B); // teks abu
-  static const Color _fieldBg = Color(0xFFF8FAFC); // latar input
+  // ── Palet Warna (Shopee Theme — Oranye & Putih) ─────────
+  static const Color _bg           = Color(0xFF1C0E08);
+  static const Color _primary      = Color(0xFFEE4D2D);
+  static const Color _primaryLight = Color(0xFFFF7339);
+  static const Color _accent       = Color(0xFFF59E0B);
+  static const Color _ink          = Color(0xFF222222);
+  static const Color _muted        = Color(0xFF888888);
+  static const Color _fieldBg      = Color(0xFFF7F7F7);
+  static const Color _border       = Color(0xFFEEEEEE);
+  static const Color _error        = Color(0xFFEF4444);
 
   static const LinearGradient _heroGradient = LinearGradient(
-    colors: [Color(0xFF1A1040), Color(0xFF0D1117)],
+    colors: [Color(0xFF3A160A), Color(0xFF1C0E08)],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
 
   static const LinearGradient _btnGradient = LinearGradient(
-    colors: [_primaryLight, _primary, _accent],
+    colors: [_primary, _primaryLight],
     begin: Alignment.centerLeft,
     end: Alignment.centerRight,
   );
@@ -39,6 +40,7 @@ class _LoginPageState extends State<LoginPage> {
   final _formKey = GlobalKey<FormState>();
   final _emailCtrl = TextEditingController();
   final _passCtrl = TextEditingController();
+  
   bool _isLoading = false;
   bool _obscure = true;
   bool _rememberMe = false;
@@ -50,7 +52,7 @@ class _LoginPageState extends State<LoginPage> {
     super.dispose();
   }
 
-  // ── Logika login ─────────────────────────────────────────
+  // ── Logika login ────────────────────────────────────────
   Future<void> _prosesLogin() async {
     FocusScope.of(context).unfocus();
     if (!_formKey.currentState!.validate()) return;
@@ -93,12 +95,24 @@ class _LoginPageState extends State<LoginPage> {
     await showDialog<void>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: const Text('Reset password'),
+        backgroundColor: Colors.white,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        title: const Text(
+          'Reset password',
+          style: TextStyle(color: _ink, fontWeight: FontWeight.w800),
+        ),
         content: const Text(
           'Pemulihan password melalui email belum diaktifkan karena layanan email/OTP belum dikonfigurasi. Hubungi administrator aplikasi untuk bantuan akun.',
+          style: TextStyle(color: _muted, height: 1.5),
         ),
         actions: [
           FilledButton(
+            style: FilledButton.styleFrom(
+              backgroundColor: _primary,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(10),
+              ),
+            ),
             onPressed: () => Navigator.pop(dialogContext),
             child: const Text('Mengerti'),
           ),
@@ -120,21 +134,26 @@ class _LoginPageState extends State<LoginPage> {
                 size: 20,
               ),
               const SizedBox(width: 10),
-              Flexible(child: Text(msg)),
+              Flexible(
+                child: Text(
+                  msg,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: Colors.white,
+                  ),
+                ),
+              ),
             ],
           ),
-          backgroundColor:
-              error ? const Color(0xFFEF4444) : const Color(0xFF22C55E),
+          backgroundColor: error ? _error : const Color(0xFF222222),
           behavior: SnackBarBehavior.floating,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(14),
-          ),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           margin: const EdgeInsets.all(16),
         ),
       );
   }
 
-  // ── Build ─────────────────────────────────────────────────
+  // ── Build ───────────────────────────────────────────────
   @override
   Widget build(BuildContext context) {
     return AnnotatedRegion<SystemUiOverlayStyle>(
@@ -151,7 +170,7 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 
-  // ── Layout Lebar (laptop / web) ───────────────────────────
+  // ── Layout Lebar (laptop / web) ─────────────────────────
   Widget _wide() {
     return Row(
       children: [
@@ -185,9 +204,9 @@ class _LoginPageState extends State<LoginPage> {
       decoration: const BoxDecoration(gradient: _heroGradient),
       child: Stack(
         children: [
-          Positioned(top: -80, right: -80, child: _orb(360, _primary, 0.15)),
-          Positioned(bottom: -60, left: -60, child: _orb(280, _accent, 0.12)),
-          Positioned(top: 200, left: 40, child: _orb(120, _primaryLight, 0.08)),
+          Positioned(top: -80, right: -80, child: _orb(360, _primary, 0.22)),
+          Positioned(bottom: -60, left: -60, child: _orb(280, _accent, 0.16)),
+          Positioned(top: 200, left: 40, child: _orb(120, _primaryLight, 0.10)),
           SafeArea(
             child: Center(
               child: SingleChildScrollView(
@@ -251,9 +270,7 @@ class _LoginPageState extends State<LoginPage> {
         Text(
           'Simpan struk, lacak pengeluaran, dan atur\nkeuangan Anda dalam satu platform aman.',
           style: TextStyle(
-            color: Colors.white.withValues(
-              alpha: 0.65,
-            ), // Perbaikan withOpacity
+            color: Colors.white.withValues(alpha: 0.65),
             fontSize: 16,
             height: 1.65,
           ),
@@ -279,11 +296,9 @@ class _LoginPageState extends State<LoginPage> {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 14),
         decoration: BoxDecoration(
-          color: Colors.white.withValues(alpha: 0.06), // Perbaikan withOpacity
+          color: Colors.white.withValues(alpha: 0.06),
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(
-            color: Colors.white.withValues(alpha: 0.1),
-          ), // Perbaikan withOpacity
+          border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -302,9 +317,7 @@ class _LoginPageState extends State<LoginPage> {
             Text(
               label,
               style: TextStyle(
-                color: Colors.white.withValues(
-                  alpha: 0.55,
-                ), // Perbaikan withOpacity
+                color: Colors.white.withValues(alpha: 0.55),
                 fontSize: 12,
               ),
             ),
@@ -322,10 +335,10 @@ class _LoginPageState extends State<LoginPage> {
         padding: const EdgeInsets.all(22),
         decoration: BoxDecoration(
           color: Colors.white,
-          borderRadius: BorderRadius.circular(22),
+          borderRadius: BorderRadius.circular(20),
           boxShadow: [
             BoxShadow(
-              color: _primary.withValues(alpha: 0.25), // Perbaikan withOpacity
+              color: _primary.withValues(alpha: 0.35),
               blurRadius: 40,
               offset: const Offset(0, 20),
             ),
@@ -364,19 +377,19 @@ class _LoginPageState extends State<LoginPage> {
                 ),
                 _badge(
                   'Lunas',
-                  const Color(0xFF16A34A),
+                  const Color(0xFF047857),
                   const Color(0xFFDCFCE7),
                 ),
               ],
             ),
             const SizedBox(height: 16),
-            Divider(color: Colors.grey.shade100),
+            Divider(color: _border),
             const SizedBox(height: 10),
             _rLine('Kopi Susu x2', 'Rp 36.000'),
             _rLine('Roti Bakar', 'Rp 18.000'),
             _rLine('Air Mineral', 'Rp 5.000'),
             const SizedBox(height: 10),
-            Divider(color: Colors.grey.shade100),
+            Divider(color: _border),
             const SizedBox(height: 10),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -439,7 +452,7 @@ class _LoginPageState extends State<LoginPage> {
         ),
       );
 
-  // ── Layout Kompak (HP) ────────────────────────────────────
+  // ── Layout Kompak (HP) ──────────────────────────────────
   Widget _compact(BuildContext ctx) {
     final media = MediaQuery.of(ctx);
     final bottomInset = media.viewPadding.bottom;
@@ -449,8 +462,8 @@ class _LoginPageState extends State<LoginPage> {
       decoration: const BoxDecoration(gradient: _heroGradient),
       child: Stack(
         children: [
-          Positioned(top: -60, right: -60, child: _orb(280, _primary, 0.18)),
-          Positioned(top: 80, left: -80, child: _orb(200, _accent, 0.12)),
+          Positioned(top: -60, right: -60, child: _orb(280, _primary, 0.22)),
+          Positioned(top: 80, left: -80, child: _orb(200, _accent, 0.16)),
           SafeArea(
             bottom: false,
             child: LayoutBuilder(
@@ -494,9 +507,8 @@ class _LoginPageState extends State<LoginPage> {
                                     Text(
                                       'Kelola nota, lebih cerdas.',
                                       style: TextStyle(
-                                        color: Colors.white.withValues(
-                                          alpha: 0.65,
-                                        ), // Perbaikan withOpacity
+                                        color: Colors.white
+                                            .withValues(alpha: 0.65),
                                         fontSize: 15,
                                       ),
                                     ),
@@ -544,7 +556,7 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 
-  // ── Form ──────────────────────────────────────────────────
+  // ── Form ────────────────────────────────────────────────
   Widget _form() {
     return Form(
       key: _formKey,
@@ -564,7 +576,7 @@ class _LoginPageState extends State<LoginPage> {
           const SizedBox(height: 6),
           const Text(
             'Masuk untuk melanjutkan mengelola nota Anda.',
-            style: TextStyle(fontSize: 14.5, color: _muted, height: 1.4),
+            style: TextStyle(fontSize: 14, color: _muted, height: 1.4),
           ),
           const SizedBox(height: 28),
 
@@ -669,20 +681,20 @@ class _LoginPageState extends State<LoginPage> {
           // Divider
           Row(
             children: [
-              Expanded(child: Divider(color: Colors.grey.shade200)),
+              Expanded(child: Divider(color: _border)),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 14),
                 child: Text(
                   'ATAU',
                   style: TextStyle(
-                    color: Colors.grey.shade400,
+                    color: _muted.withValues(alpha: 0.7),
                     fontSize: 11,
                     fontWeight: FontWeight.w600,
                     letterSpacing: 1.2,
                   ),
                 ),
               ),
-              Expanded(child: Divider(color: Colors.grey.shade200)),
+              Expanded(child: Divider(color: _border)),
             ],
           ),
           const SizedBox(height: 20),
@@ -697,9 +709,9 @@ class _LoginPageState extends State<LoginPage> {
                     ),
             style: OutlinedButton.styleFrom(
               minimumSize: const Size.fromHeight(52),
-              side: BorderSide(color: Colors.grey.shade300),
+              side: const BorderSide(color: _border, width: 1),
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: BorderRadius.circular(12),
               ),
             ),
             child: const Text(
@@ -720,12 +732,15 @@ class _LoginPageState extends State<LoginPage> {
               Icon(
                 Icons.verified_user_outlined,
                 size: 14,
-                color: Colors.grey.shade400,
+                color: _muted.withValues(alpha: 0.7),
               ),
               const SizedBox(width: 6),
               Text(
                 'Data Anda tersimpan aman & terenkripsi',
-                style: TextStyle(color: Colors.grey.shade400, fontSize: 12),
+                style: TextStyle(
+                  color: _muted.withValues(alpha: 0.7),
+                  fontSize: 12,
+                ),
               ),
             ],
           ),
@@ -734,7 +749,7 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 
-  // ── Helper Widget ─────────────────────────────────────────
+  // ── Helper Widget ───────────────────────────────────────
   Widget _gradBtn() {
     return Opacity(
       opacity: _isLoading ? 0.75 : 1,
@@ -742,10 +757,10 @@ class _LoginPageState extends State<LoginPage> {
         height: 56,
         decoration: BoxDecoration(
           gradient: _btnGradient,
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(14),
           boxShadow: [
             BoxShadow(
-              color: _primary.withValues(alpha: 0.4), // Perbaikan withOpacity
+              color: _primary.withValues(alpha: 0.35),
               blurRadius: 20,
               offset: const Offset(0, 10),
             ),
@@ -754,7 +769,7 @@ class _LoginPageState extends State<LoginPage> {
         child: Material(
           color: Colors.transparent,
           child: InkWell(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(14),
             onTap: _isLoading ? null : _prosesLogin,
             child: Center(
               child: _isLoading
@@ -832,31 +847,31 @@ class _LoginPageState extends State<LoginPage> {
   }) {
     return InputDecoration(
       hintText: hint,
-      hintStyle: TextStyle(color: Colors.grey.shade400, fontSize: 14.5),
+      hintStyle: TextStyle(color: _muted.withValues(alpha: 0.7), fontSize: 14),
       prefixIcon: Icon(icon, color: _muted, size: 21),
       suffixIcon: suffix,
       filled: true,
       fillColor: _fieldBg,
       contentPadding: const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(12),
         borderSide: BorderSide.none,
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(16),
-        borderSide: BorderSide.none,
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: _border, width: 1),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(16),
-        borderSide: const BorderSide(color: _primary, width: 2),
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: _primary, width: 1.5),
       ),
       errorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(16),
-        borderSide: const BorderSide(color: Color(0xFFEF4444), width: 1.5),
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: _error, width: 1.5),
       ),
       focusedErrorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(16),
-        borderSide: const BorderSide(color: Color(0xFFEF4444), width: 2),
+        borderRadius: BorderRadius.circular(12),
+        borderSide: const BorderSide(color: _error, width: 2),
       ),
     );
   }
@@ -870,7 +885,7 @@ class _LoginPageState extends State<LoginPage> {
         borderRadius: BorderRadius.circular(size * 0.28),
         boxShadow: [
           BoxShadow(
-            color: _primary.withValues(alpha: 0.45), // Perbaikan withOpacity
+            color: _primary.withValues(alpha: 0.45),
             blurRadius: 20,
             offset: const Offset(0, 8),
           ),
@@ -889,11 +904,10 @@ class _LoginPageState extends State<LoginPage> {
         height: size,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
-          color: color.withValues(alpha: alpha), // Perbaikan withOpacity
+          color: color.withValues(alpha: alpha),
           boxShadow: [
             BoxShadow(
-              color:
-                  color.withValues(alpha: alpha * 0.6), // Perbaikan withOpacity
+              color: color.withValues(alpha: alpha * 0.6),
               blurRadius: 80,
               spreadRadius: 10,
             ),

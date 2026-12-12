@@ -17,14 +17,18 @@ class ApiService {
       return _definedBaseUrl.trim().replaceAll(RegExp(r'/+$'), '');
     }
     if (kIsWeb) return 'http://127.0.0.1:8000';
+    
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
-        return 'http://10.0.2.2:8000';
+        // ⚠️ PENTING UNTUK ANDROID ⚠️
+        // Jika pakai EMULATOR Android Studio, gunakan: 'http://10.0.2.2:8000'
+        // Jika pakai HP FISIK, ganti dengan IP Address Komputer kamu (contoh di bawah):
+        return 'http://192.168.1.5:8000'; 
+        
       case TargetPlatform.iOS:
       case TargetPlatform.macOS:
       case TargetPlatform.windows:
       case TargetPlatform.linux:
-        return 'http://127.0.0.1:8000';
       case TargetPlatform.fuchsia:
         return 'http://127.0.0.1:8000';
     }
@@ -51,8 +55,9 @@ class ApiService {
     } catch (_) {}
   }
 
-  static Future<Map<String, String>> _headers(
-      {bool authenticated = true}) async {
+  static Future<Map<String, String>> _headers({
+    bool authenticated = true,
+  }) async {
     final headers = <String, String>{'Accept': 'application/json'};
     if (authenticated) {
       final token = await getToken();
@@ -99,6 +104,7 @@ class ApiService {
       final headers = await _headers(authenticated: authenticated);
       headers['Content-Type'] = 'application/json; charset=utf-8';
       late http.Response response;
+      
       switch (method) {
         case 'GET':
           response = await http.get(uri, headers: headers).timeout(_timeout);
@@ -119,8 +125,10 @@ class ApiService {
         default:
           return {'success': false, 'message': 'Metode HTTP tidak didukung.'};
       }
+      
       final decoded = _decode(response.body);
       final ok = response.statusCode >= 200 && response.statusCode < 300;
+      
       return {
         'success': ok,
         'status_code': response.statusCode,
@@ -256,7 +264,6 @@ class ApiService {
       request.files.add(
         http.MultipartFile.fromBytes('file', bytes, filename: fileName),
       );
-      // First inference may include ONNX model loading on a low-spec server.
       final streamed =
           await request.send().timeout(const Duration(seconds: 20));
       final response = await http.Response.fromStream(streamed);

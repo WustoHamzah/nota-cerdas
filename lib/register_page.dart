@@ -11,23 +11,25 @@ class RegisterPage extends StatefulWidget {
 }
 
 class _RegisterPageState extends State<RegisterPage> {
-  // ── Palet Warna (sama dengan LoginPage) ──────────────────
-  static const Color _bg = Color(0xFF0D1117);
-  static const Color _primary = Color(0xFF6366F1);
-  static const Color _pLight = Color(0xFF818CF8);
-  static const Color _accent = Color(0xFF8B5CF6);
-  static const Color _ink = Color(0xFF1E293B);
-  static const Color _muted = Color(0xFF64748B);
-  static const Color _fieldBg = Color(0xFFF8FAFC);
+  // ── Palet Warna (Shopee Theme — konsisten Login & Home) ─
+  static const Color _bg           = Color(0xFF1C0E08);
+  static const Color _primary      = Color(0xFFEE4D2D);
+  static const Color _pLight       = Color(0xFFFF7339);
+  static const Color _accent       = Color(0xFFF59E0B);
+  static const Color _ink          = Color(0xFF222222);
+  static const Color _muted        = Color(0xFF888888);
+  static const Color _fieldBg      = Color(0xFFF7F7F7);
+  static const Color _border       = Color(0xFFEEEEEE);
+  static const Color _error        = Color(0xFFEF4444);
 
   static const LinearGradient _heroGrad = LinearGradient(
-    colors: [Color(0xFF1A1040), _bg],
+    colors: [Color(0xFF3A160A), _bg],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
 
   static const LinearGradient _btnGrad = LinearGradient(
-    colors: [_pLight, _primary, _accent],
+    colors: [_primary, _pLight],
     begin: Alignment.centerLeft,
     end: Alignment.centerRight,
   );
@@ -53,6 +55,7 @@ class _RegisterPageState extends State<RegisterPage> {
     super.dispose();
   }
 
+  // ── Logika register ─────────────────────────────────────
   Future<void> _prosesRegister() async {
     FocusScope.of(context).unfocus();
     if (!_formKey.currentState!.validate()) return;
@@ -99,15 +102,20 @@ class _RegisterPageState extends State<RegisterPage> {
                 size: 20,
               ),
               const SizedBox(width: 10),
-              Flexible(child: Text(msg)),
+              Flexible(
+                child: Text(
+                  msg,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: Colors.white,
+                  ),
+                ),
+              ),
             ],
           ),
-          backgroundColor:
-              error ? const Color(0xFFEF4444) : const Color(0xFF22C55E),
+          backgroundColor: error ? _error : const Color(0xFF222222),
           behavior: SnackBarBehavior.floating,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(14),
-          ),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           margin: const EdgeInsets.all(16),
         ),
       );
@@ -129,7 +137,7 @@ class _RegisterPageState extends State<RegisterPage> {
     );
   }
 
-  // ── Layar lebar ──────────────────────────────────────────
+  // ── Layar lebar ─────────────────────────────────────────
   Widget _wide() {
     return Row(
       children: [
@@ -163,8 +171,9 @@ class _RegisterPageState extends State<RegisterPage> {
       decoration: const BoxDecoration(gradient: _heroGrad),
       child: Stack(
         children: [
-          Positioned(top: -80, right: -80, child: _orb(360, _primary, 0.15)),
-          Positioned(bottom: -60, left: -60, child: _orb(280, _accent, 0.12)),
+          Positioned(top: -80, right: -80, child: _orb(360, _primary, 0.22)),
+          Positioned(bottom: -60, left: -60, child: _orb(280, _accent, 0.16)),
+          Positioned(top: 200, left: 40, child: _orb(120, _pLight, 0.10)),
           SafeArea(
             child: Center(
               child: SingleChildScrollView(
@@ -273,10 +282,10 @@ class _RegisterPageState extends State<RegisterPage> {
         padding: const EdgeInsets.all(22),
         decoration: BoxDecoration(
           color: Colors.white,
-          borderRadius: BorderRadius.circular(22),
+          borderRadius: BorderRadius.circular(20),
           boxShadow: [
             BoxShadow(
-              color: _primary.withValues(alpha: 0.25),
+              color: _primary.withValues(alpha: 0.35),
               blurRadius: 40,
               offset: const Offset(0, 20),
             ),
@@ -313,21 +322,21 @@ class _RegisterPageState extends State<RegisterPage> {
                     ),
                   ],
                 ),
-                _badge('Baru', _primary, const Color(0xFFEEF2FF)),
+                _badge('Baru', _primary, const Color(0xFFFFE8E1)),
               ],
             ),
             const SizedBox(height: 16),
-            Divider(color: Colors.grey.shade100),
+            Divider(color: _border),
             const SizedBox(height: 10),
-            _rLine('Akun dibuat', '✓', valueColor: const Color(0xFF16A34A)),
+            _rLine('Akun dibuat', '✓', valueColor: const Color(0xFF047857)),
             _rLine(
               'Biaya pendaftaran',
               'Rp 0',
-              valueColor: const Color(0xFF16A34A),
+              valueColor: const Color(0xFF047857),
             ),
             _rLine('Akses fitur', 'Penuh'),
             const SizedBox(height: 10),
-            Divider(color: Colors.grey.shade100),
+            Divider(color: _border),
             const SizedBox(height: 10),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -380,7 +389,7 @@ class _RegisterPageState extends State<RegisterPage> {
         ),
       );
 
-  // ── Layar kompak (HP) ────────────────────────────────────
+  // ── Layar kompak (HP) ───────────────────────────────────
   Widget _compact(BuildContext ctx) {
     final media = MediaQuery.of(ctx);
     final bottomInset = media.viewPadding.bottom;
@@ -390,8 +399,8 @@ class _RegisterPageState extends State<RegisterPage> {
       decoration: const BoxDecoration(gradient: _heroGrad),
       child: Stack(
         children: [
-          Positioned(top: -60, right: -60, child: _orb(280, _primary, 0.18)),
-          Positioned(top: 80, left: -80, child: _orb(200, _accent, 0.12)),
+          Positioned(top: -60, right: -60, child: _orb(280, _primary, 0.22)),
+          Positioned(top: 80, left: -80, child: _orb(200, _accent, 0.16)),
           SafeArea(
             bottom: false,
             child: LayoutBuilder(
@@ -435,9 +444,8 @@ class _RegisterPageState extends State<RegisterPage> {
                                     Text(
                                       'Buat akun, mulai mencatat.',
                                       style: TextStyle(
-                                        color: Colors.white.withValues(
-                                          alpha: 0.65,
-                                        ),
+                                        color: Colors.white
+                                            .withValues(alpha: 0.65),
                                         fontSize: 14,
                                       ),
                                     ),
@@ -484,7 +492,7 @@ class _RegisterPageState extends State<RegisterPage> {
     );
   }
 
-  // ── Form ─────────────────────────────────────────────────
+  // ── Form ────────────────────────────────────────────────
   Widget _form() {
     return Form(
       key: _formKey,
@@ -503,7 +511,7 @@ class _RegisterPageState extends State<RegisterPage> {
           const SizedBox(height: 6),
           const Text(
             'Isi data di bawah untuk mulai mengelola nota Anda.',
-            style: TextStyle(fontSize: 14.5, color: _muted, height: 1.4),
+            style: TextStyle(fontSize: 14, color: _muted, height: 1.4),
           ),
           const SizedBox(height: 24),
 
@@ -691,9 +699,9 @@ class _RegisterPageState extends State<RegisterPage> {
             onPressed: _isLoading ? null : () => Navigator.pop(context),
             style: OutlinedButton.styleFrom(
               minimumSize: const Size.fromHeight(52),
-              side: BorderSide(color: Colors.grey.shade300),
+              side: const BorderSide(color: _border, width: 1),
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: BorderRadius.circular(12),
               ),
             ),
             child: const Text(
@@ -713,7 +721,7 @@ class _RegisterPageState extends State<RegisterPage> {
     );
   }
 
-  // ── Indikator kekuatan password ──────────────────────────
+  // ── Indikator kekuatan password ─────────────────────────
   Widget _strengthBar(String pwd) {
     int score = 0;
     if (pwd.length >= 6) score++;
@@ -728,10 +736,10 @@ class _RegisterPageState extends State<RegisterPage> {
     const labels = ['', 'Lemah', 'Cukup', 'Bagus', 'Kuat'];
     const colors = [
       Colors.transparent,
-      Color(0xFFEF4444),
-      Color(0xFFF59E0B),
-      Color(0xFF6366F1),
-      Color(0xFF22C55E),
+      Color(0xFFEF4444), // error red
+      Color(0xFFF59E0B), // amber
+      _pLight,           // orange light
+      Color(0xFF10B981), // success green
     ];
 
     return Row(
@@ -743,7 +751,7 @@ class _RegisterPageState extends State<RegisterPage> {
               height: 4,
               margin: EdgeInsets.only(right: i < 3 ? 4 : 0),
               decoration: BoxDecoration(
-                color: i < score ? colors[score] : const Color(0xFFE2E8F0),
+                color: i < score ? colors[score] : _border,
                 borderRadius: BorderRadius.circular(2),
               ),
             ),
@@ -762,7 +770,7 @@ class _RegisterPageState extends State<RegisterPage> {
     );
   }
 
-  // ── Helper ───────────────────────────────────────────────
+  // ── Helper ──────────────────────────────────────────────
   Widget _gradBtn() {
     return Opacity(
       opacity: _isLoading ? 0.75 : 1,
@@ -770,10 +778,10 @@ class _RegisterPageState extends State<RegisterPage> {
         height: 56,
         decoration: BoxDecoration(
           gradient: _btnGrad,
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(14),
           boxShadow: [
             BoxShadow(
-              color: _primary.withValues(alpha: 0.4),
+              color: _primary.withValues(alpha: 0.35),
               blurRadius: 20,
               offset: const Offset(0, 10),
             ),
@@ -782,7 +790,7 @@ class _RegisterPageState extends State<RegisterPage> {
         child: Material(
           color: Colors.transparent,
           child: InkWell(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(14),
             onTap: _isLoading ? null : _prosesRegister,
             child: Center(
               child: _isLoading
@@ -839,7 +847,10 @@ class _RegisterPageState extends State<RegisterPage> {
   }) =>
       InputDecoration(
         hintText: hint,
-        hintStyle: TextStyle(color: Colors.grey.shade400, fontSize: 14.5),
+        hintStyle: TextStyle(
+          color: _muted.withValues(alpha: 0.7),
+          fontSize: 14,
+        ),
         prefixIcon: Icon(icon, color: _muted, size: 21),
         suffixIcon: suffix,
         filled: true,
@@ -847,24 +858,24 @@ class _RegisterPageState extends State<RegisterPage> {
         contentPadding:
             const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(12),
           borderSide: BorderSide.none,
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: BorderSide.none,
+          borderRadius: BorderRadius.circular(12),
+          borderSide: const BorderSide(color: _border, width: 1),
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: _primary, width: 2),
+          borderRadius: BorderRadius.circular(12),
+          borderSide: const BorderSide(color: _primary, width: 1.5),
         ),
         errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Color(0xFFEF4444), width: 1.5),
+          borderRadius: BorderRadius.circular(12),
+          borderSide: const BorderSide(color: _error, width: 1.5),
         ),
         focusedErrorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Color(0xFFEF4444), width: 2),
+          borderRadius: BorderRadius.circular(12),
+          borderSide: const BorderSide(color: _error, width: 2),
         ),
       );
 
@@ -907,31 +918,39 @@ class _RegisterPageState extends State<RegisterPage> {
 
   Widget _divider(String label) => Row(
         children: [
-          Expanded(child: Divider(color: Colors.grey.shade200)),
+          Expanded(child: Divider(color: _border)),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 14),
             child: Text(
               label,
               style: TextStyle(
-                color: Colors.grey.shade400,
+                color: _muted.withValues(alpha: 0.7),
                 fontSize: 11,
                 fontWeight: FontWeight.w600,
                 letterSpacing: 1.2,
               ),
             ),
           ),
-          Expanded(child: Divider(color: Colors.grey.shade200)),
+          Expanded(child: Divider(color: _border)),
         ],
       );
 
   Widget _footer(String text) => Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(Icons.verified_user_outlined,
-              size: 14, color: Colors.grey.shade400),
+          Icon(
+            Icons.verified_user_outlined,
+            size: 14,
+            color: _muted.withValues(alpha: 0.7),
+          ),
           const SizedBox(width: 6),
-          Text(text,
-              style: TextStyle(color: Colors.grey.shade400, fontSize: 12)),
+          Text(
+            text,
+            style: TextStyle(
+              color: _muted.withValues(alpha: 0.7),
+              fontSize: 12,
+            ),
+          ),
         ],
       );
 

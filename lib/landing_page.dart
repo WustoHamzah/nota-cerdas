@@ -14,21 +14,22 @@ class LandingPage extends StatefulWidget {
 
 class _LandingPageState extends State<LandingPage>
     with TickerProviderStateMixin {
-  // ── Palet Warna (Disamakan dengan LoginPage) ─────────────
-  static const Color _bg = Color(0xFF0D1117);
-  static const Color _primary = Color(0xFF6366F1);
-  static const Color _primaryLight = Color(0xFF818CF8);
-  static const Color _accent = Color(0xFF8B5CF6);
-  static const Color _ink = Color(0xFF1E293B);
+  // ── Palet Warna (Shopee Theme — Oranye & Putih) ─────────
+  static const Color _bg = Color(0xFF1C0E08);
+  static const Color _primary = Color(0xFFEE4D2D);
+  static const Color _primaryLight = Color(0xFFFF7339);
+  static const Color _accent = Color(0xFFF59E0B);
+  static const Color _ink = Color(0xFF222222);
+  static const Color _phoneBg = Color(0xFF2A130A); // Latar HP (Coklat gelap hangat)
 
   static const LinearGradient _heroGradient = LinearGradient(
-    colors: [Color(0xFF1A1040), Color(0xFF0D1117)],
+    colors: [Color(0xFF3A160A), _bg],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
 
   static const LinearGradient _btnGradient = LinearGradient(
-    colors: [_primaryLight, _primary, _accent],
+    colors: [_primary, _primaryLight],
     begin: Alignment.centerLeft,
     end: Alignment.centerRight,
   );
@@ -138,12 +139,12 @@ class _LandingPageState extends State<LandingPage>
               Positioned(
                 top: -100,
                 right: -100,
-                child: _orb(400, _primary, 0.15),
+                child: _orb(400, _primary, 0.22),
               ),
               Positioned(
                 bottom: 100,
                 left: -150,
-                child: _orb(350, _accent, 0.1),
+                child: _orb(350, _accent, 0.15),
               ),
               SafeArea(
                 child: FadeTransition(
@@ -175,7 +176,7 @@ class _LandingPageState extends State<LandingPage>
                               const SizedBox(height: 32),
                               _buildMainButton(),
                               const SizedBox(height: 20),
-                              _buildDots(), // Titik-titik yang sekarang berfungsi
+                              _buildDots(),
                             ],
                           ),
                         ),
@@ -225,6 +226,7 @@ class _LandingPageState extends State<LandingPage>
               fontSize: 46,
               height: 1.1,
               fontWeight: FontWeight.w900,
+              letterSpacing: -0.5,
             ),
           ),
         ),
@@ -256,7 +258,7 @@ class _LandingPageState extends State<LandingPage>
             child: Stack(
               alignment: Alignment.center,
               children: [
-                // Background Cahaya
+                // Background Cahaya (Glow Oranye)
                 Container(
                   width: maxIllSize * 0.85,
                   height: maxIllSize * 0.85,
@@ -264,7 +266,7 @@ class _LandingPageState extends State<LandingPage>
                     shape: BoxShape.circle,
                     gradient: RadialGradient(
                       colors: [
-                        _primary.withValues(alpha: 0.2),
+                        _primary.withValues(alpha: 0.25),
                         Colors.transparent,
                       ],
                     ),
@@ -278,15 +280,15 @@ class _LandingPageState extends State<LandingPage>
                     width: maxIllSize * 0.5,
                     height: maxIllSize * 0.8,
                     decoration: BoxDecoration(
-                      color: const Color(0xFF161B22),
+                      color: _phoneBg,
                       borderRadius: BorderRadius.circular(24),
                       border: Border.all(
-                        color: _primary.withValues(alpha: 0.3),
+                        color: _primary.withValues(alpha: 0.4),
                         width: 2,
                       ),
                       boxShadow: [
                         BoxShadow(
-                          color: _primary.withValues(alpha: 0.2),
+                          color: _primary.withValues(alpha: 0.25),
                           blurRadius: 30,
                           offset: const Offset(0, 15),
                         ),
@@ -296,7 +298,7 @@ class _LandingPageState extends State<LandingPage>
                       child: Icon(
                         Icons.receipt_long_rounded,
                         size: maxIllSize * 0.2,
-                        color: _primary.withValues(alpha: 0.2),
+                        color: _primary.withValues(alpha: 0.15),
                       ),
                     ),
                   ),
@@ -329,7 +331,7 @@ class _LandingPageState extends State<LandingPage>
                             },
                             child: Container(
                               key: ValueKey<int>(_currentNotaIndex),
-                              // Lebar diperbesar dari 0.45 ke 0.55 agar lebih lega
+                              // Lebar diperbesar agar lebih lega
                               width: maxIllSize * 0.55,
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 14,
@@ -337,11 +339,11 @@ class _LandingPageState extends State<LandingPage>
                               ),
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                borderRadius: BorderRadius.circular(12),
+                                borderRadius: BorderRadius.circular(16),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: Colors.black.withValues(alpha: 0.25),
-                                    blurRadius: 20,
+                                    color: Colors.black.withValues(alpha: 0.3),
+                                    blurRadius: 25,
                                     offset: const Offset(0, 10),
                                   ),
                                 ],
@@ -352,14 +354,20 @@ class _LandingPageState extends State<LandingPage>
                                   // Header Nota
                                   Row(
                                     children: [
-                                      Icon(
-                                        nota['icon'],
-                                        size: maxIllSize * 0.06,
-                                        color: _primary,
+                                      Container(
+                                        padding: const EdgeInsets.all(4),
+                                        decoration: BoxDecoration(
+                                          color: _primary.withValues(alpha: 0.1),
+                                          borderRadius: BorderRadius.circular(6),
+                                        ),
+                                        child: Icon(
+                                          nota['icon'],
+                                          size: maxIllSize * 0.05,
+                                          color: _primary,
+                                        ),
                                       ),
-                                      const SizedBox(width: 6),
+                                      const SizedBox(width: 8),
                                       Expanded(
-                                        // Mencegah overflow pada judul
                                         child: Text(
                                           nota['judul'],
                                           style: TextStyle(
@@ -374,10 +382,10 @@ class _LandingPageState extends State<LandingPage>
                                   ),
                                   const SizedBox(height: 12),
                                   Divider(
-                                    color: Colors.grey.shade300,
+                                    color: Colors.grey.shade200,
                                     height: 1,
                                   ),
-                                  const SizedBox(height: 8),
+                                  const SizedBox(height: 10),
 
                                   // Item 1
                                   _notaRow(
@@ -393,12 +401,12 @@ class _LandingPageState extends State<LandingPage>
                                     maxIllSize,
                                   ),
 
-                                  const SizedBox(height: 8),
+                                  const SizedBox(height: 10),
                                   Divider(
-                                    color: Colors.grey.shade300,
+                                    color: Colors.grey.shade200,
                                     height: 1,
                                   ),
-                                  const SizedBox(height: 8),
+                                  const SizedBox(height: 10),
 
                                   // Total
                                   Row(
@@ -448,7 +456,7 @@ class _LandingPageState extends State<LandingPage>
                   ),
                 ),
 
-                // Ikon Grafik (Digeser sedikit ke kanan agar tidak terpotong)
+                // Ikon Grafik
                 Positioned(
                   top: maxIllSize * 0.15,
                   left: 10,
@@ -470,29 +478,27 @@ class _LandingPageState extends State<LandingPage>
     );
   }
 
-  // Helper untuk baris item di nota (DIPERBAIKI)
+  // Helper untuk baris item di nota
   Widget _notaRow(String item, String harga, double size) {
     return Row(
       children: [
-        // Teks nama item menggunakan Expanded agar bisa menyesuaikan ruang
         Expanded(
           child: Text(
             item,
             style: TextStyle(
               fontSize: size * 0.04,
               color: Colors.grey.shade600,
+              fontWeight: FontWeight.w500,
             ),
-            overflow: TextOverflow
-                .ellipsis, // Jika terlalu panjang, otomatis jadi "..."
+            overflow: TextOverflow.ellipsis,
           ),
         ),
-        const SizedBox(width: 8), // Jarak antara nama dan harga
-        // Teks harga
+        const SizedBox(width: 8),
         Text(
           harga,
           style: TextStyle(
             fontSize: size * 0.04,
-            fontWeight: FontWeight.w600,
+            fontWeight: FontWeight.w700,
             color: _ink,
           ),
         ),
@@ -504,12 +510,12 @@ class _LandingPageState extends State<LandingPage>
     return Container(
       padding: const EdgeInsets.all(10),
       decoration: BoxDecoration(
-        color: const Color(0xFF161B22),
+        color: _phoneBg,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
+        border: Border.all(color: _primary.withValues(alpha: 0.2)),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.3),
+            color: Colors.black.withValues(alpha: 0.4),
             blurRadius: 15,
             offset: const Offset(0, 8),
           ),
@@ -524,7 +530,7 @@ class _LandingPageState extends State<LandingPage>
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 10),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.06),
+        color: Colors.white.withValues(alpha: 0.05),
         borderRadius: BorderRadius.circular(20),
         border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
       ),
@@ -596,7 +602,7 @@ class _LandingPageState extends State<LandingPage>
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text(
-                  'Login',
+                  'Mulai Sekarang',
                   style: TextStyle(
                     fontSize: 17,
                     fontWeight: FontWeight.w800,

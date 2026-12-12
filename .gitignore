@@ -74,3 +74,5 @@ android/app/*.keystore
 
 backend/*.db
 backup/
+
+android/build/
